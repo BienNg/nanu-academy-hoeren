@@ -104,6 +104,7 @@ export function AdminClassSchedule({
   canEdit,
   ready,
   onSaved,
+  startEditing: openInEditor = false,
 }: {
   className: string;
   schedule: ClassSchedule | null;
@@ -112,8 +113,12 @@ export function AdminClassSchedule({
   canEdit: boolean;
   ready: boolean;
   onSaved: (schedule: ClassSchedule) => void;
+  /** Open with the editor showing, e.g. when the calendar asks for missing dates. */
+  startEditing?: boolean;
 }) {
-  const [draft, setDraft] = useState<ClassScheduleFields | null>(null);
+  const [draft, setDraft] = useState<ClassScheduleFields | null>(() =>
+    openInEditor && canEdit && ready ? fieldsOf(schedule) : null,
+  );
   const [skipInput, setSkipInput] = useState("");
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);

@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState, useTransition } from "react";
 import { setAdminUserClass } from "@/app/admin/actions";
+import { AdminClassCalendar, type CalendarClass } from "@/components/admin/AdminClassCalendar";
 import { AdminClassSchedule, type ScheduleLevel } from "@/components/admin/AdminClassSchedule";
 import { ClassCell } from "@/components/admin/AdminUsersDashboard";
 import { AdminPageHeader, MaterialIcon } from "@/components/admin/AdminShell";
@@ -13,6 +14,7 @@ import {
   Mono,
   ScopeChips,
   SearchField,
+  Segmented,
   SortHeader,
   TH,
   THEAD,
@@ -157,6 +159,9 @@ export function AdminClassStats({
   const [dir, setDir] = useState<SortDir>("asc");
   const [detailUserId, setDetailUserId] = useState<string | null>(null);
   const [savedSchedules, setSavedSchedules] = useState<Record<string, ClassSchedule>>({});
+  const [view, setView] = useState<"classes" | "calendar">("classes");
+  /** Class whose schedule card opens with the editor showing; the count remounts it. */
+  const [editRequest, setEditRequest] = useState<{ key: string; count: number } | null>(null);
 
   const liveRows = useMemo(
     () =>
@@ -209,6 +214,14 @@ export function AdminClassStats({
   const saveSchedule = useCallback((schedule: ClassSchedule) => {
     setSavedSchedules((current) => ({ ...current, [schedule.classKey]: schedule }));
   }, []);
+  const calendarClasses = useMemo<CalendarClass[]>(() => {
+    const scheduleByKey = new Map(schedules.map((schedule) => [schedule.classKey, schedule]));
+    return classOptions.map((option) => ({
+      key: option.key,
+      label: option.label,
+      schedule: savedSchedules[option.key] ?? scheduleByKey.get(option.key) ?? null,
+    }));
+  }, [schedules, classOptions, savedSchedules]);
   const stats = useMemo(
     () => buildClassStats(classRows, courseCatalog),
     [classRows, courseCatalog],
@@ -304,9 +317,17 @@ export function AdminClassStats({
 
   function selectClass(key: string) {
     appliedClassKey.current = key || null;
+    setEditRequest(null);
     setSelectedKey(key);
     setQuery("");
     writeClassParam(key);
+  }
+
+  function openClassFromCalendar(key: string, edit: boolean) {
+    selectClass(key);
+    if (edit) setEditRequest((current) => ({ key, count: (current?.count ?? 0) + 1 }));
+    setView("classes");
+    globalThis.scrollTo({ top: 0 });
   }
 
   function handleSort(column: MemberSortKey) {
@@ -362,281 +383,312 @@ export function AdminClassStats({
           </section>
         ) : (
           <>
-            <ScopeChips
-              label="Class"
-              icon="school"
-              ariaLabel="Classes"
-              value={activeKey}
-              options={chips}
-              onSelect={selectClass}
-            />
+            <div>
+              <Segmented
+                ariaLabel="Classes view"
+                value={view}
+                options={[
+                  { key: "classes", label: "Classes", icon: "group" },
+                  { key: "calendar", label: "Calendar", icon: "calendar_month" },
+                ]}
+                onSelect={setView}
+              />
+            </div>
 
-            <section role="tabpanel" aria-label={activeLabel} className="flex flex-col gap-space-20">
-              <div>
-                <p className="text-admin-label-sm uppercase text-admin-cobalt">Class</p>
-                <h2 className="font-admin-display text-admin-headline-lg text-admin-ink">{activeLabel}</h2>
-                <p className="mt-1 max-w-xl text-admin-body-md text-admin-ink-subtle">
-                  Streaks, lessons, practice runs, and videos for everyone in this class. Assign a
-                  class from the student row.
-                  {waitingHere.length > 0
-                    ? ` ${formatCount(waitingHere.length)} ${
-                        waitingHere.length === 1 ? "email is" : "emails are"
-                      } waiting to sign up.`
-                    : ""}
-                </p>
-              </div>
-
-              {storeConfigured && activeKey ? (
-                <AdminClassSchedule
-                  key={activeKey}
-                  className={activeLabel}
-                  schedule={activeSchedule}
+            {view === "calendar" ? (
+              storeConfigured && !schedulesReady ? (
+                <div className="rounded-admin-card border border-admin-crimson-border bg-admin-crimson-wash px-space-16 py-space-12 text-admin-body-sm text-admin-crimson-ink">
+                  Class schedules could not be read. Run `supabase/class_schedules.sql` once.
+                </div>
+              ) : (
+                <AdminClassCalendar
+                  classes={calendarClasses}
                   levels={scheduleLevels}
                   now={now}
-                  canEdit={canEditSchedule}
-                  ready={schedulesReady}
-                  onSaved={saveSchedule}
+                  canEdit={storeConfigured && canEditSchedule}
+                  onOpenClass={openClassFromCalendar}
                 />
-              ) : null}
+              )
+            ) : (
+              <>
+                <ScopeChips
+                  label="Class"
+                  icon="school"
+                  ariaLabel="Classes"
+                  value={activeKey}
+                  options={chips}
+                  onSelect={selectClass}
+                />
 
-              {storeConfigured && classLeague && !classLeague.ready ? (
-                <div className="rounded-admin-card border border-admin-crimson-border bg-admin-crimson-wash px-space-16 py-space-12 text-admin-body-sm text-admin-crimson-ink">
-                  Class league data could not be read. Check that `supabase/xp_awards.sql` and
-                  `supabase/quest_claims.sql` are installed.
-                </div>
-              ) : null}
+                <section role="tabpanel" aria-label={activeLabel} className="flex flex-col gap-space-20">
+                  <div>
+                    <p className="text-admin-label-sm uppercase text-admin-cobalt">Class</p>
+                    <h2 className="font-admin-display text-admin-headline-lg text-admin-ink">{activeLabel}</h2>
+                    <p className="mt-1 max-w-xl text-admin-body-md text-admin-ink-subtle">
+                      Streaks, lessons, practice runs, and videos for everyone in this class. Assign a
+                      class from the student row.
+                      {waitingHere.length > 0
+                        ? ` ${formatCount(waitingHere.length)} ${
+                            waitingHere.length === 1 ? "email is" : "emails are"
+                          } waiting to sign up.`
+                        : ""}
+                    </p>
+                  </div>
 
-              {activeLeague ? (
-                <div className="grid grid-cols-2 gap-space-16 md:grid-cols-4">
-                  <KpiTile
-                    icon="leaderboard"
-                    label="League rank"
-                    value={activeLeague.rank ? `#${activeLeague.rank}` : "—"}
-                    caption={`${formatCount(activeLeague.weekXp)} week XP`}
-                    color={ADMIN_COLORS.cobalt}
-                  />
-                  <KpiTile
-                    icon="bolt"
-                    label="XP / learner"
-                    value={formatCount(activeLeague.xpPerLearner)}
-                    caption={`${formatCount(activeLeague.activeLearners)} active of ${formatCount(activeLeague.learners)}`}
-                    color={ADMIN_COLORS.amber}
-                  />
-                  <KpiTile
-                    icon="flag"
-                    label="Daily quests"
-                    value={`${activeLeague.days.reduce((sum, day) => sum + day.done, 0)}/${activeLeague.days.reduce((sum, day) => sum + day.total, 0)}`}
-                    caption="Done this week (Mon to today)"
-                    color={ADMIN_COLORS.emerald}
-                  />
-                  <KpiTile
-                    icon="redeem"
-                    label="Claim XP"
-                    value={formatCount(activeLeague.claimXp)}
-                    caption={`${formatCount(activeLeague.claims)} class quest claims`}
-                    color={ADMIN_COLORS.violet}
-                  />
-                </div>
-              ) : null}
+                  {storeConfigured && activeKey ? (
+                    <AdminClassSchedule
+                      key={`${activeKey}:${editRequest?.key === activeKey ? editRequest.count : 0}`}
+                      startEditing={editRequest?.key === activeKey}
+                      className={activeLabel}
+                      schedule={activeSchedule}
+                      levels={scheduleLevels}
+                      now={now}
+                      canEdit={canEditSchedule}
+                      ready={schedulesReady}
+                      onSaved={saveSchedule}
+                    />
+                  ) : null}
 
-              <div className="grid grid-cols-2 gap-space-16 md:grid-cols-3 2xl:grid-cols-6">
-                <KpiTile
-                  icon="group"
-                  label="Students"
-                  value={formatCount(stats.studentCount)}
-                  caption={waitingHere.length > 0 ? `+${formatCount(waitingHere.length)} waiting` : "Signed up"}
-                  color={ADMIN_COLORS.cobalt}
-                />
-                <KpiTile
-                  icon="local_fire_department"
-                  label="Avg. streak"
-                  value={formatCount(stats.averageStreak)}
-                  caption={`${formatCount(stats.activeStreaks)} on a streak`}
-                  color={ADMIN_COLORS.ember}
-                  progress={stats.studentCount > 0 ? stats.activeStreaks / stats.studentCount : 0}
-                  progressLabel="Share of the class on a streak"
-                />
-                <KpiTile
-                  icon="menu_book"
-                  label="Courses"
-                  value={formatCount(stats.coursesStarted)}
-                  caption="Started"
-                  color={ADMIN_COLORS.emerald}
-                />
-                <KpiTile
-                  icon="check_circle"
-                  label="Lessons"
-                  value={formatCount(stats.lessonsCompleted)}
-                  caption="All parts finished"
-                  color={ADMIN_COLORS.emerald}
-                />
-                <KpiTile
-                  icon="fitness_center"
-                  label="Practice runs"
-                  value={formatCount(stats.listeningRepetitions)}
-                  caption="Finished passes"
-                  color={ADMIN_COLORS.violet}
-                />
-                <KpiTile
-                  icon="smart_display"
-                  label="Videos"
-                  value={formatCount(stats.videosWatched)}
-                  caption="Marked watched"
-                  color={ADMIN_COLORS.violet}
-                />
-              </div>
+                  {storeConfigured && classLeague && !classLeague.ready ? (
+                    <div className="rounded-admin-card border border-admin-crimson-border bg-admin-crimson-wash px-space-16 py-space-12 text-admin-body-sm text-admin-crimson-ink">
+                      Class league data could not be read. Check that `supabase/xp_awards.sql` and
+                      `supabase/quest_claims.sql` are installed.
+                    </div>
+                  ) : null}
 
-              {waitingHere.length > 0 ? (
-                <TablePanel
-                  icon="hourglass_top"
-                  title="Waiting to sign up"
-                  hint={`These emails already belong to ${activeLabel}. They join this class when they sign in.`}
-                  color={ADMIN_COLORS.amber}
-                >
-                  <ul className="flex flex-col">
-                    {waitingHere.map((row) => (
-                      <li
-                        key={row.email}
-                        className="flex h-11 items-center gap-space-8 border-t border-admin-hairline px-space-16 first:border-t-0 sm:px-space-20"
-                      >
-                        <MaterialIcon name="mail" className="text-[16px] text-admin-ink-faint" />
-                        <Mono className="truncate text-admin-ink">{row.email}</Mono>
-                      </li>
-                    ))}
-                  </ul>
-                </TablePanel>
-              ) : null}
+                  {activeLeague ? (
+                    <div className="grid grid-cols-2 gap-space-16 md:grid-cols-4">
+                      <KpiTile
+                        icon="leaderboard"
+                        label="League rank"
+                        value={activeLeague.rank ? `#${activeLeague.rank}` : "—"}
+                        caption={`${formatCount(activeLeague.weekXp)} week XP`}
+                        color={ADMIN_COLORS.cobalt}
+                      />
+                      <KpiTile
+                        icon="bolt"
+                        label="XP / learner"
+                        value={formatCount(activeLeague.xpPerLearner)}
+                        caption={`${formatCount(activeLeague.activeLearners)} active of ${formatCount(activeLeague.learners)}`}
+                        color={ADMIN_COLORS.amber}
+                      />
+                      <KpiTile
+                        icon="flag"
+                        label="Daily quests"
+                        value={`${activeLeague.days.reduce((sum, day) => sum + day.done, 0)}/${activeLeague.days.reduce((sum, day) => sum + day.total, 0)}`}
+                        caption="Done this week (Mon to today)"
+                        color={ADMIN_COLORS.emerald}
+                      />
+                      <KpiTile
+                        icon="redeem"
+                        label="Claim XP"
+                        value={formatCount(activeLeague.claimXp)}
+                        caption={`${formatCount(activeLeague.claims)} class quest claims`}
+                        color={ADMIN_COLORS.violet}
+                      />
+                    </div>
+                  ) : null}
 
-              {classError ? (
-                <div className="rounded-admin-card border border-admin-crimson-border bg-admin-crimson-wash px-space-16 py-space-12 text-admin-body-sm text-admin-crimson-ink">
-                  {classError}
-                </div>
-              ) : null}
+                  <div className="grid grid-cols-2 gap-space-16 md:grid-cols-3 2xl:grid-cols-6">
+                    <KpiTile
+                      icon="group"
+                      label="Students"
+                      value={formatCount(stats.studentCount)}
+                      caption={waitingHere.length > 0 ? `+${formatCount(waitingHere.length)} waiting` : "Signed up"}
+                      color={ADMIN_COLORS.cobalt}
+                    />
+                    <KpiTile
+                      icon="local_fire_department"
+                      label="Avg. streak"
+                      value={formatCount(stats.averageStreak)}
+                      caption={`${formatCount(stats.activeStreaks)} on a streak`}
+                      color={ADMIN_COLORS.ember}
+                      progress={stats.studentCount > 0 ? stats.activeStreaks / stats.studentCount : 0}
+                      progressLabel="Share of the class on a streak"
+                    />
+                    <KpiTile
+                      icon="menu_book"
+                      label="Courses"
+                      value={formatCount(stats.coursesStarted)}
+                      caption="Started"
+                      color={ADMIN_COLORS.emerald}
+                    />
+                    <KpiTile
+                      icon="check_circle"
+                      label="Lessons"
+                      value={formatCount(stats.lessonsCompleted)}
+                      caption="All parts finished"
+                      color={ADMIN_COLORS.emerald}
+                    />
+                    <KpiTile
+                      icon="fitness_center"
+                      label="Practice runs"
+                      value={formatCount(stats.listeningRepetitions)}
+                      caption="Finished passes"
+                      color={ADMIN_COLORS.violet}
+                    />
+                    <KpiTile
+                      icon="smart_display"
+                      label="Videos"
+                      value={formatCount(stats.videosWatched)}
+                      caption="Marked watched"
+                      color={ADMIN_COLORS.violet}
+                    />
+                  </div>
 
-              <TablePanel
-                icon="group"
-                title="Students"
-                hint="Select a row for the student summary."
-                trailing={
-                  <SearchField
-                    value={query}
-                    onChange={setQuery}
-                    placeholder="Search this class"
-                    label="Search students in this class"
-                  />
-                }
-                footer={
-                  query.trim()
-                    ? `${formatCount(visibleMembers.length)} of ${formatCount(stats.studentCount)} students`
-                    : `${formatCount(stats.studentCount)} ${stats.studentCount === 1 ? "student" : "students"}`
-                }
-              >
-                <div className="overflow-x-auto">
-                  <table className="min-w-full border-collapse text-left">
-                    <caption className="sr-only">Students in {activeLabel}</caption>
-                    <thead className={THEAD}>
-                      <tr>
-                        <SortHeader label="User" column="name" sort={sort} dir={dir} onSort={handleSort} />
-                        <th scope="col" className={`${TH} text-left`}>
-                          Class
-                        </th>
-                        <SortHeader label="Last seen" column="lastLogin" sort={sort} dir={dir} onSort={handleSort} />
-                        <SortHeader label="Streak" column="streak" sort={sort} dir={dir} align="right" onSort={handleSort} />
-                        <SortHeader label="Courses" column="courses" sort={sort} dir={dir} align="right" onSort={handleSort} />
-                        <SortHeader label="Lessons" column="lessons" sort={sort} dir={dir} align="right" onSort={handleSort} />
-                        <SortHeader
-                          label="Practice runs"
-                          column="listening"
-                          sort={sort}
-                          dir={dir}
-                          align="right"
-                          onSort={handleSort}
-                        />
-                        <SortHeader label="Videos" column="videos" sort={sort} dir={dir} align="right" onSort={handleSort} />
-                      </tr>
-                    </thead>
-                    <tbody className="text-admin-body-md text-admin-ink">
-                      {visibleMembers.length === 0 ? (
-                        <tr>
-                          <td
-                            colSpan={8}
-                            className="px-space-16 py-space-48 text-center text-admin-body-md text-admin-ink-muted"
+                  {waitingHere.length > 0 ? (
+                    <TablePanel
+                      icon="hourglass_top"
+                      title="Waiting to sign up"
+                      hint={`These emails already belong to ${activeLabel}. They join this class when they sign in.`}
+                      color={ADMIN_COLORS.amber}
+                    >
+                      <ul className="flex flex-col">
+                        {waitingHere.map((row) => (
+                          <li
+                            key={row.email}
+                            className="flex h-11 items-center gap-space-8 border-t border-admin-hairline px-space-16 first:border-t-0 sm:px-space-20"
                           >
-                            {emptyMessage}
-                          </td>
-                        </tr>
-                      ) : (
-                        visibleMembers.map((member) => {
-                          const when = formatAbsoluteTime(member.lastLoginAt);
-                          const row = liveRows.find((item) => item.userId === member.userId);
-                          return (
-                            <tr
-                              key={member.userId}
-                              tabIndex={0}
-                              onClick={() => setDetailUserId(member.userId)}
-                              onKeyDown={(event) => {
-                                if (event.key === "Enter") setDetailUserId(member.userId);
-                              }}
-                              className={`${TR} cursor-pointer outline-none focus-visible:bg-admin-cobalt-wash/50`}
-                            >
-                              <td className="px-space-16 py-space-8">
-                                <div className="flex min-w-[12rem] flex-col">
-                                  <span className="font-semibold text-admin-ink transition-colors group-hover:text-admin-cobalt">
-                                    {member.displayName}
-                                  </span>
-                                  {member.email && member.email !== member.displayName ? (
-                                    <span className="truncate text-admin-body-sm text-admin-ink-subtle">
-                                      {member.email}
-                                    </span>
-                                  ) : null}
-                                </div>
+                            <MaterialIcon name="mail" className="text-[16px] text-admin-ink-faint" />
+                            <Mono className="truncate text-admin-ink">{row.email}</Mono>
+                          </li>
+                        ))}
+                      </ul>
+                    </TablePanel>
+                  ) : null}
+
+                  {classError ? (
+                    <div className="rounded-admin-card border border-admin-crimson-border bg-admin-crimson-wash px-space-16 py-space-12 text-admin-body-sm text-admin-crimson-ink">
+                      {classError}
+                    </div>
+                  ) : null}
+
+                  <TablePanel
+                    icon="group"
+                    title="Students"
+                    hint="Select a row for the student summary."
+                    trailing={
+                      <SearchField
+                        value={query}
+                        onChange={setQuery}
+                        placeholder="Search this class"
+                        label="Search students in this class"
+                      />
+                    }
+                    footer={
+                      query.trim()
+                        ? `${formatCount(visibleMembers.length)} of ${formatCount(stats.studentCount)} students`
+                        : `${formatCount(stats.studentCount)} ${stats.studentCount === 1 ? "student" : "students"}`
+                    }
+                  >
+                    <div className="overflow-x-auto">
+                      <table className="min-w-full border-collapse text-left">
+                        <caption className="sr-only">Students in {activeLabel}</caption>
+                        <thead className={THEAD}>
+                          <tr>
+                            <SortHeader label="User" column="name" sort={sort} dir={dir} onSort={handleSort} />
+                            <th scope="col" className={`${TH} text-left`}>
+                              Class
+                            </th>
+                            <SortHeader label="Last seen" column="lastLogin" sort={sort} dir={dir} onSort={handleSort} />
+                            <SortHeader label="Streak" column="streak" sort={sort} dir={dir} align="right" onSort={handleSort} />
+                            <SortHeader label="Courses" column="courses" sort={sort} dir={dir} align="right" onSort={handleSort} />
+                            <SortHeader label="Lessons" column="lessons" sort={sort} dir={dir} align="right" onSort={handleSort} />
+                            <SortHeader
+                              label="Practice runs"
+                              column="listening"
+                              sort={sort}
+                              dir={dir}
+                              align="right"
+                              onSort={handleSort}
+                            />
+                            <SortHeader label="Videos" column="videos" sort={sort} dir={dir} align="right" onSort={handleSort} />
+                          </tr>
+                        </thead>
+                        <tbody className="text-admin-body-md text-admin-ink">
+                          {visibleMembers.length === 0 ? (
+                            <tr>
+                              <td
+                                colSpan={8}
+                                className="px-space-16 py-space-48 text-center text-admin-body-md text-admin-ink-muted"
+                              >
+                                {emptyMessage}
                               </td>
-                              {row ? (
-                                <ClassCell
-                                  userId={row.userId}
-                                  studentName={row.displayName}
-                                  value={displayClass(row)}
-                                  suggestions={classOptions.map((option) => option.label)}
-                                  saving={savingClassIds.includes(row.userId)}
-                                  onSave={(next) => void saveClass(row, next)}
-                                />
-                              ) : (
-                                <td />
-                              )}
-                              <td className="whitespace-nowrap px-space-16 py-space-8 text-admin-body-sm tabular-nums">
-                                {when ? (
-                                  <time dateTime={member.lastLoginAt ?? undefined}>{when}</time>
-                                ) : (
-                                  <span className="text-admin-ink-subtle">Not seen yet</span>
-                                )}
-                              </td>
-                              <td className="whitespace-nowrap px-space-16 py-space-8 text-right">
-                                <span
-                                  className={`inline-flex items-center justify-end gap-space-4 font-semibold tabular-nums ${
-                                    member.streakDays > 0 ? "text-admin-ember-ink" : "text-admin-ink-faint"
-                                  }`}
-                                >
-                                  <MaterialIcon
-                                    name="local_fire_department"
-                                    className={`text-[18px] ${member.streakDays > 0 ? "text-admin-ember" : ""}`}
-                                    filled={member.streakDays > 0}
-                                  />
-                                  {member.streakDays}
-                                </span>
-                              </td>
-                              <CountCell value={member.coursesStarted} />
-                              <CountCell value={member.lessonsCompleted} />
-                              <CountCell value={member.listeningRepetitions} />
-                              <CountCell value={member.videosWatched} />
                             </tr>
-                          );
-                        })
-                      )}
-                    </tbody>
-                  </table>
-                </div>
-              </TablePanel>
-            </section>
+                          ) : (
+                            visibleMembers.map((member) => {
+                              const when = formatAbsoluteTime(member.lastLoginAt);
+                              const row = liveRows.find((item) => item.userId === member.userId);
+                              return (
+                                <tr
+                                  key={member.userId}
+                                  tabIndex={0}
+                                  onClick={() => setDetailUserId(member.userId)}
+                                  onKeyDown={(event) => {
+                                    if (event.key === "Enter") setDetailUserId(member.userId);
+                                  }}
+                                  className={`${TR} cursor-pointer outline-none focus-visible:bg-admin-cobalt-wash/50`}
+                                >
+                                  <td className="px-space-16 py-space-8">
+                                    <div className="flex min-w-[12rem] flex-col">
+                                      <span className="font-semibold text-admin-ink transition-colors group-hover:text-admin-cobalt">
+                                        {member.displayName}
+                                      </span>
+                                      {member.email && member.email !== member.displayName ? (
+                                        <span className="truncate text-admin-body-sm text-admin-ink-subtle">
+                                          {member.email}
+                                        </span>
+                                      ) : null}
+                                    </div>
+                                  </td>
+                                  {row ? (
+                                    <ClassCell
+                                      userId={row.userId}
+                                      studentName={row.displayName}
+                                      value={displayClass(row)}
+                                      suggestions={classOptions.map((option) => option.label)}
+                                      saving={savingClassIds.includes(row.userId)}
+                                      onSave={(next) => void saveClass(row, next)}
+                                    />
+                                  ) : (
+                                    <td />
+                                  )}
+                                  <td className="whitespace-nowrap px-space-16 py-space-8 text-admin-body-sm tabular-nums">
+                                    {when ? (
+                                      <time dateTime={member.lastLoginAt ?? undefined}>{when}</time>
+                                    ) : (
+                                      <span className="text-admin-ink-subtle">Not seen yet</span>
+                                    )}
+                                  </td>
+                                  <td className="whitespace-nowrap px-space-16 py-space-8 text-right">
+                                    <span
+                                      className={`inline-flex items-center justify-end gap-space-4 font-semibold tabular-nums ${
+                                        member.streakDays > 0 ? "text-admin-ember-ink" : "text-admin-ink-faint"
+                                      }`}
+                                    >
+                                      <MaterialIcon
+                                        name="local_fire_department"
+                                        className={`text-[18px] ${member.streakDays > 0 ? "text-admin-ember" : ""}`}
+                                        filled={member.streakDays > 0}
+                                      />
+                                      {member.streakDays}
+                                    </span>
+                                  </td>
+                                  <CountCell value={member.coursesStarted} />
+                                  <CountCell value={member.lessonsCompleted} />
+                                  <CountCell value={member.listeningRepetitions} />
+                                  <CountCell value={member.videosWatched} />
+                                </tr>
+                              );
+                            })
+                          )}
+                        </tbody>
+                      </table>
+                    </div>
+                  </TablePanel>
+                </section>
+              </>
+            )}
           </>
         )}
       </main>

@@ -317,3 +317,37 @@ export function classProgress(
     endsOn: day,
   };
 }
+
+/** A class whose level ended this many days ago or less, with no next level, still asks for dates. */
+export const FINISHED_GRACE_DAYS = 14;
+
+export type ClassDateGap = "no-schedule" | "no-levels" | "no-weekdays" | "no-next-level";
+
+export type ClassCalendarState =
+  | { kind: "needs-dates"; gap: ClassDateGap; progress: ClassProgress | null }
+  | {
+      kind: "active";
+      progress: Extract<ClassProgress, { kind: "running" | "upcoming" | "finished" }>;
+      /** Set when the current level is done and the next one already has a start date. */
+      nextStart: ClassLevelStart | null;
+    }
+  | { kind: "finished"; progress: Extract<ClassProgress, { kind: "finished" }> };
+
+/** Where a class stands on the admin calendar, and which dates it is missing. */
+export function classCalendarState(
+  schedule: ClassScheduleFields | null,
+  levelOrder: readonly { slug: string; lektionen: number }[],
+  today: string,
+): ClassCalendarState {
+  if (!schedule) return { kind: "needs-dates", gap: "no-schedule", progress: null };
+  const progress = classProgress(schedule, levelOrder, today);
+  if (progress.kind === "no-levels") return { kind: "needs-dates", gap: "no-levels", progress };
+  if (progress.kind === "no-weekdays") return { kind: "needs-dates", gap: "no-weekdays", progress };
+  if (progress.kind !== "finished") return { kind: "active", progress, nextStart: null };
+  const nextStart = schedule.levels.find((entry) => entry.startedOn > today) ?? null;
+  if (nextStart) return { kind: "active", progress, nextStart };
+  if (progress.finishedOn >= addScheduleDays(today, -FINISHED_GRACE_DAYS)) {
+    return { kind: "needs-dates", gap: "no-next-level", progress };
+  }
+  return { kind: "finished", progress };
+}
