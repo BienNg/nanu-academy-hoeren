@@ -5,6 +5,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, useTransition } from
 import { setAdminUserClass } from "@/app/admin/actions";
 import { AdminClassCalendar, type CalendarClass } from "@/components/admin/AdminClassCalendar";
 import { AdminClassSchedule, type ScheduleLevel } from "@/components/admin/AdminClassSchedule";
+import { AdminNotionSync } from "@/components/admin/AdminNotionSync";
 import { ClassCell } from "@/components/admin/AdminUsersDashboard";
 import { AdminPageHeader, MaterialIcon } from "@/components/admin/AdminShell";
 import {
@@ -30,6 +31,7 @@ import {
 } from "@/lib/admin-detail";
 import type { AdminClassLeagueData } from "@/lib/class-quest-store";
 import type { ClassSchedule } from "@/lib/class-schedule";
+import type { NotionSyncReport } from "@/lib/notion-sync-store";
 import {
   ADMIN_CLASS_SELECT_EVENT,
   classKey,
@@ -117,6 +119,8 @@ type AdminClassStatsProps = {
   schedulesReady?: boolean;
   scheduleLevels?: readonly ScheduleLevel[];
   canEditSchedule?: boolean;
+  /** Owners and staff only. */
+  notionSync?: { report: NotionSyncReport | null; configured: boolean } | null;
   /** Server time, so "today" matches between server and client render. */
   now: string;
 };
@@ -144,6 +148,7 @@ export function AdminClassStats({
   schedulesReady = true,
   scheduleLevels = [],
   canEditSchedule = false,
+  notionSync = null,
   now,
 }: AdminClassStatsProps) {
   const router = useRouter();
@@ -375,6 +380,14 @@ export function AdminClassStats({
             Cloud progress is not configured. This view only includes learners who have synced
             progress to Supabase.
           </div>
+        ) : null}
+
+        {notionSync ? (
+          <AdminNotionSync
+            report={notionSync.report}
+            configured={notionSync.configured}
+            levelLabel={(slug) => scheduleLevels.find((level) => level.slug === slug)?.label ?? slug}
+          />
         ) : null}
 
         {rows.length === 0 && classOptions.length === 0 ? (

@@ -1,4 +1,5 @@
 import { isAdminUser } from "./admins";
+import { classKey, normalizeClassName } from "./class-schedule";
 import {
   activeStreakDays,
   normalizeGrantEmail,
@@ -78,17 +79,7 @@ export type AdminClassOption = {
   count: number;
 };
 
-export function normalizeClassName(value: string): string {
-  return value
-    .replace(/[\u0000-\u001F\u007F]/g, "")
-    .trim()
-    .replace(/\s+/g, " ");
-}
-
-/** Case-insensitive grouping key. An empty key means the student has no class. */
-export function classKey(value: string | null | undefined): string {
-  return normalizeClassName(value ?? "").toLocaleLowerCase("vi");
-}
+export { classKey, normalizeClassName };
 
 /** Classes page with this class's tab selected. */
 export function adminClassPageHref(className: string): string {
@@ -2546,6 +2537,15 @@ function listAdminHealthEnv(): AdminHealthCheck[] {
       detail: slack
         ? "SLACK_NEW_USER_WEBHOOK_URL is set."
         : "Not set. New-user Slack pings are off.",
+    },
+    {
+      id: "notion-token",
+      label: "NOTION_TOKEN",
+      group: "env",
+      status: envPresent(process.env.NOTION_TOKEN) ? "ok" : "warn",
+      detail: envPresent(process.env.NOTION_TOKEN)
+        ? "Set. Classes and paid students sync from Notion daily."
+        : "Not set. The Notion class sync is off.",
     },
   ];
 }

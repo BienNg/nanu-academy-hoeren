@@ -4,6 +4,7 @@ import { projectStudentDetail } from "@/lib/admin-detail";
 import { classKey } from "@/lib/admin-overview";
 import {
   classSessionDays,
+  levelSlots,
   scheduleToday,
   type ClassSchedule,
 } from "@/lib/class-schedule";
@@ -119,10 +120,17 @@ export type TeacherStudentRating = {
 
 const VI_SHORT_WEEKDAY = ["CN", "T2", "T3", "T4", "T5", "T6", "T7"] as const;
 
-function scheduleLine(schedule: ClassSchedule): string | null {
-  if (schedule.weekdays.length === 0) return null;
-  const days = schedule.weekdays.map((day) => VI_SHORT_WEEKDAY[day % 7]).join(" & ");
-  return schedule.sessionStart ? `${days} · ${schedule.sessionStart}` : days;
+/** "T2 & T4 · 19:30", or "T2 19:30 & T5 20:00" when the days start at different times. */
+function scheduleLine(schedule: ClassSchedule, levelSlug: string | null): string | null {
+  const slots = levelSlots(schedule, schedule.levels.find((entry) => entry.level === levelSlug) ?? null);
+  if (slots.length === 0) return null;
+  const starts = new Set(slots.map((slot) => slot.start));
+  if (starts.size > 1) {
+    return slots.map((slot) => `${VI_SHORT_WEEKDAY[slot.weekday % 7]}${slot.start ? ` ${slot.start}` : ""}`).join(" & ");
+  }
+  const days = slots.map((slot) => VI_SHORT_WEEKDAY[slot.weekday % 7]).join(" & ");
+  const start = slots[0].start;
+  return start ? `${days} · ${start}` : days;
 }
 
 function levelOrder() {
@@ -399,7 +407,7 @@ async function loadTeacherClass(key: string): Promise<TeacherClass | null> {
     name,
     levelSlug,
     levelLabel: levels.find((level) => level.slug === levelSlug)?.level ?? null,
-    scheduleLine: schedule ? scheduleLine(schedule) : null,
+    scheduleLine: schedule ? scheduleLine(schedule, levelSlug) : null,
     classLektion: last?.lektion ?? null,
     sessions,
     students,

@@ -18,10 +18,13 @@ import {
   emptyClassSchedule,
   formatScheduleDay,
   isScheduleDay,
+  levelOn,
+  levelSlots,
   scheduleToday,
   type ClassProgress,
   type ClassSchedule,
   type ClassScheduleFields,
+  type ClassSlot,
 } from "@/lib/class-schedule";
 import { ADMIN_COLORS } from "@/lib/admin-tokens";
 
@@ -66,6 +69,11 @@ function clockLabel(format: ClassScheduleFields["format"]): string {
 
 function weekdayList(weekdays: readonly number[]): string {
   return weekdays.map((day) => CLASS_WEEKDAY_LABEL[day - 1]).join(" · ");
+}
+
+/** "Mon 19:30 · Thu 20:00" */
+function slotList(slots: readonly ClassSlot[]): string {
+  return slots.map((slot) => `${CLASS_WEEKDAY_LABEL[slot.weekday - 1]}${slot.start ? ` ${slot.start}` : ""}`).join(" · ");
 }
 
 function dayLabel(day: string, today: string): string {
@@ -116,8 +124,10 @@ export function AdminClassSchedule({
   /** Open with the editor showing, e.g. when the calendar asks for missing dates. */
   startEditing?: boolean;
 }) {
+  const fromNotion = schedule?.source === "notion";
+  const editable = canEdit && !fromNotion;
   const [draft, setDraft] = useState<ClassScheduleFields | null>(() =>
-    openInEditor && canEdit && ready ? fieldsOf(schedule) : null,
+    openInEditor && editable && ready ? fieldsOf(schedule) : null,
   );
   const [skipInput, setSkipInput] = useState("");
   const [saving, setSaving] = useState(false);
@@ -177,8 +187,9 @@ export function AdminClassSchedule({
       <div className="flex items-center gap-space-8">
         <IconTile icon="calendar_month" color={ADMIN_COLORS.emerald} />
         <h3 className="text-admin-label-sm uppercase text-admin-ink-subtle">Schedule</h3>
+        {fromNotion ? <Badge tone="cobalt">From Notion</Badge> : null}
       </div>
-      {canEdit && !draft && schedule ? (
+      {editable && !draft && schedule ? (
         <Button icon="edit" onClick={() => startEditing()}>
           Edit
         </Button>
@@ -252,6 +263,9 @@ export function AdminClassSchedule({
   const currentLevel = progress.kind === "running" || progress.kind === "finished" || progress.kind === "no-weekdays"
     ? progress.level
     : null;
+  const runningEntry = levelOn(saved, today);
+  const slots = levelSlots(saved, runningEntry);
+  const minutes = runningEntry?.minutes ?? saved.sessionMinutes ?? DEFAULT_SESSION_MINUTES;
 
   return (
     <section aria-label="Class schedule" className={`${CARD} flex flex-col gap-space-16 p-space-16 sm:p-space-20`}>
@@ -261,7 +275,8 @@ export function AdminClassSchedule({
           progress={progress}
           today={today}
           levelLabel={levelLabel}
-          onStartNext={canEdit ? (level) => startEditing(level) : undefined}
+          onStartNext={editable ? (level) => startEditing(level) : undefined}
+          fromNotion={fromNotion}
         />
 
         <dl className="grid grid-cols-[auto_minmax(0,1fr)] gap-x-space-16 gap-y-space-8 text-admin-body-sm">
@@ -271,11 +286,21 @@ export function AdminClassSchedule({
           </dd>
           <dt className={LABEL}>Days</dt>
           <dd className="text-admin-ink">
-            {saved.weekdays.length > 0 ? weekdayList(saved.weekdays) : <span className="text-admin-ink-faint">Not set</span>}
+            {fromNotion && slots.length > 0 ? (
+              slotList(slots)
+            ) : saved.weekdays.length > 0 ? (
+              weekdayList(saved.weekdays)
+            ) : (
+              <span className="text-admin-ink-faint">Not set</span>
+            )}
           </dd>
           <dt className={LABEL}>Time</dt>
           <dd className="text-admin-ink">
-            {sessionTimeLine(saved) ? (
+            {fromNotion ? (
+              <>
+                {minutes} min <span className="text-admin-ink-subtle">({clockLabel(saved.format)})</span>
+              </>
+            ) : sessionTimeLine(saved) ? (
               <>
                 {sessionTimeLine(saved)}{" "}
                 <span className="text-admin-ink-subtle">({clockLabel(saved.format)})</span>
@@ -293,6 +318,7 @@ export function AdminClassSchedule({
                     <Badge tone={entry.level === currentLevel ? "emerald" : "neutral"}>{levelLabel(entry.level)}</Badge>
                     <span className={entry.level === currentLevel ? "text-admin-ink" : "text-admin-ink-subtle"}>
                       {entry.startedOn > today ? "starts" : "since"} {formatScheduleDay(entry.startedOn)}
+                      {entry.endsOn ? ` · until ${formatScheduleDay(entry.endsOn)}` : ""}
                     </span>
                   </li>
                 ))}
@@ -333,11 +359,13 @@ function ProgressSummary({
   today,
   levelLabel,
   onStartNext,
+  fromNotion = false,
 }: {
   progress: ClassProgress;
   today: string;
   levelLabel: (slug: string) => string;
   onStartNext?: (level: string) => void;
+  fromNotion?: boolean;
 }) {
   if (progress.kind === "running") {
     const done = progress.lektion - 1;
@@ -371,7 +399,11 @@ function ProgressSummary({
         <p className="font-admin-display text-admin-metric text-admin-ink">{levelLabel(progress.level)} done</p>
         <p className="text-admin-body-sm text-admin-ink-subtle">
           Lektion {progress.total} was on {formatScheduleDay(progress.finishedOn)}.
-          {nextLevel ? ` Add the start date of ${levelLabel(nextLevel)}.` : ""}
+          {nextLevel
+            ? fromNotion
+              ? ` ${levelLabel(nextLevel)} shows up here once it has a Begin date in Notion.`
+              : ` Add the start date of ${levelLabel(nextLevel)}.`
+            : ""}
         </p>
         {nextLevel && onStartNext ? (
           <div>
@@ -398,9 +430,13 @@ function ProgressSummary({
     <div className="flex flex-col gap-space-8">
       <p className={LABEL}>Next lesson</p>
       <p className="text-admin-body-md text-admin-ink-subtle">
-        {progress.kind === "no-levels"
-          ? "Add the level the class is on and its start date."
-          : "Pick the class days to work out the next Lektion."}
+        {fromNotion
+          ? progress.kind === "no-levels"
+            ? "Notion has no level with a Begin date for this class."
+            : "Notion has no class days for this level. Add them in the Schedule DB."
+          : progress.kind === "no-levels"
+            ? "Add the level the class is on and its start date."
+            : "Pick the class days to work out the next Lektion."}
       </p>
     </div>
   );

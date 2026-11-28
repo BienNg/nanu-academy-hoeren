@@ -97,6 +97,8 @@
     "src/lib/class-schedule.ts",
     "src/lib/class-schedule.test.ts",
     "src/lib/session-ratings.ts",
-    "src/lib/session-ratings.test.ts"
+    "src/lib/session-ratings.test.ts",
+    "src/lib/notion-sync.ts",
+    "src/lib/notion-sync.test.ts"
   ]
 }

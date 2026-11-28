@@ -12,6 +12,7 @@ import {
   classSessionDays,
   formatScheduleDay,
   isoWeekday,
+  levelSlots,
   scheduleToday,
   type ClassCalendarState,
   type ClassSchedule,
@@ -267,7 +268,13 @@ export function AdminClassCalendar({
             <ul className="flex flex-col py-space-4">
               {missing.map((entry) => (
                 <li key={entry.key}>
-                  {canEdit ? (
+                  {entry.schedule?.source === "notion" ? (
+                    <div className="flex flex-wrap items-center gap-x-space-12 gap-y-space-4 px-space-16 py-space-8 sm:px-space-20">
+                      <ClassName entry={entry} />
+                      <Badge tone="crimson">{gapLine(entry.state, levelLabel)}</Badge>
+                      <span className="ml-auto text-admin-body-sm text-admin-ink-subtle">Fix in Notion, then sync</span>
+                    </div>
+                  ) : canEdit ? (
                     <button
                       type="button"
                       onClick={() => onOpenClass(entry.key, true)}
@@ -556,9 +563,14 @@ function ClassDetails({
     });
   }
   if (schedule?.format) rows.push({ label: "Where", value: CLASS_FORMAT_LABEL[schedule.format] });
-  if (schedule && schedule.weekdays.length > 0) {
-    rows.push({ label: "Days", value: schedule.weekdays.map((day) => CLASS_WEEKDAY_LABEL[day - 1]).join(" · ") });
+  const slots = schedule ? levelSlots(schedule, schedule.levels.find((entry) => entry.level === level) ?? null) : [];
+  if (slots.length > 0) {
+    rows.push({
+      label: "Days",
+      value: slots.map((slot) => `${CLASS_WEEKDAY_LABEL[slot.weekday - 1]}${slot.start ? ` ${slot.start}` : ""}`).join(" · "),
+    });
   }
+  if (schedule?.source === "notion") rows.push({ label: "Source", value: "Notion" });
 
   return (
     <div className="flex flex-col gap-space-12">

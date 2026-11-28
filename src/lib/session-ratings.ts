@@ -6,10 +6,10 @@
 
 import {
   CLASS_FORMAT_TIME_ZONE,
-  DEFAULT_SESSION_MINUTES,
   addScheduleDays,
   classSessionDays,
   scheduleToday,
+  sessionTimeOn,
   type ClassScheduleFields,
 } from "./class-schedule";
 
@@ -87,10 +87,9 @@ export function zonedTimeToInstant(day: string, time: string, timeZone: string):
 /** When the class session on `day` ends. Without a start time: 23:59 local. */
 export function sessionEndsAt(schedule: ClassScheduleFields, day: string): Date {
   const timeZone = CLASS_FORMAT_TIME_ZONE[schedule.format ?? "online_vn"];
-  if (!schedule.sessionStart) return zonedTimeToInstant(day, "23:59", timeZone);
-  const start = zonedTimeToInstant(day, schedule.sessionStart, timeZone);
-  const minutes = schedule.sessionMinutes ?? DEFAULT_SESSION_MINUTES;
-  return new Date(start.getTime() + minutes * MINUTE_MS);
+  const { start, minutes } = sessionTimeOn(schedule, day);
+  if (!start) return zonedTimeToInstant(day, "23:59", timeZone);
+  return new Date(zonedTimeToInstant(day, start, timeZone).getTime() + minutes * MINUTE_MS);
 }
 
 export type OpenRatingSession = {

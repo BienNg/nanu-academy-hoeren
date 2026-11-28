@@ -3,6 +3,10 @@
     {
       "path": "/api/push/remind",
       "schedule": "0 12 * * *"
+    },
+    {
+      "path": "/api/notion-sync",
+      "schedule": "0 22 * * *"
     }
   ]
 }

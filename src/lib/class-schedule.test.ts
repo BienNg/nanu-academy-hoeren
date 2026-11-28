@@ -2,12 +2,14 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import {
   classProgress,
+  classSessionDays,
   formatScheduleDay,
   isScheduleDay,
   normalizeClassSchedule,
   readSessionStart,
   scheduleToday,
   sessionEndTime,
+  sessionTimeOn,
   type ClassScheduleFields,
 } from "./class-schedule.js";
 
@@ -186,6 +188,68 @@ test("a level whose last Lektion is past is finished", () => {
     "2026-10-12",
   );
   assert.equal(running.kind === "running" && running.endsOn, "2026-10-12");
+});
+
+test("a level's own slots replace the class weekdays", () => {
+  const progress = classProgress(
+    schedule({ levels: [{ level: "a1-1", startedOn: "2026-10-05", slots: [{ weekday: 2, start: "18:00" }] }] }),
+    LEVELS,
+    "2026-10-05",
+  );
+  assert.equal(progress.kind === "running" && progress.nextOn, "2026-10-06");
+});
+
+test("a level stops at its end date", () => {
+  assert.deepEqual(
+    classProgress(
+      schedule({ levels: [{ level: "a1-1", startedOn: "2026-10-05", endsOn: "2026-10-08" }] }),
+      LEVELS,
+      "2026-10-09",
+    ),
+    { kind: "finished", level: "a1-1", startedOn: "2026-10-05", total: 20, finishedOn: "2026-10-08", nextLevel: "a1-2" },
+  );
+});
+
+test("each weekday has its own start time and each level its length", () => {
+  const timed = schedule({
+    sessionStart: "07:00",
+    levels: [
+      {
+        level: "a1-1",
+        startedOn: "2026-10-05",
+        slots: [
+          { weekday: 1, start: "19:30" },
+          { weekday: 4, start: "20:00" },
+        ],
+        minutes: 120,
+      },
+    ],
+  });
+  assert.deepEqual(sessionTimeOn(timed, "2026-10-08"), { start: "20:00", minutes: 120 });
+  assert.deepEqual(sessionTimeOn(timed, "2026-10-05"), { start: "19:30", minutes: 120 });
+  assert.deepEqual(sessionTimeOn(schedule({ sessionStart: "07:00" }), "2026-10-05"), { start: "07:00", minutes: 90 });
+});
+
+test("session days follow each level's own weekdays", () => {
+  const days = classSessionDays(
+    schedule({
+      levels: [
+        { level: "a2-1", startedOn: "2026-10-05", slots: [{ weekday: 1, start: null }] },
+        { level: "a1-2", startedOn: "2026-10-19", slots: [{ weekday: 3, start: null }] },
+      ],
+    }),
+    LEVELS,
+    "2026-10-01",
+    "2026-10-22",
+  );
+  assert.deepEqual(
+    days.map((day) => [day.day, day.level, day.lektion]),
+    [
+      ["2026-10-05", "a2-1", 1],
+      ["2026-10-12", "a2-1", 2],
+      ["2026-10-21", "a1-2", 1],
+    ],
+  );
 });
 
 test("missing pieces say what to fill in", () => {

@@ -3,6 +3,7 @@ import { getSupabaseAdmin } from "@/lib/progress-store";
 import {
   isClassFormat,
   isScheduleDay,
+  readClassLevel,
   readSessionMinutes,
   readSessionStart,
   type ClassLevelStart,
@@ -14,6 +15,9 @@ const TABLE = "class_schedules";
 const COLUMNS = "class_key, class_name, format, weekdays, levels, skipped_dates, updated_at";
 /** Session time columns come from a later run of class_schedules.sql. Older tables fall back to COLUMNS. */
 const COLUMNS_WITH_TIME = `${COLUMNS}, session_start, session_minutes`;
+/** `source` comes from supabase/notion_sync.sql. */
+const COLUMNS_WITH_SOURCE = `${COLUMNS_WITH_TIME}, source`;
+const COLUMN_VARIANTS = [COLUMNS_WITH_SOURCE, COLUMNS_WITH_TIME, COLUMNS];
 
 type ClassScheduleRow = {
   class_key?: unknown;
@@ -25,19 +29,23 @@ type ClassScheduleRow = {
   updated_at?: unknown;
   session_start?: unknown;
   session_minutes?: unknown;
+  source?: unknown;
 };
 
 function missingTimeColumns(message: string): boolean {
   return /session_start|session_minutes/i.test(message);
 }
 
+function missingSourceColumn(message: string): boolean {
+  return /\bsource\b/i.test(message) && /does not exist|schema cache|could not find/i.test(message);
+}
+
 function classScheduleFromRow(row: ClassScheduleRow): ClassSchedule | null {
   if (typeof row.class_key !== "string" || !row.class_key) return null;
   const levels: ClassLevelStart[] = [];
   for (const item of Array.isArray(row.levels) ? row.levels : []) {
-    if (!item || typeof item !== "object") continue;
-    const { level, startedOn } = item as Record<string, unknown>;
-    if (typeof level === "string" && isScheduleDay(startedOn)) levels.push({ level, startedOn });
+    const entry = readClassLevel(item);
+    if (entry) levels.push(entry);
   }
   return {
     classKey: row.class_key,
@@ -51,6 +59,7 @@ function classScheduleFromRow(row: ClassScheduleRow): ClassSchedule | null {
     sessionStart: readSessionStart(row.session_start),
     sessionMinutes: readSessionMinutes(row.session_minutes),
     updatedAt: typeof row.updated_at === "string" ? row.updated_at : null,
+    source: row.source === "notion" ? "notion" : null,
   };
 }
 
@@ -58,16 +67,24 @@ function missingTable(message: string): boolean {
   return /does not exist|schema cache|could not find/i.test(message);
 }
 
-/** `null` means the table could not be read. A few hundred bytes per class. */
-export async function listClassSchedules(): Promise<ClassSchedule[] | null> {
+/**
+ * Rows for these class keys, or every row when `keys` is omitted. `null` means
+ * the table could not be read. Up to about a kilobyte per class once Notion
+ * levels carry their weekday slots.
+ */
+async function readClassScheduleRows(keys?: readonly string[]): Promise<ClassSchedule[] | null> {
   const supabase = getSupabaseAdmin();
   if (!supabase) return [];
-  let result: { data: ClassScheduleRow[] | null; error: { message: string } | null } = await supabase
-    .from(TABLE)
-    .select(COLUMNS_WITH_TIME)
-    .limit(1000);
-  if (result.error && missingTimeColumns(result.error.message)) {
-    result = await supabase.from(TABLE).select(COLUMNS).limit(1000);
+  if (keys && keys.length === 0) return [];
+  let result: { data: ClassScheduleRow[] | null; error: { message: string } | null } = {
+    data: null,
+    error: null,
+  };
+  for (const columns of COLUMN_VARIANTS) {
+    const query = supabase.from(TABLE).select(columns);
+    result = await (keys ? query.in("class_key", [...keys]) : query.limit(1000)).returns<ClassScheduleRow[]>();
+    if (!result.error) break;
+    if (!missingSourceColumn(result.error.message) && !missingTimeColumns(result.error.message)) break;
   }
   const { data, error } = result;
   if (error) {
@@ -80,6 +97,58 @@ export async function listClassSchedules(): Promise<ClassSchedule[] | null> {
     if (schedule) schedules.push(schedule);
   }
   return schedules;
+}
+
+export function listClassSchedules(): Promise<ClassSchedule[] | null> {
+  return readClassScheduleRows();
+}
+
+/** Only the classes the Notion sync touches. */
+export function readClassSchedules(keys: readonly string[]): Promise<ClassSchedule[] | null> {
+  return readClassScheduleRows(keys);
+}
+
+/** True when the Notion sync owns this class. One tiny read, for the admin save action only. */
+export async function isNotionClassSchedule(key: string): Promise<boolean> {
+  const supabase = getSupabaseAdmin();
+  if (!supabase) return false;
+  const { data, error } = await supabase.from(TABLE).select("source").eq("class_key", key).maybeSingle();
+  if (error) return false;
+  return (data as { source?: unknown } | null)?.source === "notion";
+}
+
+/**
+ * One upsert for every class the Notion sync changed. Needs the `source`
+ * column from supabase/notion_sync.sql.
+ */
+export async function upsertSyncedClassSchedules(
+  schedules: readonly Omit<ClassSchedule, "updatedAt">[],
+): Promise<void> {
+  if (schedules.length === 0) return;
+  const supabase = getSupabaseAdmin();
+  if (!supabase) throw new Error("Cloud progress is not configured.");
+  const now = new Date().toISOString();
+  const { error } = await supabase.from(TABLE).upsert(
+    schedules.map((schedule) => ({
+      class_key: schedule.classKey,
+      class_name: schedule.className,
+      format: schedule.format,
+      weekdays: schedule.weekdays,
+      levels: schedule.levels,
+      skipped_dates: schedule.skippedDates,
+      session_start: schedule.sessionStart ?? null,
+      session_minutes: schedule.sessionStart ? (schedule.sessionMinutes ?? null) : null,
+      source: "notion",
+      updated_at: now,
+    })),
+    { onConflict: "class_key" },
+  );
+  if (error) {
+    if (missingSourceColumn(error.message) || missingTable(error.message)) {
+      throw new Error("Run supabase/class_schedules.sql and supabase/notion_sync.sql once.");
+    }
+    throw new Error(`Could not save the synced schedules (${error.message}).`);
+  }
 }
 
 export async function upsertClassSchedule(

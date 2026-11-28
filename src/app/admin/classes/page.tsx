@@ -5,6 +5,7 @@ import { buildAdminCourseCatalog } from "@/lib/admin-catalog";
 import { limitAdminClassLeague } from "@/lib/admin-class-league";
 import { readAdminClassLeague } from "@/lib/class-quest-store";
 import { listClassSchedules } from "@/lib/class-schedule-store";
+import { isNotionSyncConfigured, readNotionSyncReport } from "@/lib/notion-sync-store";
 import {
   classKey,
   rowsForClassScope,
@@ -65,6 +66,8 @@ export default async function AdminClassesPage({
     ? await readAdminClassLeague()
     : { ready: false, podiumsReady: false, league: null };
   const allSchedules = storeConfigured ? await listClassSchedules() : [];
+  const canSync = storeConfigured && access.role !== "teacher";
+  const notionReport = canSync ? await readNotionSyncReport() : null;
   const schedules = (allSchedules ?? []).filter(
     (schedule) => !access.teacherClassKeys || access.teacherClassKeys.has(schedule.classKey),
   );
@@ -92,6 +95,7 @@ export default async function AdminClassesPage({
       schedulesReady={allSchedules !== null}
       scheduleLevels={scheduleLevels}
       canEditSchedule={access.role !== "teacher"}
+      notionSync={canSync ? { report: notionReport, configured: isNotionSyncConfigured() } : null}
       now={new Date().toISOString()}
       pending={(pending ?? [])
         .filter(

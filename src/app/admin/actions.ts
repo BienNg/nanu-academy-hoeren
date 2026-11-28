@@ -30,7 +30,8 @@ import {
 import { getAvailableBerufe, getSessionClips } from "@/lib/content";
 import { deleteGrammarWorldRuns } from "@/lib/grammar-world-runs-store";
 import { normalizeClassSchedule, type ClassSchedule } from "@/lib/class-schedule";
-import { CLASS_SCHEDULES_TAG, upsertClassSchedule } from "@/lib/class-schedule-store";
+import { CLASS_SCHEDULES_TAG, isNotionClassSchedule, upsertClassSchedule } from "@/lib/class-schedule-store";
+import { NOTION_SYNC_TAG, runNotionSync, type NotionSyncReport } from "@/lib/notion-sync-store";
 import {
   deleteUserDuelXp,
   forgetStudiedClips,
@@ -876,6 +877,9 @@ export async function saveAdminClassSchedule(
   if (!key || name.length > CLASS_NAME_MAX_LENGTH) {
     return { ok: false, error: "Pick a class first." };
   }
+  if (await isNotionClassSchedule(key)) {
+    return { ok: false, error: "This class comes from Notion. Change it in Notion, then sync." };
+  }
   const fields = normalizeClassSchedule(
     input,
     getCefrLevels().map((level) => level.slug),
@@ -891,6 +895,21 @@ export async function saveAdminClassSchedule(
     const message = error instanceof Error ? error.message : "Could not save the class schedule.";
     return { ok: false, error: message };
   }
+}
+
+/** Owners and staff. Same run as the daily cron. */
+export async function runAdminNotionSync(): Promise<
+  { ok: true; report: NotionSyncReport } | { ok: false; error: string; report?: NotionSyncReport }
+> {
+  if (!(await requireDashboardAdmin())) {
+    return { ok: false, error: "Only owners and staff can sync from Notion." };
+  }
+  const { report, schedulesChanged, accessChanged } = await runNotionSync("manual");
+  updateTag(NOTION_SYNC_TAG);
+  if (schedulesChanged) updateTag(CLASS_SCHEDULES_TAG);
+  if (accessChanged) revalidateAdmin();
+  revalidatePath("/admin/classes");
+  return report.ok ? { ok: true, report } : { ok: false, error: report.error ?? "The sync failed.", report };
 }
 
 export async function setAdminUserStaff(
