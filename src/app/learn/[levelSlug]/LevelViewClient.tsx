@@ -1337,6 +1337,44 @@ function lockedBubbleShift(anchor: HTMLElement): number {
   return left - idealLeft;
 }
 
+/** Room the start card needs under or over a stop, including its tail. */
+const START_CARD_PX = 188;
+const START_CARD_WITH_CLASSMATES_PX = 236;
+
+/** Pixels from the viewport top that the open Lektion must stay below. */
+function stickyCover(): number {
+  const header = document.querySelector<HTMLElement>("header");
+  const banner = document.querySelector<HTMLElement>("[data-lesson-banner]");
+  const headerBottom = header?.getBoundingClientRect().bottom ?? 0;
+  const bannerHeight = banner?.getBoundingClientRect().height ?? 0;
+  return headerBottom + bannerHeight + 12;
+}
+
+/** The sticky lesson bar and the tab bar. The card stays between them. */
+function bubbleLimits(): { top: number; bottom: number } {
+  const nav = document.querySelector<HTMLElement>("nav[aria-label='Điều hướng chính']");
+  const banner = document.querySelector<HTMLElement>("[data-lesson-banner]");
+  return {
+    top: banner?.getBoundingClientRect().bottom ?? 0,
+    bottom: (nav?.getBoundingClientRect().top ?? window.innerHeight) - 8,
+  };
+}
+
+/**
+ * The card hangs under the stop. On the last stops there is no page left
+ * below the tab bar, so the card opens above the stop instead of falling
+ * off the screen.
+ */
+function bubbleSide(anchor: HTMLElement, cardHeight: number): "above" | "below" {
+  const rect = anchor.getBoundingClientRect();
+  const limits = bubbleLimits();
+  const spaceBelow = limits.bottom - rect.bottom - 8;
+  const spaceAbove = rect.top - limits.top - 8;
+  if (spaceBelow >= cardHeight) return "below";
+  if (spaceAbove >= cardHeight) return "above";
+  return spaceAbove > spaceBelow ? "above" : "below";
+}
+
 export function LessonStartCard({
   title,
   exercise,
@@ -1346,6 +1384,7 @@ export function LessonStartCard({
   href,
   onStart,
   arrowShift = 0,
+  above = false,
 }: {
   title: string;
   exercise: string;
@@ -1356,6 +1395,8 @@ export function LessonStartCard({
   onStart?: () => void;
   /** Moves the tail back onto the node when the card itself is shifted. */
   arrowShift?: number;
+  /** The card is above the stop, so the tail points down. */
+  above?: boolean;
 }) {
   const label = xp === null ? "BẮT ĐẦU" : `BẮT ĐẦU  +${xp} XP`;
   const buttonClass =
@@ -1365,10 +1406,13 @@ export function LessonStartCard({
       <svg
         aria-hidden="true"
         viewBox="0 0 24 12"
-        className="absolute -top-[11px] h-3 w-6 -translate-x-1/2"
+        className={`absolute h-3 w-6 -translate-x-1/2 ${above ? "-bottom-[11px]" : "-top-[11px]"}`}
         style={{ left: `calc(50% - ${arrowShift}px)` }}
       >
-        <path d="M1.2 12 L12 1.2 L22.8 12 Z" style={{ fill: "var(--path-accent)" }} />
+        <path
+          d={above ? "M1.2 0 L12 10.8 L22.8 0 Z" : "M1.2 12 L12 1.2 L22.8 12 Z"}
+          style={{ fill: "var(--path-accent)" }}
+        />
       </svg>
       <div className="rounded-2xl bg-[var(--path-accent)] px-4 pt-3.5 pb-3.5 text-white">
         <p className="text-[17px] font-extrabold leading-6">{title}</p>
@@ -1393,12 +1437,14 @@ function StartNodeBubble({
   offer,
   classmates,
   shift,
+  above,
   bubbleId,
   reduceMotion,
 }: {
   offer: StartOffer;
   classmates: ClassmateFinish | null;
   shift: number;
+  above: boolean;
   bubbleId: string;
   reduceMotion: boolean;
 }) {
@@ -1406,21 +1452,24 @@ function StartNodeBubble({
   const pop = reduceMotion
     ? { duration: 0.15 }
     : { type: "spring" as const, stiffness: 560, damping: 16, mass: 0.52 };
+  const fromY = above ? 10 : -10;
 
   return (
     <motion.div
       id={bubbleId}
       role="dialog"
       aria-label={offer.title}
-      initial={reduceMotion ? { opacity: 0 } : { opacity: 0, y: -10, scale: 0.82, x }}
+      initial={reduceMotion ? { opacity: 0 } : { opacity: 0, y: fromY, scale: 0.82, x }}
       animate={{ opacity: 1, y: 0, scale: 1, x }}
-      exit={reduceMotion ? { opacity: 0 } : { opacity: 0, y: -6, scale: 0.9, x }}
+      exit={reduceMotion ? { opacity: 0 } : { opacity: 0, y: above ? 6 : -6, scale: 0.9, x }}
       transition={pop}
       style={{
-        transformOrigin: `calc(50% - ${shift}px) 0px`,
+        transformOrigin: `calc(50% - ${shift}px) ${above ? "100%" : "0px"}`,
         filter: "drop-shadow(0 3px 0 rgba(3,105,161,0.35)) drop-shadow(0 10px 18px rgba(3,105,161,0.28))",
       }}
-      className="absolute top-[calc(100%+8px)] left-1/2 z-30 w-[min(18.5rem,calc(100vw-2rem))]"
+      className={`absolute left-1/2 z-30 w-[min(18.5rem,calc(100vw-2rem))] ${
+        above ? "bottom-[calc(100%+8px)]" : "top-[calc(100%+8px)]"
+      }`}
     >
       <div className="relative w-full">
         <LessonStartCard
@@ -1431,6 +1480,7 @@ function StartNodeBubble({
           classmates={classmates}
           href={offer.href}
           arrowShift={shift}
+          above={above}
         />
       </div>
     </motion.div>
@@ -1444,12 +1494,14 @@ function LockedNodeBubble({
   title,
   message = "Hoàn thành các bài phía trên để mở khóa!",
   shift,
+  above,
   bubbleId,
   reduceMotion,
 }: {
   title: string;
   message?: string;
   shift: number;
+  above: boolean;
   bubbleId: string;
   reduceMotion: boolean;
 }) {
@@ -1457,32 +1509,41 @@ function LockedNodeBubble({
   const pop = reduceMotion
     ? { duration: 0.15 }
     : { type: "spring" as const, stiffness: 560, damping: 16, mass: 0.52 };
+  const fromY = above ? 4 : -4;
 
   return (
     <motion.div
       id={bubbleId}
-      initial={reduceMotion ? { opacity: 0, x } : { opacity: 0, scale: 0.42, y: -4, x }}
+      initial={reduceMotion ? { opacity: 0, x } : { opacity: 0, scale: 0.42, y: fromY, x }}
       animate={reduceMotion ? { opacity: 1, x } : { opacity: 1, scale: 1, y: 0, x }}
       exit={
         reduceMotion
           ? { opacity: 0, x, transition: { duration: 0.12 } }
-          : { opacity: 0, scale: 0.62, y: -2, x, transition: { duration: 0.14, ease: "easeIn" } }
+          : {
+              opacity: 0,
+              scale: 0.62,
+              y: above ? 2 : -2,
+              x,
+              transition: { duration: 0.14, ease: "easeIn" },
+            }
       }
       transition={pop}
       style={{
-        transformOrigin: `calc(50% - ${shift}px) 0px`,
+        transformOrigin: `calc(50% - ${shift}px) ${above ? "100%" : "0px"}`,
         filter:
           "drop-shadow(0 3px 0 rgba(0,0,0,0.05)) drop-shadow(0 10px 18px rgba(28,27,31,0.16))",
       }}
-      className="absolute top-[calc(100%+8px)] left-1/2 z-30 w-[min(18.5rem,calc(100vw-2rem))]"
+      className={`absolute left-1/2 z-30 w-[min(18.5rem,calc(100vw-2rem))] ${
+        above ? "bottom-[calc(100%+8px)]" : "top-[calc(100%+8px)]"
+      }`}
     >
       <svg
         aria-hidden="true"
         viewBox="0 0 24 12"
-        className="absolute -top-[11px] h-3 w-6 -translate-x-1/2"
+        className={`absolute h-3 w-6 -translate-x-1/2 ${above ? "-bottom-[11px]" : "-top-[11px]"}`}
         style={{ left: `calc(50% - ${shift}px)` }}
       >
-        <path d="M1.2 12 L12 1.2 L22.8 12 Z" fill="#ffffff" />
+        <path d={above ? "M1.2 0 L12 10.8 L22.8 0 Z" : "M1.2 12 L12 1.2 L22.8 12 Z"} fill="#ffffff" />
       </svg>
       <div className="rounded-2xl bg-white px-4 pt-3.5 pb-3.5">
         <p className="text-[17px] font-extrabold leading-6 text-[#4b4b4b]">{title}</p>
@@ -1523,6 +1584,7 @@ function PathStop({
   const bubbleId = useId();
   const [wiggle, setWiggle] = useState(0);
   const [shift, setShift] = useState<number | null>(null);
+  const [above, setAbove] = useState(false);
   const className =
     "flex max-w-[10.5rem] flex-col items-center rounded-full text-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--path-accent)]";
   const press = {
@@ -1576,11 +1638,15 @@ function PathStop({
     const place = () => {
       if (!rootRef.current) return;
       setShift(lockedBubbleShift(rootRef.current));
+      setAbove(
+        bubbleSide(rootRef.current, classmates ? START_CARD_WITH_CLASSMATES_PX : START_CARD_PX) ===
+          "above",
+      );
     };
     place();
     window.addEventListener("resize", place);
     return () => window.removeEventListener("resize", place);
-  }, [bubbleOpen]);
+  }, [bubbleOpen, classmates]);
 
   useEffect(() => {
     if (!bubbleOpen) return;
@@ -1601,15 +1667,31 @@ function PathStop({
 
   useEffect(() => {
     if (!bubbleOpen || shift == null || !rootRef.current) return;
-    const rect = rootRef.current.getBoundingClientRect();
-    const bubbleBottom = rect.bottom + (classmates ? 220 : 168);
-    const limit = window.innerHeight - 96;
-    if (bubbleBottom <= limit) return;
-    window.scrollBy({
-      top: bubbleBottom - limit,
-      behavior: reduceMotion ? "auto" : "smooth",
-    });
-  }, [bubbleOpen, classmates, shift, reduceMotion]);
+    const card = document.getElementById(bubbleId);
+    if (!card) return;
+    const rect = card.getBoundingClientRect();
+    const limits = bubbleLimits();
+    // The side was chosen from the card's height. A taller card, with classmate
+    // faces on it, still has to clear the bar. Scroll only when the page can move.
+    if (!above && rect.bottom > limits.bottom + 1) {
+      const overflow = rect.bottom - limits.bottom;
+      const room = document.documentElement.scrollHeight - window.innerHeight - window.scrollY;
+      if (room <= 0) return;
+      window.scrollBy({
+        top: Math.min(overflow, room),
+        behavior: reduceMotion ? "auto" : "smooth",
+      });
+      return;
+    }
+    if (above && rect.top < limits.top - 1) {
+      const overflow = limits.top - rect.top;
+      if (window.scrollY <= 0) return;
+      window.scrollBy({
+        top: -Math.min(overflow, window.scrollY),
+        behavior: reduceMotion ? "auto" : "smooth",
+      });
+    }
+  }, [above, bubbleId, bubbleOpen, reduceMotion, shift]);
 
   if (!locked && node.start) {
     return (
@@ -1631,6 +1713,7 @@ function PathStop({
               offer={node.start}
               classmates={classmates}
               shift={shift}
+              above={above}
               bubbleId={bubbleId}
               reduceMotion={reduceMotion}
             />
@@ -1688,6 +1771,7 @@ function PathStop({
             title={lockedBubbleTitle(node)}
             message={lockedMessage}
             shift={shift}
+            above={above}
             bubbleId={bubbleId}
             reduceMotion={reduceMotion}
           />
@@ -2269,13 +2353,33 @@ export default function LevelViewClient({
       const guide = document.getElementById("path-continue");
       const lesson = focusSlug ? document.getElementById(`lesson-${focusSlug}`) : null;
       const target = guide ?? lesson;
+      const openLesson = guide?.closest<HTMLElement>("li[id^='lesson-']") ?? lesson;
       if (!target) return;
       didScrollToFocus.current = true;
-      const top =
+      let top =
         target.getBoundingClientRect().top +
         window.scrollY -
         window.innerHeight / 2 +
         target.offsetHeight / 2;
+      // Centering the last stop pulls the first stop of that Lektion up through
+      // the sticky bar. Keep the first stop below the bar when the last stop
+      // still sits above the tab bar.
+      if (guide && openLesson) {
+        const cover = stickyCover();
+        const firstStop = [...openLesson.querySelectorAll<HTMLElement>("ul > li")].find(
+          (stop) => getComputedStyle(stop).position !== "absolute",
+        );
+        const anchor = firstStop ?? openLesson;
+        const anchorTop = anchor.getBoundingClientRect().top + window.scrollY;
+        const pinned = anchorTop - cover;
+        if (top > pinned) {
+          const nav = document.querySelector<HTMLElement>("nav[aria-label='Điều hướng chính']");
+          const navTop = nav?.getBoundingClientRect().top ?? window.innerHeight;
+          const continueBottom =
+            guide.getBoundingClientRect().bottom - (pinned - window.scrollY);
+          if (continueBottom <= navTop - 8) top = pinned;
+        }
+      }
       window.scrollTo({
         top: Math.max(0, top),
         behavior: shouldReduceMotion ? "auto" : "smooth",
@@ -2513,7 +2617,10 @@ export default function LevelViewClient({
           </div>
         </motion.div>
         {activeBanner ? (
-          <div className="sticky top-[calc(3.5rem+env(safe-area-inset-top,0px))] z-30">
+          <div
+            data-lesson-banner=""
+            className="sticky top-[calc(3.5rem+env(safe-area-inset-top,0px))] z-30"
+          >
             <LessonStickyBanner
               kicker={activeBanner.kicker}
               title={activeBanner.title}
@@ -2667,7 +2774,7 @@ export default function LevelViewClient({
                 data-tour-lesson={tourLesson ? "" : undefined}
                 variants={itemVariants}
                 className={`flex scroll-mt-[calc(8.75rem+env(safe-area-inset-top,0px))] flex-col items-center ${
-                  lessonBubbleOpen ? "relative z-40" : ""
+                  lessonBubbleOpen ? "relative z-20" : ""
                 }`}
               >
                 {index > 0 ? <LessonSectionTitle title={sectionTitle} /> : null}
