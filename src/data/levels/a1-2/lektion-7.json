@@ -1,3 +1,386 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a12-tag7-01-guten-morgen-frau-ohler.mp3",
+      "script": "Guten Morgen Frau Ohler,",
+      "translationVi": "Chào cô Ohler,"
+    },
+    {
+      "filename": "a12-tag7-02-ich-bin-die-mutter-von-tim.mp3",
+      "script": "ich bin die Mutter von Tim.",
+      "translationVi": "Tôi là mẹ của Tim."
+    },
+    {
+      "filename": "a12-tag7-03-tim-geht-in-die-klasse-vier-a.mp3",
+      "script": "Tim geht in die Klasse vier a.",
+      "translationVi": "Tim học lớp bốn A."
+    },
+    {
+      "filename": "a12-tag7-04-heute-ist-er-krank-und-kann-leider-nicht-in-die-schule-kommen.mp3",
+      "script": "Heute ist er krank und kann leider nicht in die Schule kommen.",
+      "translationVi": "Hôm nay cháu bị ốm nên rất tiếc là không thể đến trường."
+    },
+    {
+      "filename": "a12-tag7-05-der-arzt-hat-gesagt-tim-soll-bis-freitag-zu-hause-bleiben.mp3",
+      "script": "Der Arzt hat gesagt, Tim soll bis Freitag zu Hause bleiben.",
+      "translationVi": "Bác sĩ dặn Tim phải ở nhà đến thứ Sáu."
+    },
+    {
+      "filename": "a12-tag7-06-koennen-sie-mir-bitte-seine-hausaufgaben-schicken.mp3",
+      "script": "Können Sie mir bitte seine Hausaufgaben schicken?",
+      "translationVi": "Cô có thể gửi cho tôi bài tập về nhà của cháu được không?"
+    },
+    {
+      "filename": "a12-tag7-07-vielen-dank.mp3",
+      "script": "Vielen Dank!",
+      "translationVi": "Xin cảm ơn cô rất nhiều!"
+    },
+    {
+      "filename": "a12-tag7-08-ich-wuensche-ihnen-einen-schoenen-tag.mp3",
+      "script": "Ich wünsche Ihnen einen schönen Tag.",
+      "translationVi": "Chúc cô một ngày tốt lành."
+    },
+    {
+      "filename": "a12-tag7-09-geh-nicht-so-spaet-ins-bett.mp3",
+      "script": "Geh nicht so spät ins Bett!",
+      "translationVi": "Đừng đi ngủ muộn như thế!"
+    },
+    {
+      "filename": "a12-tag7-10-du-sollst-nicht-so-spaet-ins-bett-gehen.mp3",
+      "script": "Du sollst nicht so spät ins Bett gehen.",
+      "translationVi": "Bạn được dặn là đừng đi ngủ muộn như thế."
+    },
+    {
+      "filename": "a12-tag7-11-steh-bitte-endlich-auf.mp3",
+      "script": "Steh bitte endlich auf!",
+      "translationVi": "Dậy đi nào!"
+    },
+    {
+      "filename": "a12-tag7-12-du-sollst-endlich-aufstehen.mp3",
+      "script": "Du sollst endlich aufstehen.",
+      "translationVi": "Bạn phải dậy ngay đi thôi."
+    },
+    {
+      "filename": "a12-tag7-13-seid-bitte-leise.mp3",
+      "script": "Seid bitte leise!",
+      "translationVi": "Các bạn khẽ thôi!"
+    },
+    {
+      "filename": "a12-tag7-14-ihr-sollt-leise-sein.mp3",
+      "script": "Ihr sollt leise sein.",
+      "translationVi": "Các bạn phải giữ yên lặng."
+    },
+    {
+      "filename": "a12-tag7-15-unterschreiben.mp3",
+      "script": "unterschreiben",
+      "translationVi": "ký tên"
+    },
+    {
+      "filename": "a12-tag7-16-unterschreiben-sie-bitte-hier.mp3",
+      "script": "Unterschreiben Sie bitte hier!",
+      "translationVi": "Xin anh/chị ký tên ở đây!"
+    },
+    {
+      "filename": "a12-tag7-17-sie-sollen-hier-unterschreiben.mp3",
+      "script": "Sie sollen hier unterschreiben.",
+      "translationVi": "Anh/chị cần ký tên ở đây."
+    },
+    {
+      "filename": "a12-tag7-18-kreuzen-sie-bitte-ja-oder-nein-an.mp3",
+      "script": "Kreuzen Sie bitte „Ja“ oder „Nein“ an!",
+      "translationVi": "Xin anh/chị đánh dấu vào ô “Có” hoặc “Không”!"
+    },
+    {
+      "filename": "a12-tag7-19-sie-sollen-ja-oder-nein-ankreuzen.mp3",
+      "script": "Sie sollen „Ja“ oder „Nein“ ankreuzen.",
+      "translationVi": "Anh/chị cần đánh dấu vào ô “Có” hoặc “Không”."
+    },
+    {
+      "filename": "a12-tag7-20-kommen-sie-bitte-zum-chef.mp3",
+      "script": "Kommen Sie bitte zum Chef!",
+      "translationVi": "Mời anh/chị đến gặp sếp!"
+    },
+    {
+      "filename": "a12-tag7-21-sie-sollen-zum-chef-kommen.mp3",
+      "script": "Sie sollen zum Chef kommen.",
+      "translationVi": "Sếp yêu cầu anh/chị đến gặp."
+    },
+    {
+      "filename": "a12-tag7-22-wartet-bitte-hier.mp3",
+      "script": "Wartet bitte hier!",
+      "translationVi": "Các bạn vui lòng đợi ở đây!"
+    },
+    {
+      "filename": "a12-tag7-23-ihr-sollt-hier-warten.mp3",
+      "script": "Ihr sollt hier warten.",
+      "translationVi": "Các bạn cần đợi ở đây."
+    },
+    {
+      "filename": "a12-tag7-24-iss-bitte-nicht-so-viel-schokolade.mp3",
+      "script": "Iss bitte nicht so viel Schokolade!",
+      "translationVi": "Đừng ăn nhiều sô-cô-la như vậy nhé!"
+    },
+    {
+      "filename": "a12-tag7-25-du-sollst-nicht-so-viel-schokolade-essen.mp3",
+      "script": "Du sollst nicht so viel Schokolade essen.",
+      "translationVi": "Bạn được dặn là đừng ăn nhiều sô-cô-la như vậy."
+    },
+    {
+      "filename": "a12-tag7-26-praxis-doktor-stellwege-guten-tag.mp3",
+      "script": "Praxis Doktor Stellwege, guten Tag.",
+      "translationVi": "Phòng khám bác sĩ Stellwege xin nghe."
+    },
+    {
+      "filename": "a12-tag7-28-koennte-ich-bitte-einen-termin-haben.mp3",
+      "script": "Könnte ich bitte einen Termin haben?",
+      "translationVi": "Tôi có thể đặt lịch hẹn được không ạ?"
+    },
+    {
+      "filename": "a12-tag7-29-ja-morgen-haben-wir-einen-termin-frei.mp3",
+      "script": "Ja, morgen haben wir einen Termin frei.",
+      "translationVi": "Vâng, ngày mai chúng tôi còn một lịch trống."
+    },
+    {
+      "filename": "a12-tag7-30-ich-moechte-bitte-heute-kommen.mp3",
+      "script": "Ich möchte bitte heute kommen.",
+      "translationVi": "Tôi muốn đến khám ngay hôm nay ạ."
+    },
+    {
+      "filename": "a12-tag7-31-dringend.mp3",
+      "script": "dringend",
+      "translationVi": "gấp, khẩn cấp"
+    },
+    {
+      "filename": "a12-tag7-32-es-ist-dringend.mp3",
+      "script": "Es ist dringend.",
+      "translationVi": "Việc này gấp lắm."
+    },
+    {
+      "filename": "a12-tag7-33-vorbei.mp3",
+      "script": "vorbei",
+      "translationVi": "ghé qua"
+    },
+    {
+      "filename": "a12-tag7-34-in-ordnung-dann-kommen-sie-doch-gleich-vorbei.mp3",
+      "script": "In Ordnung, dann kommen Sie doch gleich vorbei.",
+      "translationVi": "Được rồi, vậy anh ghé qua ngay nhé."
+    },
+    {
+      "filename": "a12-tag7-35-die-versichertenkarte.mp3",
+      "script": "die Versichertenkarte",
+      "translationVi": "thẻ bảo hiểm y tế"
+    },
+    {
+      "filename": "a12-tag7-36-und-bringen-sie-bitte-ihre-versichertenkarte-mit.mp3",
+      "script": "Und bringen Sie bitte Ihre Versichertenkarte mit.",
+      "translationVi": "Và anh nhớ mang theo thẻ bảo hiểm y tế nhé."
+    },
+    {
+      "filename": "a12-tag7-37-vielen-dank-bis-gleich.mp3",
+      "script": "Vielen Dank. Bis gleich.",
+      "translationVi": "Cảm ơn rất nhiều. Hẹn gặp lại lát nữa."
+    },
+    {
+      "filename": "a12-tag7-38-die-aerztin.mp3",
+      "script": "die Ärztin",
+      "translationVi": "bác sĩ nữ"
+    },
+    {
+      "filename": "a12-tag7-39-der-lehrer.mp3",
+      "script": "der Lehrer",
+      "translationVi": "thầy giáo"
+    },
+    {
+      "filename": "a12-tag7-40-die-apotheke.mp3",
+      "script": "die Apotheke",
+      "translationVi": "hiệu thuốc"
+    },
+    {
+      "filename": "a12-tag7-41-das-schmerzmittel.mp3",
+      "script": "das Schmerzmittel",
+      "translationVi": "thuốc giảm đau"
+    },
+    {
+      "filename": "a12-tag7-42-das-wartezimmer.mp3",
+      "script": "das Wartezimmer",
+      "translationVi": "phòng chờ"
+    },
+    {
+      "filename": "a12-tag7-43-die-tablette.mp3",
+      "script": "die Tablette",
+      "translationVi": "viên thuốc"
+    },
+    {
+      "filename": "a12-tag7-44-wasser-trinken.mp3",
+      "script": "Wasser trinken",
+      "translationVi": "uống nước"
+    },
+    {
+      "filename": "a12-tag7-45-einnehmen.mp3",
+      "script": "einnehmen",
+      "translationVi": "uống, dùng (thuốc)",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "nehme ein",
+          "filename": "a12-tag7-45-ich-nehme-ein.mp3"
+        },
+        {
+          "person": "du",
+          "form": "nimmst ein",
+          "filename": "a12-tag7-45-du-nimmst-ein.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "nimmt ein",
+          "filename": "a12-tag7-45-er-nimmt-ein.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "nehmen ein",
+          "filename": "a12-tag7-45-wir-nehmen-ein.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "nehmt ein",
+          "filename": "a12-tag7-45-ihr-nehmt-ein.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "nehmen ein",
+          "filename": "a12-tag7-45-sie-nehmen-ein.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag7-46-medikamente-einnehmen.mp3",
+      "script": "Medikamente einnehmen",
+      "translationVi": "uống thuốc"
+    },
+    {
+      "filename": "a12-tag7-47-eine-nachricht-schreiben.mp3",
+      "script": "eine Nachricht schreiben",
+      "translationVi": "viết tin nhắn"
+    },
+    {
+      "filename": "a12-tag7-48-untersuchen.mp3",
+      "script": "untersuchen",
+      "translationVi": "khám bệnh"
+    },
+    {
+      "filename": "a12-tag7-49-der-radweg.mp3",
+      "script": "der Radweg",
+      "translationVi": "đường dành cho xe đạp"
+    },
+    {
+      "filename": "a12-tag7-50-schlaefrig.mp3",
+      "script": "schläfrig",
+      "translationVi": "buồn ngủ"
+    },
+    {
+      "filename": "a12-tag7-51-schwierig.mp3",
+      "script": "schwierig",
+      "translationVi": "khó"
+    },
+    {
+      "filename": "a12-tag7-52-lange.mp3",
+      "script": "lange",
+      "translationVi": "lâu"
+    },
+    {
+      "filename": "a12-tag7-53-stark.mp3",
+      "script": "stark",
+      "translationVi": "mạnh"
+    },
+    {
+      "filename": "a12-tag7-54-weit.mp3",
+      "script": "weit",
+      "translationVi": "xa"
+    },
+    {
+      "filename": "a12-tag7-55-nah.mp3",
+      "script": "nah",
+      "translationVi": "gần"
+    },
+    {
+      "filename": "a12-tag7-56-ich-habe-zwei-katzen.mp3",
+      "script": "Ich habe zwei Katzen.",
+      "translationVi": "Tôi có hai con mèo."
+    },
+    {
+      "filename": "a12-tag7-57-ich-spreche-vier-sprachen.mp3",
+      "script": "Ich spreche vier Sprachen.",
+      "translationVi": "Tôi nói được bốn thứ tiếng."
+    },
+    {
+      "filename": "a12-tag7-58-ich-spiele-jeden-sonntag-fussball.mp3",
+      "script": "Ich spiele jeden Sonntag Fußball.",
+      "translationVi": "Chủ nhật nào tôi cũng chơi bóng đá."
+    },
+    {
+      "filename": "a12-tag7-59-warum.mp3",
+      "script": "Warum?",
+      "translationVi": "Tại sao?"
+    },
+    {
+      "filename": "a12-tag7-60-seit-wann.mp3",
+      "script": "Seit wann?",
+      "translationVi": "Từ khi nào?"
+    },
+    {
+      "filename": "a12-tag7-61-wo.mp3",
+      "script": "Wo?",
+      "translationVi": "Ở đâu?"
+    },
+    {
+      "filename": "a12-tag7-62-wann.mp3",
+      "script": "Wann?",
+      "translationVi": "Khi nào?"
+    },
+    {
+      "filename": "a12-tag7-63-wie-heissen-deine-katzen.mp3",
+      "script": "Wie heißen deine Katzen?",
+      "translationVi": "Mấy con mèo của bạn tên là gì?"
+    },
+    {
+      "filename": "a12-tag7-64-wie-alt-sind-sie.mp3",
+      "script": "Wie alt sind sie?",
+      "translationVi": "Chúng bao nhiêu tuổi?"
+    },
+    {
+      "filename": "a12-tag7-65-welche-sprachen-sprichst-du.mp3",
+      "script": "Welche Sprachen sprichst du?",
+      "translationVi": "Bạn nói được những thứ tiếng nào?"
+    },
+    {
+      "filename": "a12-tag7-66-wo-hast-du-diese-sprachen-gelernt.mp3",
+      "script": "Wo hast du diese Sprachen gelernt?",
+      "translationVi": "Bạn đã học những thứ tiếng đó ở đâu?"
+    },
+    {
+      "filename": "a12-tag7-67-wie-oft-sprichst-du-diese-sprachen.mp3",
+      "script": "Wie oft sprichst du diese Sprachen?",
+      "translationVi": "Bạn nói những thứ tiếng đó thường xuyên thế nào?"
+    },
+    {
+      "filename": "a12-tag7-68-wo-spielst-du-fussball.mp3",
+      "script": "Wo spielst du Fußball?",
+      "translationVi": "Bạn chơi bóng đá ở đâu?"
+    },
+    {
+      "filename": "a12-tag7-69-mit-wem-spielst-du.mp3",
+      "script": "Mit wem spielst du?",
+      "translationVi": "Bạn chơi cùng ai?"
+    },
+    {
+      "filename": "a12-tag7-70-seit-wann-spielst-du-fussball.mp3",
+      "script": "Seit wann spielst du Fußball?",
+      "translationVi": "Bạn chơi bóng đá từ khi nào?"
+    },
+    {
+      "filename": "a12-tag7-71-warum-spielst-du-jeden-sonntag.mp3",
+      "script": "Warum spielst du jeden Sonntag?",
+      "translationVi": "Tại sao Chủ nhật nào bạn cũng chơi?"
+    }
+  ]
 }
