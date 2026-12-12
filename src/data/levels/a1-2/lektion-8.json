@@ -1,3 +1,393 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a12-tag8-01-woher.mp3",
+      "script": "Woher?",
+      "translationVi": "Từ đâu đến?"
+    },
+    {
+      "filename": "a12-tag8-02-wohin.mp3",
+      "script": "Wohin?",
+      "translationVi": "Đi đâu?"
+    },
+    {
+      "filename": "a12-tag8-04-an.mp3",
+      "script": "an",
+      "translationVi": "ở sát, tiếp giáp với"
+    },
+    {
+      "filename": "a12-tag8-05-neben.mp3",
+      "script": "neben",
+      "translationVi": "bên cạnh"
+    },
+    {
+      "filename": "a12-tag8-06-auf.mp3",
+      "script": "auf",
+      "translationVi": "ở trên, có tiếp xúc"
+    },
+    {
+      "filename": "a12-tag8-07-hinter.mp3",
+      "script": "hinter",
+      "translationVi": "phía sau"
+    },
+    {
+      "filename": "a12-tag8-08-unter.mp3",
+      "script": "unter",
+      "translationVi": "ở dưới"
+    },
+    {
+      "filename": "a12-tag8-09-zwischen.mp3",
+      "script": "zwischen",
+      "translationVi": "ở giữa"
+    },
+    {
+      "filename": "a12-tag8-10-wo-ist-der-hund.mp3",
+      "script": "Wo ist der Hund?",
+      "translationVi": "Con chó ở đâu?"
+    },
+    {
+      "filename": "a12-tag8-11-er-ist-unter-dem-tisch.mp3",
+      "script": "Er ist unter dem Tisch.",
+      "translationVi": "Nó ở dưới bàn."
+    },
+    {
+      "filename": "a12-tag8-12-er-ist-jetzt-auf-dem-tisch.mp3",
+      "script": "Er ist jetzt auf dem Tisch.",
+      "translationVi": "Bây giờ nó ở trên bàn."
+    },
+    {
+      "filename": "a12-tag8-13-er-ist-ueber-dem-tisch.mp3",
+      "script": "Er ist über dem Tisch.",
+      "translationVi": "Nó ở phía trên bàn, không chạm vào bàn."
+    },
+    {
+      "filename": "a12-tag8-14-bei.mp3",
+      "script": "bei",
+      "translationVi": "ở chỗ"
+    },
+    {
+      "filename": "a12-tag8-15-bei-dem-arzt.mp3",
+      "script": "bei dem Arzt",
+      "translationVi": "ở chỗ bác sĩ"
+    },
+    {
+      "filename": "a12-tag8-16-zu-dem-arzt.mp3",
+      "script": "zu dem Arzt",
+      "translationVi": "đến chỗ bác sĩ"
+    },
+    {
+      "filename": "a12-tag8-17-beim.mp3",
+      "script": "beim",
+      "translationVi": "ở chỗ (viết gọn của bei dem)"
+    },
+    {
+      "filename": "a12-tag8-18-im.mp3",
+      "script": "im",
+      "translationVi": "ở trong (viết gọn của in dem)"
+    },
+    {
+      "filename": "a12-tag8-19-zum.mp3",
+      "script": "zum",
+      "translationVi": "đến chỗ (viết gọn của zu dem)"
+    },
+    {
+      "filename": "a12-tag8-20-zur.mp3",
+      "script": "zur",
+      "translationVi": "đến chỗ (viết gọn của zu der)"
+    },
+    {
+      "filename": "a12-tag8-21-die-katze-ist-bei-dem-arzt.mp3",
+      "script": "Die Katze ist bei dem Arzt.",
+      "translationVi": "Con mèo đang ở chỗ bác sĩ."
+    },
+    {
+      "filename": "a12-tag8-22-ich-gehe-zu-dem-arzt.mp3",
+      "script": "Ich gehe zum Arzt.",
+      "translationVi": "Tôi đi đến chỗ bác sĩ."
+    },
+    {
+      "filename": "a12-tag8-23-die-toilette.mp3",
+      "script": "die Toilette",
+      "translationVi": "nhà vệ sinh"
+    },
+    {
+      "filename": "a12-tag8-24-auf-der-toilette.mp3",
+      "script": "auf der Toilette",
+      "translationVi": "ở trong nhà vệ sinh"
+    },
+    {
+      "filename": "a12-tag8-25-nach-vietnam.mp3",
+      "script": "nach Vietnam",
+      "translationVi": "đến Việt Nam"
+    },
+    {
+      "filename": "a12-tag8-26-nach-stuttgart.mp3",
+      "script": "nach Stuttgart",
+      "translationVi": "đến Stuttgart"
+    },
+    {
+      "filename": "a12-tag8-27-in-die-schweiz.mp3",
+      "script": "in die Schweiz",
+      "translationVi": "đến Thụy Sĩ"
+    },
+    {
+      "filename": "a12-tag8-28-in-die-tuerkei.mp3",
+      "script": "in die Türkei",
+      "translationVi": "đến Thổ Nhĩ Kỳ"
+    },
+    {
+      "filename": "a12-tag8-29-in-die-usa.mp3",
+      "script": "in die USA",
+      "translationVi": "đến Hoa Kỳ"
+    },
+    {
+      "filename": "a12-tag8-30-auf-die-toilette.mp3",
+      "script": "auf die Toilette",
+      "translationVi": "vào nhà vệ sinh"
+    },
+    {
+      "filename": "a12-tag8-31-bis.mp3",
+      "script": "bis",
+      "translationVi": "đến, cho tới"
+    },
+    {
+      "filename": "a12-tag8-32-ohne.mp3",
+      "script": "ohne",
+      "translationVi": "không có"
+    },
+    {
+      "filename": "a12-tag8-33-durch.mp3",
+      "script": "durch",
+      "translationVi": "xuyên qua"
+    },
+    {
+      "filename": "a12-tag8-34-mit.mp3",
+      "script": "mit",
+      "translationVi": "với, cùng với"
+    },
+    {
+      "filename": "a12-tag8-35-aus.mp3",
+      "script": "aus",
+      "translationVi": "từ trong ra"
+    },
+    {
+      "filename": "a12-tag8-36-ab.mp3",
+      "script": "ab",
+      "translationVi": "từ, bắt đầu từ"
+    },
+    {
+      "filename": "a12-tag8-37-ausser.mp3",
+      "script": "außer",
+      "translationVi": "ngoại trừ"
+    },
+    {
+      "filename": "a12-tag8-38-gegenueber.mp3",
+      "script": "gegenüber",
+      "translationVi": "đối diện"
+    },
+    {
+      "filename": "a12-tag8-39-ich-gehe-in-das-wohnzimmer.mp3",
+      "script": "Ich gehe in das Wohnzimmer.",
+      "translationVi": "Tôi đi vào phòng khách."
+    },
+    {
+      "filename": "a12-tag8-40-sie-geht-auf-die-toilette.mp3",
+      "script": "Sie geht auf die Toilette.",
+      "translationVi": "Bà ấy đi vào nhà vệ sinh."
+    },
+    {
+      "filename": "a12-tag8-41-ins.mp3",
+      "script": "ins",
+      "translationVi": "vào trong (viết gọn của in das)"
+    },
+    {
+      "filename": "a12-tag8-42-meine-mutter-geht-ins-haus.mp3",
+      "script": "Meine Mutter geht ins Haus.",
+      "translationVi": "Mẹ tôi đi vào nhà."
+    },
+    {
+      "filename": "a12-tag8-43-ins-haus.mp3",
+      "script": "ins Haus",
+      "translationVi": "vào trong nhà"
+    },
+    {
+      "filename": "a12-tag8-44-im-haus.mp3",
+      "script": "im Haus",
+      "translationVi": "ở trong nhà"
+    },
+    {
+      "filename": "a12-tag8-45-aus-dem-haus.mp3",
+      "script": "aus dem Haus",
+      "translationVi": "ra khỏi nhà"
+    },
+    {
+      "filename": "a12-tag8-46-ich-bin-in-dem-wohnzimmer.mp3",
+      "script": "Ich bin in dem Wohnzimmer.",
+      "translationVi": "Tôi đang ở trong phòng khách."
+    },
+    {
+      "filename": "a12-tag8-47-sie-ist-auf-der-toilette.mp3",
+      "script": "Sie ist auf der Toilette.",
+      "translationVi": "Bà ấy đang ở trong nhà vệ sinh."
+    },
+    {
+      "filename": "a12-tag8-48-geradeaus.mp3",
+      "script": "geradeaus",
+      "translationVi": "thẳng về phía trước"
+    },
+    {
+      "filename": "a12-tag8-49-nach-links.mp3",
+      "script": "nach links",
+      "translationVi": "sang trái"
+    },
+    {
+      "filename": "a12-tag8-50-nach-rechts.mp3",
+      "script": "nach rechts",
+      "translationVi": "sang phải"
+    },
+    {
+      "filename": "a12-tag8-51-abbiegen.mp3",
+      "script": "abbiegen",
+      "translationVi": "rẽ",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "biege ab",
+          "filename": "a12-tag8-51-ich-biege-ab.mp3"
+        },
+        {
+          "person": "du",
+          "form": "biegst ab",
+          "filename": "a12-tag8-51-du-biegst-ab.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "biegt ab",
+          "filename": "a12-tag8-51-er-biegt-ab.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "biegen ab",
+          "filename": "a12-tag8-51-wir-biegen-ab.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "biegt ab",
+          "filename": "a12-tag8-51-ihr-biegt-ab.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "biegen ab",
+          "filename": "a12-tag8-51-sie-biegen-ab.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag8-52-links-abbiegen.mp3",
+      "script": "links abbiegen",
+      "translationVi": "rẽ trái"
+    },
+    {
+      "filename": "a12-tag8-53-rechts-abbiegen.mp3",
+      "script": "rechts abbiegen",
+      "translationVi": "rẽ phải"
+    },
+    {
+      "filename": "a12-tag8-54-zurueckgehen.mp3",
+      "script": "zurückgehen",
+      "translationVi": "đi trở lại",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "gehe zurück",
+          "filename": "a12-tag8-54-ich-gehe-zurueck.mp3"
+        },
+        {
+          "person": "du",
+          "form": "gehst zurück",
+          "filename": "a12-tag8-54-du-gehst-zurueck.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "geht zurück",
+          "filename": "a12-tag8-54-er-geht-zurueck.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "gehen zurück",
+          "filename": "a12-tag8-54-wir-gehen-zurueck.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "geht zurück",
+          "filename": "a12-tag8-54-ihr-geht-zurueck.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "gehen zurück",
+          "filename": "a12-tag8-54-sie-gehen-zurueck.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag8-55-die-strasse-ueberqueren.mp3",
+      "script": "die Straße überqueren",
+      "translationVi": "băng qua đường"
+    },
+    {
+      "filename": "a12-tag8-56-an-der-ampel.mp3",
+      "script": "an der Ampel",
+      "translationVi": "tại đèn giao thông"
+    },
+    {
+      "filename": "a12-tag8-57-an-der-kreuzung.mp3",
+      "script": "an der Kreuzung",
+      "translationVi": "tại ngã tư"
+    },
+    {
+      "filename": "a12-tag8-58-an-der-ecke.mp3",
+      "script": "an der Ecke",
+      "translationVi": "ở góc đường"
+    },
+    {
+      "filename": "a12-tag8-59-an-der-ampel-vorbei.mp3",
+      "script": "an der Ampel vorbei",
+      "translationVi": "đi ngang qua đèn giao thông"
+    },
+    {
+      "filename": "a12-tag8-60-bis-zur-kreuzung.mp3",
+      "script": "bis zur Kreuzung",
+      "translationVi": "đến ngã tư"
+    },
+    {
+      "filename": "a12-tag8-61-auf-der-linken-seite.mp3",
+      "script": "auf der linken Seite",
+      "translationVi": "ở phía bên trái"
+    },
+    {
+      "filename": "a12-tag8-62-auf-der-rechten-seite.mp3",
+      "script": "auf der rechten Seite",
+      "translationVi": "ở phía bên phải"
+    },
+    {
+      "filename": "a12-tag8-64-bieg-dort-links-in-die-gutenbergstrasse-ab.mp3",
+      "script": "Bieg dort links in die Gutenbergstraße ab.",
+      "translationVi": "Đến đó, bạn rẽ trái vào đường Gutenbergstraße."
+    },
+    {
+      "filename": "a12-tag8-65-geh-geradeaus-bis-zum-feuerseeplatz.mp3",
+      "script": "Geh geradeaus bis zum Feuerseeplatz.",
+      "translationVi": "Đi thẳng đến quảng trường Feuerseeplatz."
+    },
+    {
+      "filename": "a12-tag8-66-bieg-dort-rechts-ab.mp3",
+      "script": "Bieg dort rechts ab.",
+      "translationVi": "Ở đó, bạn rẽ phải."
+    },
+    {
+      "filename": "a12-tag8-67-jetzt-bist-du-am-feuersee.mp3",
+      "script": "Jetzt bist du am Feuersee.",
+      "translationVi": "Bây giờ bạn đã đến hồ Feuersee."
+    }
+  ]
 }
