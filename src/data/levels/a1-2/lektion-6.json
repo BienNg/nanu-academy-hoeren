@@ -1,3 +1,346 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a12-tag6-01-die-gesundheit.mp3",
+      "script": "die Gesundheit",
+      "translationVi": "sức khỏe"
+    },
+    {
+      "filename": "a12-tag6-02-die-krankheit.mp3",
+      "script": "die Krankheit",
+      "translationVi": "bệnh tật"
+    },
+    {
+      "filename": "a12-tag6-03-unsere-augen-sind-so-blau.mp3",
+      "script": "Unsere Augen sind so blau.",
+      "translationVi": "Mắt chúng tôi thâm tím cả rồi."
+    },
+    {
+      "filename": "a12-tag6-04-wie-viele-frauen-sind-hier.mp3",
+      "script": "Wie viele Frauen sind hier?",
+      "translationVi": "Ở đây có bao nhiêu người phụ nữ?"
+    },
+    {
+      "filename": "a12-tag6-05-zwei-frauen-sind-hier.mp3",
+      "script": "Zwei Frauen sind hier.",
+      "translationVi": "Ở đây có hai người phụ nữ."
+    },
+    {
+      "filename": "a12-tag6-07-von.mp3",
+      "script": "von",
+      "translationVi": "của"
+    },
+    {
+      "filename": "a12-tag6-08-sie-ist-eine-freundin-von-lara.mp3",
+      "script": "Sie ist eine Freundin von Lara.",
+      "translationVi": "Cô ấy là một người bạn của Lara."
+    },
+    {
+      "filename": "a12-tag6-09-zeigen.mp3",
+      "script": "zeigen",
+      "translationVi": "chỉ, cho xem"
+    },
+    {
+      "filename": "a12-tag6-10-der-klub.mp3",
+      "script": "der Klub",
+      "translationVi": "câu lạc bộ, hộp đêm"
+    },
+    {
+      "filename": "a12-tag6-11-die-notaufnahme.mp3",
+      "script": "die Notaufnahme",
+      "translationVi": "khoa cấp cứu"
+    },
+    {
+      "filename": "a12-tag6-12-der-wartebereich.mp3",
+      "script": "der Wartebereich",
+      "translationVi": "khu vực chờ"
+    },
+    {
+      "filename": "a12-tag6-13-die-schmerztablette.mp3",
+      "script": "die Schmerztablette",
+      "translationVi": "viên thuốc giảm đau"
+    },
+    {
+      "filename": "a12-tag6-14-tut-weh.mp3",
+      "script": "tut weh",
+      "translationVi": "bị đau (dùng với chủ ngữ số ít)"
+    },
+    {
+      "filename": "a12-tag6-15-mein-auge-tut-weh.mp3",
+      "script": "Mein Auge tut weh!",
+      "translationVi": "Mắt tôi đau quá!"
+    },
+    {
+      "filename": "a12-tag6-16-der-unfall.mp3",
+      "script": "der Unfall",
+      "translationVi": "tai nạn"
+    },
+    {
+      "filename": "a12-tag6-17-meine-freundin-hatte-einen-unfall.mp3",
+      "script": "Meine Freundin hatte einen Unfall.",
+      "translationVi": "Bạn tôi đã gặp tai nạn."
+    },
+    {
+      "filename": "a12-tag6-18-der-doktor.mp3",
+      "script": "der Doktor",
+      "translationVi": "bác sĩ"
+    },
+    {
+      "filename": "a12-tag6-19-die-mitarbeiterin.mp3",
+      "script": "die Mitarbeiterin",
+      "translationVi": "nhân viên nữ"
+    },
+    {
+      "filename": "a12-tag6-20-der-doktor-kommt-gleich.mp3",
+      "script": "Der Doktor kommt gleich.",
+      "translationVi": "Bác sĩ sẽ đến ngay."
+    },
+    {
+      "filename": "a12-tag6-21-der-schmerz.mp3",
+      "script": "der Schmerz",
+      "translationVi": "cơn đau"
+    },
+    {
+      "filename": "a12-tag6-22-na-wo-haben-sie-denn-schmerzen.mp3",
+      "script": "Na, wo haben Sie denn Schmerzen?",
+      "translationVi": "Vậy anh/chị đau ở đâu?"
+    },
+    {
+      "filename": "a12-tag6-23-der-arzt.mp3",
+      "script": "der Arzt",
+      "translationVi": "bác sĩ"
+    },
+    {
+      "filename": "a12-tag6-24-wir-gehen-zum-arzt.mp3",
+      "script": "Wir gehen zum Arzt.",
+      "translationVi": "Chúng tôi đi khám bác sĩ."
+    },
+    {
+      "filename": "a12-tag6-25-kuehlen.mp3",
+      "script": "kühlen",
+      "translationVi": "chườm lạnh"
+    },
+    {
+      "filename": "a12-tag6-26-ich-soll-das-auge-kuehlen.mp3",
+      "script": "Ich soll das Auge kühlen.",
+      "translationVi": "Tôi được dặn phải chườm lạnh mắt."
+    },
+    {
+      "filename": "a12-tag6-27-der-junge.mp3",
+      "script": "der Junge",
+      "translationVi": "cậu bé"
+    },
+    {
+      "filename": "a12-tag6-28-tanzen.mp3",
+      "script": "tanzen",
+      "translationVi": "nhảy, khiêu vũ"
+    },
+    {
+      "filename": "a12-tag6-29-getanzt.mp3",
+      "script": "getanzt",
+      "translationVi": "đã nhảy (Partizip II của tanzen – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe getanzt",
+          "filename": "a12-tag6-29-ich-habe-getanzt.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast getanzt",
+          "filename": "a12-tag6-29-du-hast-getanzt.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat getanzt",
+          "filename": "a12-tag6-29-er-hat-getanzt.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben getanzt",
+          "filename": "a12-tag6-29-wir-haben-getanzt.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt getanzt",
+          "filename": "a12-tag6-29-ihr-habt-getanzt.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben getanzt",
+          "filename": "a12-tag6-29-sie-haben-getanzt.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag6-30-ioanna-und-lara-haben-im-klub-getanzt.mp3",
+      "script": "Ioanna und Lara haben im Klub getanzt.",
+      "translationVi": "Ioanna và Lara đã nhảy ở hộp đêm."
+    },
+    {
+      "filename": "a12-tag6-31-ioanna-hat-einen-unfall.mp3",
+      "script": "Ioanna hat einen Unfall.",
+      "translationVi": "Ioanna gặp tai nạn."
+    },
+    {
+      "filename": "a12-tag6-32-das-auge-ist-blau.mp3",
+      "script": "Das Auge ist blau.",
+      "translationVi": "Mắt bị bầm tím."
+    },
+    {
+      "filename": "a12-tag6-33-sie-hat-schmerzen.mp3",
+      "script": "Sie hat Schmerzen.",
+      "translationVi": "Cô ấy bị đau."
+    },
+    {
+      "filename": "a12-tag6-34-die-maedchen-gehen-ins-krankenhaus.mp3",
+      "script": "Die Mädchen gehen ins Krankenhaus.",
+      "translationVi": "Các cô gái đến bệnh viện."
+    },
+    {
+      "filename": "a12-tag6-35-ausfuellen.mp3",
+      "script": "ausfüllen",
+      "translationVi": "điền thông tin"
+    },
+    {
+      "filename": "a12-tag6-36-das-formular.mp3",
+      "script": "das Formular",
+      "translationVi": "mẫu đơn"
+    },
+    {
+      "filename": "a12-tag6-37-ioanna-fuellt-ein-formular-aus.mp3",
+      "script": "Ioanna füllt ein Formular aus.",
+      "translationVi": "Ioanna điền vào một mẫu đơn."
+    },
+    {
+      "filename": "a12-tag6-38-schlimm.mp3",
+      "script": "schlimm",
+      "translationVi": "tệ, nghiêm trọng"
+    },
+    {
+      "filename": "a12-tag6-39-der-arzt-sagt-es-ist-nicht-schlimm.mp3",
+      "script": "Der Arzt sagt: Es ist nicht schlimm.",
+      "translationVi": "Bác sĩ nói là không có gì nghiêm trọng."
+    },
+    {
+      "filename": "a12-tag6-40-der-arzt-gibt-ioanna-schmerztabletten.mp3",
+      "script": "Der Arzt gibt Ioanna Schmerztabletten.",
+      "translationVi": "Bác sĩ đưa thuốc giảm đau cho Ioanna."
+    },
+    {
+      "filename": "a12-tag6-41-lara-hat-auch-ein-blaues-auge.mp3",
+      "script": "Lara hat auch ein blaues Auge.",
+      "translationVi": "Lara cũng bị bầm một bên mắt."
+    },
+    {
+      "filename": "a12-tag6-42-lustig.mp3",
+      "script": "lustig",
+      "translationVi": "vui vẻ, hài hước"
+    },
+    {
+      "filename": "a12-tag6-44-der-absender.mp3",
+      "script": "der Absender",
+      "translationVi": "người gửi"
+    },
+    {
+      "filename": "a12-tag6-45-der-empfaenger.mp3",
+      "script": "der Empfänger",
+      "translationVi": "người nhận"
+    },
+    {
+      "filename": "a12-tag6-46-die-strasse.mp3",
+      "script": "die Straße",
+      "translationVi": "đường, phố"
+    },
+    {
+      "filename": "a12-tag6-47-die-hausnummer.mp3",
+      "script": "die Hausnummer",
+      "translationVi": "số nhà"
+    },
+    {
+      "filename": "a12-tag6-48-die-postleitzahl.mp3",
+      "script": "die Postleitzahl",
+      "translationVi": "mã bưu điện"
+    },
+    {
+      "filename": "a12-tag6-49-der-betreff.mp3",
+      "script": "der Betreff",
+      "translationVi": "tiêu đề, chủ đề của thư"
+    },
+    {
+      "filename": "a12-tag6-50-der-inhalt.mp3",
+      "script": "der Inhalt",
+      "translationVi": "nội dung"
+    },
+    {
+      "filename": "a12-tag6-51-der-ort.mp3",
+      "script": "der Ort",
+      "translationVi": "địa điểm"
+    },
+    {
+      "filename": "a12-tag6-52-das-datum.mp3",
+      "script": "das Datum",
+      "translationVi": "ngày tháng"
+    },
+    {
+      "filename": "a12-tag6-53-die-anrede.mp3",
+      "script": "die Anrede",
+      "translationVi": "lời xưng hô đầu thư"
+    },
+    {
+      "filename": "a12-tag6-54-der-gruss.mp3",
+      "script": "der Gruß",
+      "translationVi": "lời chào cuối thư"
+    },
+    {
+      "filename": "a12-tag6-55-die-unterschrift.mp3",
+      "script": "die Unterschrift",
+      "translationVi": "chữ ký"
+    },
+    {
+      "filename": "a12-tag6-56-der-vorname.mp3",
+      "script": "der Vorname",
+      "translationVi": "tên riêng"
+    },
+    {
+      "filename": "a12-tag6-57-der-nachname.mp3",
+      "script": "der Nachname",
+      "translationVi": "họ"
+    },
+    {
+      "filename": "a12-tag6-58-die-krankmeldung.mp3",
+      "script": "die Krankmeldung",
+      "translationVi": "giấy báo nghỉ ốm"
+    },
+    {
+      "filename": "a12-tag6-59-sehr-geehrter-herr-mehring.mp3",
+      "script": "Sehr geehrter Herr Mehring,",
+      "translationVi": "Kính gửi ông Mehring,"
+    },
+    {
+      "filename": "a12-tag6-60-sehr-geehrte-frau-laschinger.mp3",
+      "script": "Sehr geehrte Frau Laschinger,",
+      "translationVi": "Kính gửi bà Laschinger,"
+    },
+    {
+      "filename": "a12-tag6-61-leider-kann-ich-bis-freitag-nicht-in-die-firma-kommen.mp3",
+      "script": "Leider kann ich bis Freitag nicht in die Firma kommen.",
+      "translationVi": "Rất tiếc, tôi không thể đến công ty cho tới thứ Sáu."
+    },
+    {
+      "filename": "a12-tag6-62-anbei-finden-sie-die-krankmeldung.mp3",
+      "script": "Anbei finden Sie die Krankmeldung.",
+      "translationVi": "Tôi xin gửi kèm giấy báo nghỉ ốm."
+    },
+    {
+      "filename": "a12-tag6-63-informieren-sie-bitte-auch-herrn-mehring.mp3",
+      "script": "Informieren Sie bitte auch Herrn Mehring.",
+      "translationVi": "Xin bà cũng báo cho ông Mehring biết."
+    },
+    {
+      "filename": "a12-tag6-64-mit-freundlichen-gruessen.mp3",
+      "script": "Mit freundlichen Grüßen",
+      "translationVi": "Trân trọng"
+    }
+  ]
 }
