@@ -1,3 +1,349 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a12-tag9-01-auf-dem-weg.mp3",
+      "script": "auf dem Weg",
+      "translationVi": "trên đường đến một nơi cụ thể"
+    },
+    {
+      "filename": "a12-tag9-02-ich-bin-auf-dem-weg-zu-dir.mp3",
+      "script": "Ich bin auf dem Weg zu dir.",
+      "translationVi": "Tôi đang trên đường đến chỗ bạn."
+    },
+    {
+      "filename": "a12-tag9-03-unterwegs.mp3",
+      "script": "unterwegs",
+      "translationVi": "đang trên đường, đi đây đi đó"
+    },
+    {
+      "filename": "a12-tag9-04-mein-vater-ist-ein-taxifahrer.mp3",
+      "script": "Mein Vater ist ein Taxifahrer.",
+      "translationVi": "Bố tôi là tài xế taxi."
+    },
+    {
+      "filename": "a12-tag9-05-er-ist-oft-unterwegs.mp3",
+      "script": "Er ist oft unterwegs.",
+      "translationVi": "Ông ấy thường xuyên đi đây đi đó."
+    },
+    {
+      "filename": "a12-tag9-06-alles-im-gruenen-bereich.mp3",
+      "script": "Alles im grünen Bereich.",
+      "translationVi": "Mọi thứ vẫn ổn."
+    },
+    {
+      "filename": "a12-tag9-07-alles-noch-in-ordnung.mp3",
+      "script": "Alles noch in Ordnung.",
+      "translationVi": "Mọi thứ vẫn ổn."
+    },
+    {
+      "filename": "a12-tag9-08-die-werkstatt.mp3",
+      "script": "die Werkstatt",
+      "translationVi": "xưởng sửa chữa"
+    },
+    {
+      "filename": "a12-tag9-09-die-autowerkstatt.mp3",
+      "script": "die Autowerkstatt",
+      "translationVi": "xưởng sửa ô tô"
+    },
+    {
+      "filename": "a12-tag9-10-der-schluessel.mp3",
+      "script": "der Schlüssel",
+      "translationVi": "chìa khóa"
+    },
+    {
+      "filename": "a12-tag9-11-der-autoschluessel.mp3",
+      "script": "der Autoschlüssel",
+      "translationVi": "chìa khóa ô tô"
+    },
+    {
+      "filename": "a12-tag9-12-das-navi.mp3",
+      "script": "das Navi",
+      "translationVi": "thiết bị định vị dẫn đường"
+    },
+    {
+      "filename": "a12-tag9-13-die-s-bahn.mp3",
+      "script": "die S-Bahn",
+      "translationVi": "tàu điện kết nối nội thành và ngoại ô"
+    },
+    {
+      "filename": "a12-tag9-14-die-autobahn.mp3",
+      "script": "die Autobahn",
+      "translationVi": "đường cao tốc"
+    },
+    {
+      "filename": "a12-tag9-15-die-tankstelle.mp3",
+      "script": "die Tankstelle",
+      "translationVi": "trạm xăng"
+    },
+    {
+      "filename": "a12-tag9-16-das-eis.mp3",
+      "script": "das Eis",
+      "translationVi": "kem"
+    },
+    {
+      "filename": "a12-tag9-17-die-bruecke.mp3",
+      "script": "die Brücke",
+      "translationVi": "cây cầu"
+    },
+    {
+      "filename": "a12-tag9-18-die-ampel.mp3",
+      "script": "die Ampel",
+      "translationVi": "đèn giao thông"
+    },
+    {
+      "filename": "a12-tag9-19-wo-sind-sie.mp3",
+      "script": "Wo sind sie?",
+      "translationVi": "Họ ở đâu?"
+    },
+    {
+      "filename": "a12-tag9-20-ich-denke-sie-sind-zu-hause.mp3",
+      "script": "Ich denke, sie sind zu Hause.",
+      "translationVi": "Tôi nghĩ họ đang ở nhà."
+    },
+    {
+      "filename": "a12-tag9-21-was-denkt-ihr.mp3",
+      "script": "Was denkt ihr?",
+      "translationVi": "Các bạn nghĩ sao?"
+    },
+    {
+      "filename": "a12-tag9-22-sind-sie-puenktlich-angekommen.mp3",
+      "script": "Sind sie pünktlich angekommen?",
+      "translationVi": "Họ có đến đúng giờ không?"
+    },
+    {
+      "filename": "a12-tag9-24-sie-sollen-sein-auto-zur-werkstatt-bringen.mp3",
+      "script": "Sie sollen sein Auto zur Werkstatt bringen.",
+      "translationVi": "Họ cần đưa xe của ông ấy đến xưởng sửa chữa."
+    },
+    {
+      "filename": "a12-tag9-25-warum-macht-walter-das-nicht-selbst.mp3",
+      "script": "Warum macht Walter das nicht selbst?",
+      "translationVi": "Tại sao Walter không tự làm việc đó?"
+    },
+    {
+      "filename": "a12-tag9-26-die-erkaeltung.mp3",
+      "script": "die Erkältung",
+      "translationVi": "bệnh cảm lạnh"
+    },
+    {
+      "filename": "a12-tag9-27-er-hat-eine-erkaeltung.mp3",
+      "script": "Er hat eine Erkältung.",
+      "translationVi": "Ông ấy bị cảm lạnh."
+    },
+    {
+      "filename": "a12-tag9-28-wann-macht-die-werkstatt-zu.mp3",
+      "script": "Wann macht die Werkstatt zu?",
+      "translationVi": "Khi nào xưởng sửa xe đóng cửa?"
+    },
+    {
+      "filename": "a12-tag9-29-um-zwoelf.mp3",
+      "script": "Um zwölf.",
+      "translationVi": "Lúc mười hai giờ."
+    },
+    {
+      "filename": "a12-tag9-30-der-bahnhof.mp3",
+      "script": "der Bahnhof",
+      "translationVi": "nhà ga"
+    },
+    {
+      "filename": "a12-tag9-31-entschuldigung-ich-suche-den-bahnhof.mp3",
+      "script": "Entschuldigung, ich suche den Bahnhof.",
+      "translationVi": "Xin lỗi, tôi đang tìm nhà ga."
+    },
+    {
+      "filename": "a12-tag9-32-die-post.mp3",
+      "script": "die Post",
+      "translationVi": "bưu điện"
+    },
+    {
+      "filename": "a12-tag9-33-wo-ist-hier-die-post.mp3",
+      "script": "Wo ist hier die Post?",
+      "translationVi": "Bưu điện ở đâu quanh đây?"
+    },
+    {
+      "filename": "a12-tag9-34-das-hotel.mp3",
+      "script": "das Hotel",
+      "translationVi": "khách sạn"
+    },
+    {
+      "filename": "a12-tag9-35-wo-ist-hier-ein-hotel.mp3",
+      "script": "Wo ist hier ein Hotel?",
+      "translationVi": "Khách sạn ở đâu quanh đây?"
+    },
+    {
+      "filename": "a12-tag9-36-ist-hier-ein-hotel-in-der-naehe.mp3",
+      "script": "Ist hier ein Hotel in der Nähe?",
+      "translationVi": "Gần đây có khách sạn nào không?"
+    },
+    {
+      "filename": "a12-tag9-37-gehen-sie-immer-geradeaus.mp3",
+      "script": "Gehen Sie immer geradeaus.",
+      "translationVi": "Anh/chị cứ đi thẳng."
+    },
+    {
+      "filename": "a12-tag9-38-die-erste-strasse.mp3",
+      "script": "die erste Straße",
+      "translationVi": "đường thứ nhất"
+    },
+    {
+      "filename": "a12-tag9-39-die-zweite-strasse.mp3",
+      "script": "die zweite Straße",
+      "translationVi": "đường thứ hai"
+    },
+    {
+      "filename": "a12-tag9-40-sie-gehen-zuerst-geradeaus-und-dann-die-zweite-strasse-rechts.mp3",
+      "script": "Sie gehen zuerst geradeaus und dann die zweite Straße rechts.",
+      "translationVi": "Trước tiên anh/chị đi thẳng rồi rẽ phải ở đường thứ hai."
+    },
+    {
+      "filename": "a12-tag9-41-die-dritte-strasse.mp3",
+      "script": "die dritte Straße",
+      "translationVi": "đường thứ ba"
+    },
+    {
+      "filename": "a12-tag9-42-gehen-sie-geradeaus-und-nach-dreihundert-metern-links.mp3",
+      "script": "Gehen Sie geradeaus und nach dreihundert Metern links.",
+      "translationVi": "Anh/chị đi thẳng rồi rẽ trái sau ba trăm mét."
+    },
+    {
+      "filename": "a12-tag9-43-tut-mir-leid-ich-bin-auch-fremd-hier.mp3",
+      "script": "Tut mir leid, ich bin auch fremd hier.",
+      "translationVi": "Xin lỗi, tôi cũng không rành khu này."
+    },
+    {
+      "filename": "a12-tag9-44-ich-bin-nicht-von-hier.mp3",
+      "script": "Ich bin nicht von hier.",
+      "translationVi": "Tôi không phải người ở đây."
+    },
+    {
+      "filename": "a12-tag9-45-du-gehst-rechts-dann-geradeaus-dann-die-zweite-strasse-links.mp3",
+      "script": "Du gehst rechts, dann geradeaus, dann die zweite Straße links.",
+      "translationVi": "Bạn rẽ phải, đi thẳng rồi rẽ trái ở đường thứ hai."
+    },
+    {
+      "filename": "a12-tag9-46-dann-bist-du-nach-hundert-metern-da.mp3",
+      "script": "Dann bist du nach hundert Metern da.",
+      "translationVi": "Sau đó bạn đi thêm một trăm mét là tới."
+    },
+    {
+      "filename": "a12-tag9-47-das-ist-die-post.mp3",
+      "script": "Das ist die Post!",
+      "translationVi": "Đó là bưu điện!"
+    },
+    {
+      "filename": "a12-tag9-49-das-museum.mp3",
+      "script": "das Museum",
+      "translationVi": "bảo tàng"
+    },
+    {
+      "filename": "a12-tag9-50-das-kino.mp3",
+      "script": "das Kino",
+      "translationVi": "rạp chiếu phim"
+    },
+    {
+      "filename": "a12-tag9-51-der-supermarkt.mp3",
+      "script": "der Supermarkt",
+      "translationVi": "siêu thị"
+    },
+    {
+      "filename": "a12-tag9-52-die-metzgerei.mp3",
+      "script": "die Metzgerei",
+      "translationVi": "cửa hàng thịt"
+    },
+    {
+      "filename": "a12-tag9-53-der-fussballplatz.mp3",
+      "script": "der Fußballplatz",
+      "translationVi": "sân bóng đá"
+    },
+    {
+      "filename": "a12-tag9-54-die-schule.mp3",
+      "script": "die Schule",
+      "translationVi": "trường học"
+    },
+    {
+      "filename": "a12-tag9-55-der-kindergarten.mp3",
+      "script": "der Kindergarten",
+      "translationVi": "trường mẫu giáo"
+    },
+    {
+      "filename": "a12-tag9-56-der-lkw.mp3",
+      "script": "der Lkw",
+      "translationVi": "xe tải"
+    },
+    {
+      "filename": "a12-tag9-58-der-kiosk.mp3",
+      "script": "der Kiosk",
+      "translationVi": "quầy bán báo và hàng tạp hóa"
+    },
+    {
+      "filename": "a12-tag9-59-und-hier-sieht-man-einen-kiosk.mp3",
+      "script": "Und hier sieht man einen Kiosk.",
+      "translationVi": "Và ở đây có thể thấy một quầy bán báo."
+    },
+    {
+      "filename": "a12-tag9-60-der-parkplatz.mp3",
+      "script": "der Parkplatz",
+      "translationVi": "bãi đỗ xe"
+    },
+    {
+      "filename": "a12-tag9-61-zwei-lkws-stehen-auf-dem-parkplatz.mp3",
+      "script": "Zwei Lkws stehen auf dem Parkplatz.",
+      "translationVi": "Hai chiếc xe tải đang đỗ ở bãi xe."
+    },
+    {
+      "filename": "a12-tag9-62-die-haltestelle.mp3",
+      "script": "die Haltestelle",
+      "translationVi": "trạm dừng xe"
+    },
+    {
+      "filename": "a12-tag9-63-die-kinder-warten-an-der-haltestelle.mp3",
+      "script": "Die Kinder warten an der Haltestelle.",
+      "translationVi": "Bọn trẻ đang đợi ở trạm xe."
+    },
+    {
+      "filename": "a12-tag9-64-ein-mann-kauft-am-kiosk-eine-zeitung.mp3",
+      "script": "Ein Mann kauft am Kiosk eine Zeitung.",
+      "translationVi": "Một người đàn ông mua một tờ báo ở quầy báo."
+    },
+    {
+      "filename": "a12-tag9-65-das-caf.mp3",
+      "script": "das Café",
+      "translationVi": "quán cà phê"
+    },
+    {
+      "filename": "a12-tag9-66-ein-paar-sitzt-hinter-dem-caf.mp3",
+      "script": "Ein Paar sitzt hinter dem Café.",
+      "translationVi": "Một cặp đôi ngồi phía sau quán cà phê."
+    },
+    {
+      "filename": "a12-tag9-67-die-buecherei.mp3",
+      "script": "die Bücherei",
+      "translationVi": "thư viện"
+    },
+    {
+      "filename": "a12-tag9-68-die-baeckerei.mp3",
+      "script": "die Bäckerei",
+      "translationVi": "tiệm bánh mì"
+    },
+    {
+      "filename": "a12-tag9-69-die-buecherei-ist-ueber-der-baeckerei.mp3",
+      "script": "Die Bücherei ist über der Bäckerei.",
+      "translationVi": "Thư viện ở tầng trên của tiệm bánh mì."
+    },
+    {
+      "filename": "a12-tag9-70-die-bank.mp3",
+      "script": "die Bank",
+      "translationVi": "ngân hàng"
+    },
+    {
+      "filename": "a12-tag9-71-ein-baum-steht-hinter-den-haeusern.mp3",
+      "script": "Ein Baum steht hinter den Häusern.",
+      "translationVi": "Một cái cây ở phía sau các ngôi nhà."
+    },
+    {
+      "filename": "a12-tag9-72-die-buchhandlung.mp3",
+      "script": "die Buchhandlung",
+      "translationVi": "hiệu sách"
+    }
+  ]
 }
