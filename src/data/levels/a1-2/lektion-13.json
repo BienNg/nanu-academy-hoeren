@@ -1,3 +1,254 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a12-tag13-01-schoener.mp3",
+      "script": "schöner",
+      "translationVi": "đẹp hơn"
+    },
+    {
+      "filename": "a12-tag13-02-am-schoensten.mp3",
+      "script": "am schönsten",
+      "translationVi": "đẹp nhất"
+    },
+    {
+      "filename": "a12-tag13-03-schlimmer.mp3",
+      "script": "schlimmer",
+      "translationVi": "tệ hơn"
+    },
+    {
+      "filename": "a12-tag13-04-am-schlimmsten.mp3",
+      "script": "am schlimmsten",
+      "translationVi": "tệ nhất"
+    },
+    {
+      "filename": "a12-tag13-05-besser.mp3",
+      "script": "besser",
+      "translationVi": "tốt hơn"
+    },
+    {
+      "filename": "a12-tag13-06-am-besten.mp3",
+      "script": "am besten",
+      "translationVi": "tốt nhất"
+    },
+    {
+      "filename": "a12-tag13-07-viel.mp3",
+      "script": "viel",
+      "translationVi": "nhiều"
+    },
+    {
+      "filename": "a12-tag13-08-mehr.mp3",
+      "script": "mehr",
+      "translationVi": "nhiều hơn"
+    },
+    {
+      "filename": "a12-tag13-09-am-meisten.mp3",
+      "script": "am meisten",
+      "translationVi": "nhiều nhất"
+    },
+    {
+      "filename": "a12-tag13-10-lieber.mp3",
+      "script": "lieber",
+      "translationVi": "thích hơn"
+    },
+    {
+      "filename": "a12-tag13-11-am-liebsten.mp3",
+      "script": "am liebsten",
+      "translationVi": "thích nhất"
+    },
+    {
+      "filename": "a12-tag13-12-sie-ist-so-schoen-wie-ich.mp3",
+      "script": "Sie ist so schön wie ich.",
+      "translationVi": "Cô ấy xinh như tôi."
+    },
+    {
+      "filename": "a12-tag13-13-ich-bin-schoener.mp3",
+      "script": "Ich bin schöner.",
+      "translationVi": "Tôi xinh hơn."
+    },
+    {
+      "filename": "a12-tag13-14-ich-bin-schoener-als-sie.mp3",
+      "script": "Ich bin schöner als sie.",
+      "translationVi": "Tôi xinh hơn cô ấy."
+    },
+    {
+      "filename": "a12-tag13-15-ich-bin-am-schoensten.mp3",
+      "script": "Ich bin am schönsten.",
+      "translationVi": "Tôi xinh nhất."
+    },
+    {
+      "filename": "a12-tag13-16-billiger.mp3",
+      "script": "billiger",
+      "translationVi": "rẻ hơn"
+    },
+    {
+      "filename": "a12-tag13-17-am-billigsten.mp3",
+      "script": "am billigsten",
+      "translationVi": "rẻ nhất"
+    },
+    {
+      "filename": "a12-tag13-18-einfacher.mp3",
+      "script": "einfacher",
+      "translationVi": "đơn giản hơn"
+    },
+    {
+      "filename": "a12-tag13-19-am-einfachsten.mp3",
+      "script": "am einfachsten",
+      "translationVi": "đơn giản nhất"
+    },
+    {
+      "filename": "a12-tag13-20-schneller.mp3",
+      "script": "schneller",
+      "translationVi": "nhanh hơn"
+    },
+    {
+      "filename": "a12-tag13-21-am-schnellsten.mp3",
+      "script": "am schnellsten",
+      "translationVi": "nhanh nhất"
+    },
+    {
+      "filename": "a12-tag13-22-staerker.mp3",
+      "script": "stärker",
+      "translationVi": "mạnh hơn"
+    },
+    {
+      "filename": "a12-tag13-23-am-staerksten.mp3",
+      "script": "am stärksten",
+      "translationVi": "mạnh nhất"
+    },
+    {
+      "filename": "a12-tag13-24-klug.mp3",
+      "script": "klug",
+      "translationVi": "thông minh"
+    },
+    {
+      "filename": "a12-tag13-25-klueger.mp3",
+      "script": "klüger",
+      "translationVi": "thông minh hơn"
+    },
+    {
+      "filename": "a12-tag13-26-am-kluegsten.mp3",
+      "script": "am klügsten",
+      "translationVi": "thông minh nhất"
+    },
+    {
+      "filename": "a12-tag13-27-schwach.mp3",
+      "script": "schwach",
+      "translationVi": "yếu"
+    },
+    {
+      "filename": "a12-tag13-28-schwaecher.mp3",
+      "script": "schwächer",
+      "translationVi": "yếu hơn"
+    },
+    {
+      "filename": "a12-tag13-29-am-schwaechsten.mp3",
+      "script": "am schwächsten",
+      "translationVi": "yếu nhất"
+    },
+    {
+      "filename": "a12-tag13-30-groesser.mp3",
+      "script": "größer",
+      "translationVi": "lớn hơn"
+    },
+    {
+      "filename": "a12-tag13-31-am-groessten.mp3",
+      "script": "am größten",
+      "translationVi": "lớn nhất"
+    },
+    {
+      "filename": "a12-tag13-32-naeher.mp3",
+      "script": "näher",
+      "translationVi": "gần hơn"
+    },
+    {
+      "filename": "a12-tag13-33-am-naechsten.mp3",
+      "script": "am nächsten",
+      "translationVi": "gần nhất"
+    },
+    {
+      "filename": "a12-tag13-34-was-trinkst-du-gern.mp3",
+      "script": "Was trinkst du gern?",
+      "translationVi": "Bạn thích uống gì?"
+    },
+    {
+      "filename": "a12-tag13-35-was-trinkst-du-lieber-wein-oder-bier.mp3",
+      "script": "Was trinkst du lieber, Wein oder Bier?",
+      "translationVi": "Bạn thích uống gì hơn, rượu vang hay bia?"
+    },
+    {
+      "filename": "a12-tag13-36-was-trinkst-du-am-liebsten.mp3",
+      "script": "Was trinkst du am liebsten?",
+      "translationVi": "Bạn thích uống gì nhất?"
+    },
+    {
+      "filename": "a12-tag13-37-ich-trinke-am-liebsten-tee.mp3",
+      "script": "Ich trinke am liebsten Tee.",
+      "translationVi": "Tôi thích uống trà nhất."
+    },
+    {
+      "filename": "a12-tag13-38-in-der-freizeit.mp3",
+      "script": "in der Freizeit",
+      "translationVi": "trong thời gian rảnh"
+    },
+    {
+      "filename": "a12-tag13-39-was-machst-du-am-liebsten-in-der-freizeit.mp3",
+      "script": "Was machst du am liebsten in der Freizeit?",
+      "translationVi": "Bạn thích làm gì nhất trong thời gian rảnh?"
+    },
+    {
+      "filename": "a12-tag13-40-in-dieser-situation.mp3",
+      "script": "in dieser Situation",
+      "translationVi": "trong tình huống này"
+    },
+    {
+      "filename": "a12-tag13-41-was-soll-ich-in-dieser-situation-am-besten-machen.mp3",
+      "script": "Was soll ich in dieser Situation am besten machen?",
+      "translationVi": "Trong tình huống này, tốt nhất tôi nên làm gì?"
+    },
+    {
+      "filename": "a12-tag13-42-wer-ist-klueger.mp3",
+      "script": "Wer ist klüger?",
+      "translationVi": "Ai thông minh hơn?"
+    },
+    {
+      "filename": "a12-tag13-43-kannst-du-schneller-laufen.mp3",
+      "script": "Kannst du schneller laufen?",
+      "translationVi": "Bạn có thể chạy nhanh hơn được không?"
+    },
+    {
+      "filename": "a12-tag13-44-was-ist-gesuender-wasser-oder-cola.mp3",
+      "script": "Was ist gesünder, Wasser oder Cola?",
+      "translationVi": "Nước lọc và cô-la, loại nào tốt cho sức khỏe hơn?"
+    },
+    {
+      "filename": "a12-tag13-45-was-ist-schwieriger-deutsch-oder-englisch.mp3",
+      "script": "Was ist schwieriger, Deutsch oder Englisch?",
+      "translationVi": "Tiếng Đức và tiếng Anh, tiếng nào khó hơn?"
+    },
+    {
+      "filename": "a12-tag13-46-ist-der-sommer-waermer-als-der-fruehling.mp3",
+      "script": "Ist der Sommer wärmer als der Frühling?",
+      "translationVi": "Mùa hè có ấm hơn mùa xuân không?"
+    },
+    {
+      "filename": "a12-tag13-47-trinkst-du-lieber-tee-als-kaffee.mp3",
+      "script": "Trinkst du lieber Tee als Kaffee?",
+      "translationVi": "Bạn thích uống trà hơn cà phê phải không?"
+    },
+    {
+      "filename": "a12-tag13-48-was-isst-du-am-liebsten.mp3",
+      "script": "Was isst du am liebsten?",
+      "translationVi": "Bạn thích ăn gì nhất?"
+    },
+    {
+      "filename": "a12-tag13-49-was-findest-du-am-interessantesten.mp3",
+      "script": "Was findest du am interessantesten?",
+      "translationVi": "Bạn thấy điều gì thú vị nhất?"
+    },
+    {
+      "filename": "a12-tag13-50-was-kannst-du-am-besten.mp3",
+      "script": "Was kannst du am besten?",
+      "translationVi": "Bạn làm gì giỏi nhất?"
+    }
+  ]
 }
