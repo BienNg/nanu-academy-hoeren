@@ -1,3 +1,511 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a12-tag10-01-der-bus.mp3",
+      "script": "der Bus",
+      "translationVi": "xe buýt"
+    },
+    {
+      "filename": "a12-tag10-02-ich-fahre-mit-dem-bus.mp3",
+      "script": "Ich fahre mit dem Bus.",
+      "translationVi": "Tôi đi bằng xe buýt."
+    },
+    {
+      "filename": "a12-tag10-03-ich-komme-von-der-schule.mp3",
+      "script": "Ich komme von der Schule.",
+      "translationVi": "Tôi từ trường về."
+    },
+    {
+      "filename": "a12-tag10-04-wir-fahren-nach-berlin.mp3",
+      "script": "Wir fahren nach Berlin.",
+      "translationVi": "Chúng tôi đi Berlin."
+    },
+    {
+      "filename": "a12-tag10-05-der-zug.mp3",
+      "script": "der Zug",
+      "translationVi": "tàu hỏa"
+    },
+    {
+      "filename": "a12-tag10-06-sie-faehrt-mit-dem-zug.mp3",
+      "script": "Sie fährt mit dem Zug.",
+      "translationVi": "Cô ấy đi bằng tàu hỏa."
+    },
+    {
+      "filename": "a12-tag10-07-ein-jahr.mp3",
+      "script": "ein Jahr",
+      "translationVi": "một năm"
+    },
+    {
+      "filename": "a12-tag10-08-ich-lerne-seit-einem-jahr-deutsch.mp3",
+      "script": "Ich lerne seit einem Jahr Deutsch.",
+      "translationVi": "Tôi học tiếng Đức được một năm rồi."
+    },
+    {
+      "filename": "a12-tag10-09-er-wohnt-bei-den-eltern.mp3",
+      "script": "Er wohnt bei den Eltern.",
+      "translationVi": "Anh ấy sống cùng bố mẹ."
+    },
+    {
+      "filename": "a12-tag10-10-die-schweiz.mp3",
+      "script": "die Schweiz",
+      "translationVi": "Thụy Sĩ"
+    },
+    {
+      "filename": "a12-tag10-11-sie-kommt-aus-der-schweiz.mp3",
+      "script": "Sie kommt aus der Schweiz.",
+      "translationVi": "Cô ấy đến từ Thụy Sĩ."
+    },
+    {
+      "filename": "a12-tag10-12-der-kurs-beginnt-ab-montag.mp3",
+      "script": "Der Kurs beginnt ab Montag.",
+      "translationVi": "Khóa học bắt đầu từ thứ Hai."
+    },
+    {
+      "filename": "a12-tag10-13-alle-kommen-ausser-dem-lehrer.mp3",
+      "script": "Alle kommen außer dem Lehrer.",
+      "translationVi": "Tất cả mọi người đều đến trừ thầy giáo."
+    },
+    {
+      "filename": "a12-tag10-14-die-bank-liegt-gegenueber-dem-bahnhof.mp3",
+      "script": "Die Bank liegt gegenüber dem Bahnhof.",
+      "translationVi": "Ngân hàng nằm đối diện nhà ga."
+    },
+    {
+      "filename": "a12-tag10-15-ich-arbeite-bis-freitag.mp3",
+      "script": "Ich arbeite bis Freitag.",
+      "translationVi": "Tôi làm việc đến thứ Sáu."
+    },
+    {
+      "filename": "a12-tag10-16-seine-jacke.mp3",
+      "script": "seine Jacke",
+      "translationVi": "áo khoác của anh ấy"
+    },
+    {
+      "filename": "a12-tag10-17-er-geht-ohne-seine-jacke-nach-draussen.mp3",
+      "script": "Er geht ohne seine Jacke nach draußen.",
+      "translationVi": "Anh ấy đi ra ngoài mà không mặc áo khoác của mình."
+    },
+    {
+      "filename": "a12-tag10-18-meine-mutter.mp3",
+      "script": "meine Mutter",
+      "translationVi": "mẹ tôi"
+    },
+    {
+      "filename": "a12-tag10-19-das-geschenk-ist-fuer-meine-mutter.mp3",
+      "script": "Das Geschenk ist für meine Mutter.",
+      "translationVi": "Món quà này dành cho mẹ tôi."
+    },
+    {
+      "filename": "a12-tag10-20-der-park.mp3",
+      "script": "der Park",
+      "translationVi": "công viên"
+    },
+    {
+      "filename": "a12-tag10-21-wir-gehen-durch-den-park.mp3",
+      "script": "Wir gehen durch den Park.",
+      "translationVi": "Chúng tôi đi bộ xuyên qua công viên."
+    },
+    {
+      "filename": "a12-tag10-22-der-baum.mp3",
+      "script": "der Baum",
+      "translationVi": "cây"
+    },
+    {
+      "filename": "a12-tag10-23-das-auto-faehrt-gegen-den-baum.mp3",
+      "script": "Das Auto fährt gegen den Baum.",
+      "translationVi": "Chiếc ô tô đâm vào cây."
+    },
+    {
+      "filename": "a12-tag10-24-der-unterricht-beginnt-um-neun-uhr.mp3",
+      "script": "Der Unterricht beginnt um neun Uhr.",
+      "translationVi": "Giờ học bắt đầu lúc chín giờ."
+    },
+    {
+      "filename": "a12-tag10-25-die-wand.mp3",
+      "script": "die Wand",
+      "translationVi": "bức tường"
+    },
+    {
+      "filename": "a12-tag10-26-das-bild-haengt-an-der-wand.mp3",
+      "script": "Das Bild hängt an der Wand.",
+      "translationVi": "Bức tranh treo trên tường."
+    },
+    {
+      "filename": "a12-tag10-27-ich-gehe-in-die-kueche.mp3",
+      "script": "Ich gehe in die Küche.",
+      "translationVi": "Tôi đi vào bếp."
+    },
+    {
+      "filename": "a12-tag10-28-der-stuhl.mp3",
+      "script": "der Stuhl",
+      "translationVi": "ghế"
+    },
+    {
+      "filename": "a12-tag10-29-der-tisch-steht-zwischen-den-stuehlen.mp3",
+      "script": "Der Tisch steht zwischen den Stühlen.",
+      "translationVi": "Cái bàn nằm giữa các ghế."
+    },
+    {
+      "filename": "a12-tag10-30-das-auto-steht-vor-dem-haus.mp3",
+      "script": "Das Auto steht vor dem Haus.",
+      "translationVi": "Chiếc ô tô đỗ trước nhà."
+    },
+    {
+      "filename": "a12-tag10-31-ich-lege-das-buch-auf-den-tisch.mp3",
+      "script": "Ich lege das Buch auf den Tisch.",
+      "translationVi": "Tôi đặt quyển sách lên bàn."
+    },
+    {
+      "filename": "a12-tag10-32-der-garten-liegt-hinter-dem-haus.mp3",
+      "script": "Der Garten liegt hinter dem Haus.",
+      "translationVi": "Khu vườn nằm phía sau ngôi nhà."
+    },
+    {
+      "filename": "a12-tag10-33-die-lampe-steht-neben-dem-bett.mp3",
+      "script": "Die Lampe steht neben dem Bett.",
+      "translationVi": "Đèn đặt cạnh giường."
+    },
+    {
+      "filename": "a12-tag10-34-die-katze-schlaeft-unter-dem-tisch.mp3",
+      "script": "Die Katze schläft unter dem Tisch.",
+      "translationVi": "Con mèo ngủ dưới bàn."
+    },
+    {
+      "filename": "a12-tag10-35-die-lampe-haengt-ueber-dem-tisch.mp3",
+      "script": "Die Lampe hängt über dem Tisch.",
+      "translationVi": "Đèn treo phía trên bàn."
+    },
+    {
+      "filename": "a12-tag10-36-ich-haenge-das-bild-an-die-wand.mp3",
+      "script": "Ich hänge das Bild an die Wand.",
+      "translationVi": "Tôi treo bức tranh lên tường."
+    },
+    {
+      "filename": "a12-tag10-37-der-verkehr.mp3",
+      "script": "der Verkehr",
+      "translationVi": "giao thông"
+    },
+    {
+      "filename": "a12-tag10-38-der-weg.mp3",
+      "script": "der Weg",
+      "translationVi": "đường đi"
+    },
+    {
+      "filename": "a12-tag10-39-die-reihe.mp3",
+      "script": "die Reihe",
+      "translationVi": "hàng, dãy"
+    },
+    {
+      "filename": "a12-tag10-40-die-freizeit.mp3",
+      "script": "die Freizeit",
+      "translationVi": "thời gian rảnh"
+    },
+    {
+      "filename": "a12-tag10-41-die-ausstellung.mp3",
+      "script": "die Ausstellung",
+      "translationVi": "triển lãm"
+    },
+    {
+      "filename": "a12-tag10-42-die-aktivitaet.mp3",
+      "script": "die Aktivität",
+      "translationVi": "hoạt động"
+    },
+    {
+      "filename": "a12-tag10-43-das-ausland.mp3",
+      "script": "das Ausland",
+      "translationVi": "nước ngoài"
+    },
+    {
+      "filename": "a12-tag10-44-das-schwimmbad.mp3",
+      "script": "das Schwimmbad",
+      "translationVi": "bể bơi"
+    },
+    {
+      "filename": "a12-tag10-45-ausleihen.mp3",
+      "script": "ausleihen",
+      "translationVi": "cho mượn, mượn",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "leihe aus",
+          "filename": "a12-tag10-45-ich-leihe-aus.mp3"
+        },
+        {
+          "person": "du",
+          "form": "leihst aus",
+          "filename": "a12-tag10-45-du-leihst-aus.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "leiht aus",
+          "filename": "a12-tag10-45-er-leiht-aus.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "leihen aus",
+          "filename": "a12-tag10-45-wir-leihen-aus.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "leiht aus",
+          "filename": "a12-tag10-45-ihr-leiht-aus.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "leihen aus",
+          "filename": "a12-tag10-45-sie-leihen-aus.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag10-46-sitzen.mp3",
+      "script": "sitzen",
+      "translationVi": "ngồi",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "sitze",
+          "filename": "a12-tag10-46-ich-sitze.mp3"
+        },
+        {
+          "person": "du",
+          "form": "sitzt",
+          "filename": "a12-tag10-46-du-sitzt.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "sitzt",
+          "filename": "a12-tag10-46-er-sitzt.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "sitzen",
+          "filename": "a12-tag10-46-wir-sitzen.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "sitzt",
+          "filename": "a12-tag10-46-ihr-sitzt.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "sitzen",
+          "filename": "a12-tag10-46-sie-sitzen.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag10-47-stehen.mp3",
+      "script": "stehen",
+      "translationVi": "đứng",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "stehe",
+          "filename": "a12-tag10-47-ich-stehe.mp3"
+        },
+        {
+          "person": "du",
+          "form": "stehst",
+          "filename": "a12-tag10-47-du-stehst.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "steht",
+          "filename": "a12-tag10-47-er-steht.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "stehen",
+          "filename": "a12-tag10-47-wir-stehen.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "steht",
+          "filename": "a12-tag10-47-ihr-steht.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "stehen",
+          "filename": "a12-tag10-47-sie-stehen.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag10-48-aufnehmen.mp3",
+      "script": "aufnehmen",
+      "translationVi": "ghi hình, thu âm",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "nehme auf",
+          "filename": "a12-tag10-48-ich-nehme-auf.mp3"
+        },
+        {
+          "person": "du",
+          "form": "nimmst auf",
+          "filename": "a12-tag10-48-du-nimmst-auf.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "nimmt auf",
+          "filename": "a12-tag10-48-er-nimmt-auf.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "nehmen auf",
+          "filename": "a12-tag10-48-wir-nehmen-auf.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "nehmt auf",
+          "filename": "a12-tag10-48-ihr-nehmt-auf.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "nehmen auf",
+          "filename": "a12-tag10-48-sie-nehmen-auf.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag10-49-sich-treffen.mp3",
+      "script": "sich treffen",
+      "translationVi": "gặp nhau",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "treffe mich",
+          "filename": "a12-tag10-49-ich-treffe-mich.mp3"
+        },
+        {
+          "person": "du",
+          "form": "triffst dich",
+          "filename": "a12-tag10-49-du-triffst-dich.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "trifft sich",
+          "filename": "a12-tag10-49-er-trifft-sich.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "treffen uns",
+          "filename": "a12-tag10-49-wir-treffen-uns.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "trefft euch",
+          "filename": "a12-tag10-49-ihr-trefft-euch.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "treffen sich",
+          "filename": "a12-tag10-49-sie-treffen-sich.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag10-50-ausprobieren.mp3",
+      "script": "ausprobieren",
+      "translationVi": "thử, trải nghiệm"
+    },
+    {
+      "filename": "a12-tag10-51-geniessen.mp3",
+      "script": "genießen",
+      "translationVi": "tận hưởng",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "genieße",
+          "filename": "a12-tag10-51-ich-geniesse.mp3"
+        },
+        {
+          "person": "du",
+          "form": "genießt",
+          "filename": "a12-tag10-51-du-geniesst.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "genießt",
+          "filename": "a12-tag10-51-er-geniesst.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "genießen",
+          "filename": "a12-tag10-51-wir-geniessen.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "genießt",
+          "filename": "a12-tag10-51-ihr-geniesst.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "genießen",
+          "filename": "a12-tag10-51-sie-geniessen.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag10-52-vorsichtig.mp3",
+      "script": "vorsichtig",
+      "translationVi": "cẩn thận"
+    },
+    {
+      "filename": "a12-tag10-53-verschieden.mp3",
+      "script": "verschieden",
+      "translationVi": "khác nhau"
+    },
+    {
+      "filename": "a12-tag10-54-besonders.mp3",
+      "script": "besonders",
+      "translationVi": "đặc biệt"
+    },
+    {
+      "filename": "a12-tag10-55-deswegen.mp3",
+      "script": "deswegen",
+      "translationVi": "vì vậy"
+    },
+    {
+      "filename": "a12-tag10-56-selbst.mp3",
+      "script": "selbst",
+      "translationVi": "tự mình"
+    },
+    {
+      "filename": "a12-tag10-57-den-weg-zeigen.mp3",
+      "script": "den Weg zeigen",
+      "translationVi": "chỉ đường"
+    },
+    {
+      "filename": "a12-tag10-58-in-der-reihe-stehen.mp3",
+      "script": "in der Reihe stehen",
+      "translationVi": "đứng xếp hàng"
+    },
+    {
+      "filename": "a12-tag10-59-ausser-mir.mp3",
+      "script": "außer mir",
+      "translationVi": "ngoại trừ tôi"
+    },
+    {
+      "filename": "a12-tag10-60-im-moment.mp3",
+      "script": "im Moment",
+      "translationVi": "hiện tại"
+    },
+    {
+      "filename": "a12-tag10-61-spass-machen.mp3",
+      "script": "Spaß machen",
+      "translationVi": "mang lại niềm vui"
+    },
+    {
+      "filename": "a12-tag10-62-das-ist-nicht-mein-ding.mp3",
+      "script": "Das ist nicht mein Ding.",
+      "translationVi": "Đó không phải sở thích của tôi."
+    },
+    {
+      "filename": "a12-tag10-63-seine-freizeit-geniessen.mp3",
+      "script": "seine Freizeit genießen",
+      "translationVi": "tận hưởng thời gian rảnh của mình"
+    }
+  ]
 }
