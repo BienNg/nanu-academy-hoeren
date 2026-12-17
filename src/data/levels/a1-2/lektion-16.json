@@ -1,3 +1,599 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a12-tag16-01-die-geige.mp3",
+      "script": "die Geige",
+      "translationVi": "đàn vĩ cầm"
+    },
+    {
+      "filename": "a12-tag16-02-geige-spielen.mp3",
+      "script": "Geige spielen",
+      "translationVi": "chơi đàn vĩ cầm"
+    },
+    {
+      "filename": "a12-tag16-03-der-weltrekord.mp3",
+      "script": "der Weltrekord",
+      "translationVi": "kỷ lục thế giới"
+    },
+    {
+      "filename": "a12-tag16-04-was-ist-der-rekord-von-christian-adam.mp3",
+      "script": "Was ist der Rekord von Christian Adam?",
+      "translationVi": "Christian Adam lập kỷ lục gì?"
+    },
+    {
+      "filename": "a12-tag16-05-nachmachen.mp3",
+      "script": "nachmachen",
+      "translationVi": "bắt chước"
+    },
+    {
+      "filename": "a12-tag16-06-diesen-rekord-macht-christian-adam-so-schnell-keiner-nach.mp3",
+      "script": "Diesen Rekord macht Christian Adam so schnell keiner nach!",
+      "translationVi": "Chẳng ai có thể sớm lặp lại kỷ lục này của Christian Adam!"
+    },
+    {
+      "filename": "a12-tag16-07-christian-adam-ist-am-sonntag-hundertdreizehn-kilometer-fahrrad.mp3",
+      "script": "Christian Adam ist am Sonntag hundertdreizehn Kilometer Fahrrad gefahren.",
+      "translationVi": "Chủ nhật, Christian Adam đã đạp xe 113 km."
+    },
+    {
+      "filename": "a12-tag16-08-na-und.mp3",
+      "script": "Na und?",
+      "translationVi": "Thì sao?"
+    },
+    {
+      "filename": "a12-tag16-09-fahrrad-fahren-ist-doch-nicht-schwer.mp3",
+      "script": "Fahrrad fahren ist doch nicht schwer.",
+      "translationVi": "Đạp xe đâu có khó."
+    },
+    {
+      "filename": "a12-tag16-10-das-kann-ich-auch.mp3",
+      "script": "Das kann ich auch!",
+      "translationVi": "Tôi cũng làm được!"
+    },
+    {
+      "filename": "a12-tag16-11-rueckwaerts.mp3",
+      "script": "rückwärts",
+      "translationVi": "lùi về phía sau"
+    },
+    {
+      "filename": "a12-tag16-12-vorwaerts.mp3",
+      "script": "vorwärts",
+      "translationVi": "về phía trước"
+    },
+    {
+      "filename": "a12-tag16-13-aber-koennen-sie-auch-rueckwaerts-fahren-und-dabei-geige-spielen.mp3",
+      "script": "Aber können Sie auch rückwärts fahren und dabei Geige spielen?",
+      "translationVi": "Nhưng ông có thể vừa đạp xe lùi vừa chơi vĩ cầm không?"
+    },
+    {
+      "filename": "a12-tag16-15-wer-ist-dieser-christian-adam.mp3",
+      "script": "Wer ist dieser Christian Adam?",
+      "translationVi": "Christian Adam này là ai?"
+    },
+    {
+      "filename": "a12-tag16-16-er-ist-musiker-von-beruf.mp3",
+      "script": "Er ist Musiker von Beruf.",
+      "translationVi": "Anh ấy làm nghề nhạc công."
+    },
+    {
+      "filename": "a12-tag16-17-in-seiner-freizeit-faehrt-er-gern-fahrrad.mp3",
+      "script": "In seiner Freizeit fährt er gern Fahrrad.",
+      "translationVi": "Lúc rảnh anh ấy thích đạp xe."
+    },
+    {
+      "filename": "a12-tag16-18-noch-lieber-spielt-er-geige.mp3",
+      "script": "Noch lieber spielt er Geige.",
+      "translationVi": "Anh ấy còn thích chơi vĩ cầm hơn."
+    },
+    {
+      "filename": "a12-tag16-19-beides-zusammen.mp3",
+      "script": "beides zusammen",
+      "translationVi": "cả hai việc cùng lúc"
+    },
+    {
+      "filename": "a12-tag16-20-aber-am-liebsten-macht-er-beides-zusammen-fahrrad-fahren-und.mp3",
+      "script": "Aber am liebsten macht er beides zusammen: Fahrrad fahren und Geige spielen.",
+      "translationVi": "Nhưng anh ấy thích nhất là vừa đạp xe vừa chơi vĩ cầm."
+    },
+    {
+      "filename": "a12-tag16-21-meinen.mp3",
+      "script": "meinen",
+      "translationVi": "cho rằng"
+    },
+    {
+      "filename": "a12-tag16-22-trainieren.mp3",
+      "script": "trainieren",
+      "translationVi": "luyện tập"
+    },
+    {
+      "filename": "a12-tag16-23-das-trainiert-er-jeden-tag.mp3",
+      "script": "Das trainiert er jeden Tag.",
+      "translationVi": "Anh ấy tập việc đó mỗi ngày."
+    },
+    {
+      "filename": "a12-tag16-24-ich-spiele-viel-geige-fahre-noch-mehr-rad-aber-am-meisten.mp3",
+      "script": "Ich spiele viel Geige, fahre noch mehr Rad, aber am meisten trainiere ich natürlich beides zusammen.",
+      "translationVi": "Tôi chơi vĩ cầm nhiều, đạp xe còn nhiều hơn, nhưng tất nhiên tôi tập kết hợp cả hai nhiều nhất."
+    },
+    {
+      "filename": "a12-tag16-25-christian-adam-ist-sehr-zufrieden.mp3",
+      "script": "Christian Adam ist sehr zufrieden.",
+      "translationVi": "Christian Adam rất hài lòng."
+    },
+    {
+      "filename": "a12-tag16-26-das-guinness-buch-der-rekorde.mp3",
+      "script": "das Guinness-Buch der Rekorde",
+      "translationVi": "sách Kỷ lục Guinness"
+    },
+    {
+      "filename": "a12-tag16-28-herzlichen-glueckwunsch.mp3",
+      "script": "Herzlichen Glückwunsch!",
+      "translationVi": "Xin chúc mừng!"
+    },
+    {
+      "filename": "a12-tag16-29-na-dann-herzlichen-glueckwunsch.mp3",
+      "script": "Na dann, herzlichen Glückwunsch!",
+      "translationVi": "Vậy thì xin chúc mừng!"
+    },
+    {
+      "filename": "a12-tag16-30-er-kann-am-besten-rueckwaerts-fahrrad-fahren-und-dabei-geige.mp3",
+      "script": "Er kann am besten rückwärts Fahrrad fahren und dabei Geige spielen.",
+      "translationVi": "Anh ấy giỏi nhất ở việc vừa đạp xe lùi vừa chơi vĩ cầm."
+    },
+    {
+      "filename": "a12-tag16-31-das-untergeschoss.mp3",
+      "script": "das Untergeschoss",
+      "translationVi": "tầng hầm"
+    },
+    {
+      "filename": "a12-tag16-32-der-sport.mp3",
+      "script": "der Sport",
+      "translationVi": "thể thao"
+    },
+    {
+      "filename": "a12-tag16-33-das-elektrogeraet.mp3",
+      "script": "das Elektrogerät",
+      "translationVi": "thiết bị điện"
+    },
+    {
+      "filename": "a12-tag16-34-das-glas.mp3",
+      "script": "das Glas",
+      "translationVi": "thủy tinh, cốc thủy tinh"
+    },
+    {
+      "filename": "a12-tag16-35-das-geschirr.mp3",
+      "script": "das Geschirr",
+      "translationVi": "bát đĩa"
+    },
+    {
+      "filename": "a12-tag16-36-das-erdgeschoss.mp3",
+      "script": "das Erdgeschoss",
+      "translationVi": "tầng trệt"
+    },
+    {
+      "filename": "a12-tag16-37-die-drogerie.mp3",
+      "script": "die Drogerie",
+      "translationVi": "cửa hàng mỹ phẩm và đồ dùng cá nhân"
+    },
+    {
+      "filename": "a12-tag16-38-die-kosmetik.mp3",
+      "script": "die Kosmetik",
+      "translationVi": "mỹ phẩm"
+    },
+    {
+      "filename": "a12-tag16-39-die-uhr.mp3",
+      "script": "die Uhr",
+      "translationVi": "đồng hồ"
+    },
+    {
+      "filename": "a12-tag16-40-der-schmuck.mp3",
+      "script": "der Schmuck",
+      "translationVi": "đồ trang sức"
+    },
+    {
+      "filename": "a12-tag16-41-die-zeitschrift.mp3",
+      "script": "die Zeitschrift",
+      "translationVi": "tạp chí"
+    },
+    {
+      "filename": "a12-tag16-42-die-damenmode.mp3",
+      "script": "die Damenmode",
+      "translationVi": "thời trang nữ"
+    },
+    {
+      "filename": "a12-tag16-43-young-fashion.mp3",
+      "script": "Young Fashion",
+      "translationVi": "thời trang giới trẻ"
+    },
+    {
+      "filename": "a12-tag16-44-das-obergeschoss.mp3",
+      "script": "das Obergeschoss",
+      "translationVi": "tầng trên"
+    },
+    {
+      "filename": "a12-tag16-45-die-herrenmode.mp3",
+      "script": "die Herrenmode",
+      "translationVi": "thời trang nam"
+    },
+    {
+      "filename": "a12-tag16-46-die-kindermode.mp3",
+      "script": "die Kindermode",
+      "translationVi": "thời trang trẻ em"
+    },
+    {
+      "filename": "a12-tag16-47-das-bad.mp3",
+      "script": "das Bad",
+      "translationVi": "phòng tắm"
+    },
+    {
+      "filename": "a12-tag16-48-die-wellness.mp3",
+      "script": "die Wellness",
+      "translationVi": "chăm sóc sức khỏe và thư giãn"
+    },
+    {
+      "filename": "a12-tag16-49-der-ausgang.mp3",
+      "script": "der Ausgang",
+      "translationVi": "lối ra"
+    },
+    {
+      "filename": "a12-tag16-50-der-eingang.mp3",
+      "script": "der Eingang",
+      "translationVi": "lối vào"
+    },
+    {
+      "filename": "a12-tag16-51-die-u-bahn.mp3",
+      "script": "die U-Bahn",
+      "translationVi": "tàu điện ngầm"
+    },
+    {
+      "filename": "a12-tag16-52-der-stiefel.mp3",
+      "script": "der Stiefel",
+      "translationVi": "ủng, bốt"
+    },
+    {
+      "filename": "a12-tag16-53-entschuldigen-sie-bitte-ich-suche-stiefel.mp3",
+      "script": "Entschuldigen Sie bitte, ich suche Stiefel.",
+      "translationVi": "Xin lỗi, tôi đang tìm mua bốt."
+    },
+    {
+      "filename": "a12-tag16-54-wo-gibt-es-die.mp3",
+      "script": "Wo gibt es die?",
+      "translationVi": "Ở đâu có bán vậy?"
+    },
+    {
+      "filename": "a12-tag16-55-wissen-sie-das-vielleicht.mp3",
+      "script": "Wissen Sie das vielleicht?",
+      "translationVi": "Ông có biết không ạ?"
+    },
+    {
+      "filename": "a12-tag16-56-da-muessen-sie-ins-obergeschoss-gehen.mp3",
+      "script": "Da müssen Sie ins Obergeschoss gehen.",
+      "translationVi": "Ông phải lên tầng trên."
+    },
+    {
+      "filename": "a12-tag16-58-ich-brauche-papier-fuer-meinen-drucker.mp3",
+      "script": "Ich brauche Papier für meinen Drucker.",
+      "translationVi": "Tôi cần giấy cho máy in."
+    },
+    {
+      "filename": "a12-tag16-59-das-finden-sie-im-erdgeschoss.mp3",
+      "script": "Das finden Sie im Erdgeschoss.",
+      "translationVi": "Ông có thể tìm thấy giấy ở tầng trệt."
+    },
+    {
+      "filename": "a12-tag16-60-ich-moechte-ein-spiel-fuer-meine-tochter-kaufen.mp3",
+      "script": "Ich möchte ein Spiel für meine Tochter kaufen.",
+      "translationVi": "Tôi muốn mua một trò chơi cho con gái."
+    },
+    {
+      "filename": "a12-tag16-61-wo-finde-ich-das.mp3",
+      "script": "Wo finde ich das?",
+      "translationVi": "Tôi có thể tìm thấy ở đâu?"
+    },
+    {
+      "filename": "a12-tag16-62-das-finden-sie-im-obergeschoss.mp3",
+      "script": "Das finden Sie im Obergeschoss.",
+      "translationVi": "Ông có thể tìm thấy ở tầng trên."
+    },
+    {
+      "filename": "a12-tag16-63-wo-gibt-es-fussbaelle.mp3",
+      "script": "Wo gibt es Fußbälle?",
+      "translationVi": "Ở đâu bán bóng đá?"
+    },
+    {
+      "filename": "a12-tag16-64-wissen-sie-das.mp3",
+      "script": "Wissen Sie das?",
+      "translationVi": "Ông có biết không?"
+    },
+    {
+      "filename": "a12-tag16-65-die-gibt-es-im-untergeschoss.mp3",
+      "script": "Die gibt es im Untergeschoss.",
+      "translationVi": "Ở tầng hầm có bán."
+    },
+    {
+      "filename": "a12-tag16-66-ich-finde-die-kinderkleidung-nicht.mp3",
+      "script": "Ich finde die Kinderkleidung nicht.",
+      "translationVi": "Tôi không tìm thấy quần áo trẻ em."
+    },
+    {
+      "filename": "a12-tag16-67-die-finden-sie-im-obergeschoss.mp3",
+      "script": "Die finden Sie im Obergeschoss.",
+      "translationVi": "Ông có thể tìm thấy ở tầng trên."
+    },
+    {
+      "filename": "a12-tag16-68-hallo-alex-wann-kommt-dein-zug-heute-an.mp3",
+      "script": "Hallo Alex, wann kommt dein Zug heute an?",
+      "translationVi": "Chào Alex, hôm nay tàu của bạn đến lúc mấy giờ?"
+    },
+    {
+      "filename": "a12-tag16-69-faehrst-du-heute-mit-dem-zug.mp3",
+      "script": "Fährst du heute mit dem Zug?",
+      "translationVi": "Hôm nay bạn đi tàu à?"
+    },
+    {
+      "filename": "a12-tag16-70-bist-du-jetzt-am-bahnhof.mp3",
+      "script": "Bist du jetzt am Bahnhof?",
+      "translationVi": "Bây giờ bạn đang ở nhà ga à?"
+    },
+    {
+      "filename": "a12-tag16-71-das-ticket.mp3",
+      "script": "das Ticket",
+      "translationVi": "vé"
+    },
+    {
+      "filename": "a12-tag16-72-hast-du-ein-ticket.mp3",
+      "script": "Hast du ein Ticket?",
+      "translationVi": "Bạn có vé chưa?"
+    },
+    {
+      "filename": "a12-tag16-73-der-sitzplatz.mp3",
+      "script": "der Sitzplatz",
+      "translationVi": "chỗ ngồi"
+    },
+    {
+      "filename": "a12-tag16-74-hast-du-einen-sitzplatz.mp3",
+      "script": "Hast du einen Sitzplatz?",
+      "translationVi": "Bạn có chỗ ngồi chưa?"
+    },
+    {
+      "filename": "a12-tag16-75-schauen.mp3",
+      "script": "schauen",
+      "translationVi": "nhìn, xem"
+    },
+    {
+      "filename": "a12-tag16-76-schaust-du-aus-dem-fenster.mp3",
+      "script": "Schaust du aus dem Fenster?",
+      "translationVi": "Bạn đang nhìn ra ngoài cửa sổ à?"
+    },
+    {
+      "filename": "a12-tag16-77-der-rucksack.mp3",
+      "script": "der Rucksack",
+      "translationVi": "ba lô"
+    },
+    {
+      "filename": "a12-tag16-78-hast-du-einen-rucksack.mp3",
+      "script": "Hast du einen Rucksack?",
+      "translationVi": "Bạn có ba lô không?"
+    },
+    {
+      "filename": "a12-tag16-79-der-bahnsteig.mp3",
+      "script": "der Bahnsteig",
+      "translationVi": "sân ga"
+    },
+    {
+      "filename": "a12-tag16-80-auf-welchem-bahnsteig-wartest-du.mp3",
+      "script": "Auf welchem Bahnsteig wartest du?",
+      "translationVi": "Bạn đang đợi ở sân ga nào?"
+    },
+    {
+      "filename": "a12-tag16-81-die-durchsage.mp3",
+      "script": "die Durchsage",
+      "translationVi": "thông báo qua loa"
+    },
+    {
+      "filename": "a12-tag16-82-hoerst-du-die-durchsage.mp3",
+      "script": "Hörst du die Durchsage?",
+      "translationVi": "Bạn có nghe thông báo không?"
+    },
+    {
+      "filename": "a12-tag16-83-die-reise.mp3",
+      "script": "die Reise",
+      "translationVi": "chuyến đi"
+    },
+    {
+      "filename": "a12-tag16-84-ist-deine-reise-schoen.mp3",
+      "script": "Ist deine Reise schön?",
+      "translationVi": "Chuyến đi của bạn có vui không?"
+    },
+    {
+      "filename": "a12-tag16-85-wohin-faehrst-du.mp3",
+      "script": "Wohin fährst du?",
+      "translationVi": "Bạn đi đâu?"
+    },
+    {
+      "filename": "a12-tag16-86-wartest-du-am-bahnhof.mp3",
+      "script": "Wartest du am Bahnhof?",
+      "translationVi": "Bạn đang đợi ở nhà ga à?"
+    },
+    {
+      "filename": "a12-tag16-87-wo-kaufst-du-das-ticket.mp3",
+      "script": "Wo kaufst du das Ticket?",
+      "translationVi": "Bạn mua vé ở đâu?"
+    },
+    {
+      "filename": "a12-tag16-88-einsteigen.mp3",
+      "script": "einsteigen",
+      "translationVi": "lên tàu xe"
+    },
+    {
+      "filename": "a12-tag16-89-wann-steigst-du-in-den-zug-ein.mp3",
+      "script": "Wann steigst du in den Zug ein?",
+      "translationVi": "Khi nào bạn lên tàu?"
+    },
+    {
+      "filename": "a12-tag16-90-sitzt-du-im-zug.mp3",
+      "script": "Sitzt du im Zug?",
+      "translationVi": "Bạn đang ngồi trên tàu à?"
+    },
+    {
+      "filename": "a12-tag16-91-was-schaust-du-im-zug.mp3",
+      "script": "Was schaust du im Zug?",
+      "translationVi": "Bạn xem gì trên tàu?"
+    },
+    {
+      "filename": "a12-tag16-92-hoerst-du-musik.mp3",
+      "script": "Hörst du Musik?",
+      "translationVi": "Bạn có nghe nhạc không?"
+    },
+    {
+      "filename": "a12-tag16-93-was-trinkst-du-im-zug.mp3",
+      "script": "Was trinkst du im Zug?",
+      "translationVi": "Bạn uống gì trên tàu?"
+    },
+    {
+      "filename": "a12-tag16-95-welchen-zug-nimmst-du.mp3",
+      "script": "Welchen Zug nimmst du?",
+      "translationVi": "Bạn đi chuyến tàu nào?"
+    },
+    {
+      "filename": "a12-tag16-96-sich-verspaeten.mp3",
+      "script": "sich verspäten",
+      "translationVi": "đến muộn"
+    },
+    {
+      "filename": "a12-tag16-97-verspaetet-sich-dein-zug.mp3",
+      "script": "Verspätet sich dein Zug?",
+      "translationVi": "Tàu của bạn có bị trễ không?"
+    },
+    {
+      "filename": "a12-tag16-98-buchen.mp3",
+      "script": "buchen",
+      "translationVi": "đặt vé"
+    },
+    {
+      "filename": "a12-tag16-99-wann-buchst-du-deine-fahrkarte.mp3",
+      "script": "Wann buchst du deine Fahrkarte?",
+      "translationVi": "Khi nào bạn đặt vé tàu?"
+    },
+    {
+      "filename": "a12-tag16-100-umtauschen.mp3",
+      "script": "umtauschen",
+      "translationVi": "đổi"
+    },
+    {
+      "filename": "a12-tag16-101-kann-ich-die-fahrkarte-umtauschen.mp3",
+      "script": "Kann ich die Fahrkarte umtauschen?",
+      "translationVi": "Tôi có thể đổi vé không?"
+    },
+    {
+      "filename": "a12-tag16-102-wie-bezahlst-du-dein-ticket.mp3",
+      "script": "Wie bezahlst du dein Ticket?",
+      "translationVi": "Bạn thanh toán vé bằng cách nào?"
+    },
+    {
+      "filename": "a12-tag16-103-wann-faehrt-dein-zug-ab.mp3",
+      "script": "Wann fährt dein Zug ab?",
+      "translationVi": "Tàu của bạn khởi hành lúc nào?"
+    },
+    {
+      "filename": "a12-tag16-104-vergisst-du-manchmal-dein-ticket.mp3",
+      "script": "Vergisst du manchmal dein Ticket?",
+      "translationVi": "Đôi khi bạn quên vé à?"
+    },
+    {
+      "filename": "a12-tag16-106-kann-ich-mein-ticket-stornieren.mp3",
+      "script": "Kann ich mein Ticket stornieren?",
+      "translationVi": "Tôi có thể hủy vé không?"
+    },
+    {
+      "filename": "a12-tag16-108-ist-der-zug-heute-spaet.mp3",
+      "script": "Ist der Zug heute spät?",
+      "translationVi": "Hôm nay tàu có trễ không?"
+    },
+    {
+      "filename": "a12-tag16-109-voll.mp3",
+      "script": "voll",
+      "translationVi": "đông, đầy"
+    },
+    {
+      "filename": "a12-tag16-110-ist-der-zug-voll.mp3",
+      "script": "Ist der Zug voll?",
+      "translationVi": "Tàu có đông không?"
+    },
+    {
+      "filename": "a12-tag16-111-ist-der-zug-leer.mp3",
+      "script": "Ist der Zug leer?",
+      "translationVi": "Tàu có vắng không?"
+    },
+    {
+      "filename": "a12-tag16-112-ruhig.mp3",
+      "script": "ruhig",
+      "translationVi": "yên tĩnh"
+    },
+    {
+      "filename": "a12-tag16-113-ist-es-im-zug-ruhig.mp3",
+      "script": "Ist es im Zug ruhig?",
+      "translationVi": "Trên tàu có yên tĩnh không?"
+    },
+    {
+      "filename": "a12-tag16-114-ist-der-zug-schnell.mp3",
+      "script": "Ist der Zug schnell?",
+      "translationVi": "Tàu chạy nhanh không?"
+    },
+    {
+      "filename": "a12-tag16-115-ist-der-zug-langsam.mp3",
+      "script": "Ist der Zug langsam?",
+      "translationVi": "Tàu chạy chậm không?"
+    },
+    {
+      "filename": "a12-tag16-116-bequem.mp3",
+      "script": "bequem",
+      "translationVi": "thoải mái"
+    },
+    {
+      "filename": "a12-tag16-117-ist-der-sitz-bequem.mp3",
+      "script": "Ist der Sitz bequem?",
+      "translationVi": "Ghế ngồi có thoải mái không?"
+    },
+    {
+      "filename": "a12-tag16-118-unbequem.mp3",
+      "script": "unbequem",
+      "translationVi": "không thoải mái"
+    },
+    {
+      "filename": "a12-tag16-119-ist-dein-sitz-unbequem.mp3",
+      "script": "Ist dein Sitz unbequem?",
+      "translationVi": "Ghế của bạn ngồi không thoải mái à?"
+    },
+    {
+      "filename": "a12-tag16-121-ist-der-bahnhof-laut.mp3",
+      "script": "Ist der Bahnhof laut?",
+      "translationVi": "Nhà ga có ồn không?"
+    },
+    {
+      "filename": "a12-tag16-122-sauber.mp3",
+      "script": "sauber",
+      "translationVi": "sạch sẽ"
+    },
+    {
+      "filename": "a12-tag16-123-ist-der-zug-sauber.mp3",
+      "script": "Ist der Zug sauber?",
+      "translationVi": "Tàu có sạch không?"
+    },
+    {
+      "filename": "a12-tag16-124-schmutzig.mp3",
+      "script": "schmutzig",
+      "translationVi": "bẩn"
+    },
+    {
+      "filename": "a12-tag16-125-ist-das-fenster-schmutzig.mp3",
+      "script": "Ist das Fenster schmutzig?",
+      "translationVi": "Cửa sổ có bẩn không?"
+    },
+    {
+      "filename": "a12-tag16-126-bist-du-muede.mp3",
+      "script": "Bist du müde?",
+      "translationVi": "Bạn có mệt không?"
+    }
+  ]
 }
