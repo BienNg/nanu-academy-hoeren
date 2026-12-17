@@ -1,3 +1,362 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a12-tag15-03-was-macht-sie-in-deutschland.mp3",
+      "script": "Was macht sie in Deutschland?",
+      "translationVi": "Cô ấy làm gì ở Đức?"
+    },
+    {
+      "filename": "a12-tag15-04-sie-lernt-deutsch.mp3",
+      "script": "Sie lernt Deutsch.",
+      "translationVi": "Cô ấy học tiếng Đức."
+    },
+    {
+      "filename": "a12-tag15-07-ist-das-kalt-heute-morgen.mp3",
+      "script": "Ist das kalt heute Morgen!",
+      "translationVi": "Sáng nay lạnh quá!"
+    },
+    {
+      "filename": "a12-tag15-08-ist-das-nicht-tims-jacke.mp3",
+      "script": "Ist das nicht Tims Jacke?",
+      "translationVi": "Đó chẳng phải là áo khoác của Tim sao?"
+    },
+    {
+      "filename": "a12-tag15-09-hast-du-denn-keine.mp3",
+      "script": "Hast du denn keine?",
+      "translationVi": "Thế bạn không có áo khoác à?"
+    },
+    {
+      "filename": "a12-tag15-10-sieh-mal-lara.mp3",
+      "script": "Sieh mal, Lara!",
+      "translationVi": "Lara, nhìn kìa!"
+    },
+    {
+      "filename": "a12-tag15-11-die-jacke-da.mp3",
+      "script": "Die Jacke da!",
+      "translationVi": "Chiếc áo khoác đằng kia kìa!"
+    },
+    {
+      "filename": "a12-tag15-12-die-ist-super.mp3",
+      "script": "Die ist super!",
+      "translationVi": "Chiếc đó tuyệt quá!"
+    },
+    {
+      "filename": "a12-tag15-13-ich-weiss-nicht.mp3",
+      "script": "Ich weiß nicht.",
+      "translationVi": "Mình không biết nữa."
+    },
+    {
+      "filename": "a12-tag15-14-die-ist-doch-zu-gross.mp3",
+      "script": "Die ist doch zu groß!",
+      "translationVi": "Chiếc đó rộng quá mà!"
+    },
+    {
+      "filename": "a12-tag15-15-nimm-doch-so-eine-regenjacke.mp3",
+      "script": "Nimm doch so eine Regenjacke.",
+      "translationVi": "Bạn lấy một chiếc áo mưa như thế này đi."
+    },
+    {
+      "filename": "a12-tag15-16-ist-die-nicht-zu-duenn.mp3",
+      "script": "Ist die nicht zu dünn?",
+      "translationVi": "Chiếc đó có mỏng quá không?"
+    },
+    {
+      "filename": "a12-tag15-17-was-meinst-du-ioanna.mp3",
+      "script": "Was meinst du, Ioanna?",
+      "translationVi": "Ioanna, bạn thấy sao?"
+    },
+    {
+      "filename": "a12-tag15-18-nein-die-farbe-passt-gar-nicht-zu-dir.mp3",
+      "script": "Nein, die Farbe passt gar nicht zu dir.",
+      "translationVi": "Không, màu này chẳng hợp với bạn chút nào."
+    },
+    {
+      "filename": "a12-tag15-19-wo-bleibt-lara-eigentlich.mp3",
+      "script": "Wo bleibt Lara eigentlich?",
+      "translationVi": "Mà sao Lara vẫn chưa đến nhỉ?"
+    },
+    {
+      "filename": "a12-tag15-20-na-was-sagt-ihr-jetzt.mp3",
+      "script": "Na, was sagt ihr jetzt?",
+      "translationVi": "Nào, giờ các bạn thấy sao?"
+    },
+    {
+      "filename": "a12-tag15-21-ist-der-nicht-toll.mp3",
+      "script": "Ist der nicht toll?",
+      "translationVi": "Chiếc này tuyệt lắm phải không?"
+    },
+    {
+      "filename": "a12-tag15-22-ein-mantel.mp3",
+      "script": "Ein Mantel.",
+      "translationVi": "Một chiếc áo khoác dài."
+    },
+    {
+      "filename": "a12-tag15-23-na-ja.mp3",
+      "script": "Na ja.",
+      "translationVi": "Ừm, cũng tạm…"
+    },
+    {
+      "filename": "a12-tag15-24-der-lieferant.mp3",
+      "script": "der Lieferant",
+      "translationVi": "người giao hàng"
+    },
+    {
+      "filename": "a12-tag15-25-schicken.mp3",
+      "script": "schicken",
+      "translationVi": "gửi"
+    },
+    {
+      "filename": "a12-tag15-26-die-falsche-farbe.mp3",
+      "script": "die falsche Farbe",
+      "translationVi": "sai màu"
+    },
+    {
+      "filename": "a12-tag15-27-geschickt.mp3",
+      "script": "geschickt",
+      "translationVi": "đã gửi (Partizip II của schicken – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe geschickt",
+          "filename": "a12-tag15-27-ich-habe-geschickt.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast geschickt",
+          "filename": "a12-tag15-27-du-hast-geschickt.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat geschickt",
+          "filename": "a12-tag15-27-er-hat-geschickt.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben geschickt",
+          "filename": "a12-tag15-27-wir-haben-geschickt.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt geschickt",
+          "filename": "a12-tag15-27-ihr-habt-geschickt.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben geschickt",
+          "filename": "a12-tag15-27-sie-haben-geschickt.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag15-28-sie-haben-eine-hose-online-gekauft-aber-der-lieferant-hat-die-falsche-farbe-geschickt.mp3",
+      "script": "Sie haben eine Hose online gekauft, aber der Lieferant hat die falsche Farbe geschickt.",
+      "translationVi": "Bạn đã mua một chiếc quần trên mạng nhưng người giao hàng đã gửi sai màu."
+    },
+    {
+      "filename": "a12-tag15-29-sie-rufen-den-lieferanten-an-und-erklaeren-das-problem.mp3",
+      "script": "Sie rufen den Lieferanten an und erklären das Problem.",
+      "translationVi": "Bạn gọi cho người giao hàng và giải thích vấn đề."
+    },
+    {
+      "filename": "a12-tag15-30-bestellen.mp3",
+      "script": "bestellen",
+      "translationVi": "đặt hàng"
+    },
+    {
+      "filename": "a12-tag15-31-eine-hose-bestellen.mp3",
+      "script": "eine Hose bestellen",
+      "translationVi": "đặt mua một chiếc quần"
+    },
+    {
+      "filename": "a12-tag15-32-liefern.mp3",
+      "script": "liefern",
+      "translationVi": "giao hàng"
+    },
+    {
+      "filename": "a12-tag15-33-bestellt.mp3",
+      "script": "bestellt",
+      "translationVi": "đã đặt hàng (Partizip II của bestellen – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe bestellt",
+          "filename": "a12-tag15-33-ich-habe-bestellt.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast bestellt",
+          "filename": "a12-tag15-33-du-hast-bestellt.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat bestellt",
+          "filename": "a12-tag15-33-er-hat-bestellt.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben bestellt",
+          "filename": "a12-tag15-33-wir-haben-bestellt.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt bestellt",
+          "filename": "a12-tag15-33-ihr-habt-bestellt.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben bestellt",
+          "filename": "a12-tag15-33-sie-haben-bestellt.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag15-34-geliefert.mp3",
+      "script": "geliefert",
+      "translationVi": "đã giao hàng (Partizip II của liefern – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe geliefert",
+          "filename": "a12-tag15-34-ich-habe-geliefert.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast geliefert",
+          "filename": "a12-tag15-34-du-hast-geliefert.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat geliefert",
+          "filename": "a12-tag15-34-er-hat-geliefert.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben geliefert",
+          "filename": "a12-tag15-34-wir-haben-geliefert.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt geliefert",
+          "filename": "a12-tag15-34-ihr-habt-geliefert.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben geliefert",
+          "filename": "a12-tag15-34-sie-haben-geliefert.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag15-35-guten-tag-ich-habe-eine-hose-online-bestellt-aber-sie-haben-die-falsche-farbe-geliefert.mp3",
+      "script": "Guten Tag, ich habe eine Hose online bestellt, aber Sie haben die falsche Farbe geliefert.",
+      "translationVi": "Xin chào, tôi đã đặt mua một chiếc quần trên mạng nhưng bên anh/chị giao sai màu."
+    },
+    {
+      "filename": "a12-tag15-36-die-unannehmlichkeit.mp3",
+      "script": "die Unannehmlichkeit",
+      "translationVi": "sự bất tiện"
+    },
+    {
+      "filename": "a12-tag15-37-guten-tag-es-tut-mir-leid-fuer-die-unannehmlichkeiten.mp3",
+      "script": "Guten Tag, es tut mir leid für die Unannehmlichkeiten.",
+      "translationVi": "Xin chào, tôi rất xin lỗi vì những bất tiện này."
+    },
+    {
+      "filename": "a12-tag15-38-ueberpruefen.mp3",
+      "script": "überprüfen",
+      "translationVi": "kiểm tra"
+    },
+    {
+      "filename": "a12-tag15-39-lassen-sie-mich-das-noch-einmal-ueberpruefen.mp3",
+      "script": "Lassen Sie mich das noch einmal überprüfen!",
+      "translationVi": "Để tôi kiểm tra lại nhé!"
+    },
+    {
+      "filename": "a12-tag15-40-die-graue-hose.mp3",
+      "script": "die graue Hose",
+      "translationVi": "chiếc quần màu xám"
+    },
+    {
+      "filename": "a12-tag15-41-behalten.mp3",
+      "script": "behalten",
+      "translationVi": "giữ lại",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "behalte",
+          "filename": "a12-tag15-41-ich-behalte.mp3"
+        },
+        {
+          "person": "du",
+          "form": "behältst",
+          "filename": "a12-tag15-41-du-behaeltst.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "behält",
+          "filename": "a12-tag15-41-er-behaelt.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "behalten",
+          "filename": "a12-tag15-41-wir-behalten.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "behaltet",
+          "filename": "a12-tag15-41-ihr-behaltet.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "behalten",
+          "filename": "a12-tag15-41-sie-behalten.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag15-42-aber-ich-moechte-gerne-die-graue-hose-behalten.mp3",
+      "script": "Aber ich möchte gerne die graue Hose behalten.",
+      "translationVi": "Nhưng tôi muốn giữ lại chiếc quần màu xám."
+    },
+    {
+      "filename": "a12-tag15-43-geht-das.mp3",
+      "script": "Geht das?",
+      "translationVi": "Như vậy có được không?"
+    },
+    {
+      "filename": "a12-tag15-44-ja-das-geht.mp3",
+      "script": "Ja, das geht.",
+      "translationVi": "Vâng, được ạ."
+    },
+    {
+      "filename": "a12-tag15-45-das-mache-ich-sehr-gern.mp3",
+      "script": "Das mache ich sehr gern.",
+      "translationVi": "Tôi rất sẵn lòng làm việc đó."
+    },
+    {
+      "filename": "a12-tag15-46-der-wunsch.mp3",
+      "script": "der Wunsch",
+      "translationVi": "mong muốn, điều ước"
+    },
+    {
+      "filename": "a12-tag15-47-haben-sie-noch-einen-wunsch.mp3",
+      "script": "Haben Sie noch einen Wunsch?",
+      "translationVi": "Anh/chị có yêu cầu gì thêm không ạ?"
+    },
+    {
+      "filename": "a12-tag15-48-nein-das-ist-alles.mp3",
+      "script": "Nein, das ist alles.",
+      "translationVi": "Không, thế thôi ạ."
+    },
+    {
+      "filename": "a12-tag15-49-vielen-dank-fuer-ihre-hilfe.mp3",
+      "script": "Vielen Dank für Ihre Hilfe.",
+      "translationVi": "Cảm ơn anh/chị rất nhiều vì đã giúp đỡ."
+    },
+    {
+      "filename": "a12-tag15-50-ich-wuensche-ihnen-einen-schoenen-tag.mp3",
+      "script": "Ich wünsche Ihnen einen schönen Tag!",
+      "translationVi": "Chúc anh/chị một ngày tốt lành!"
+    }
+  ]
 }
