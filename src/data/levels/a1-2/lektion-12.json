@@ -1,3 +1,326 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a12-tag12-01-der-service.mp3",
+      "script": "der Service",
+      "translationVi": "dịch vụ"
+    },
+    {
+      "filename": "a12-tag12-02-wie-viele-leute-sind-insgesamt-hier.mp3",
+      "script": "Wie viele Leute sind insgesamt hier?",
+      "translationVi": "Ở đây tổng cộng có bao nhiêu người?"
+    },
+    {
+      "filename": "a12-tag12-03-drei-leute.mp3",
+      "script": "Drei Leute.",
+      "translationVi": "Ba người."
+    },
+    {
+      "filename": "a12-tag12-04-und-diese-frau.mp3",
+      "script": "Und diese Frau?",
+      "translationVi": "Còn người phụ nữ này thì sao?"
+    },
+    {
+      "filename": "a12-tag12-05-sie-heisst-ioana.mp3",
+      "script": "Sie heißt Ioana.",
+      "translationVi": "Cô ấy tên là Ioana."
+    },
+    {
+      "filename": "a12-tag12-06-was-ist-er-von-beruf.mp3",
+      "script": "Was ist er von Beruf?",
+      "translationVi": "Anh ấy làm nghề gì?"
+    },
+    {
+      "filename": "a12-tag12-07-ich-denke-er-ist-ein-verkaeufer.mp3",
+      "script": "Ich denke, er ist ein Verkäufer.",
+      "translationVi": "Tôi nghĩ anh ấy là nhân viên bán hàng."
+    },
+    {
+      "filename": "a12-tag12-08-eine-tasche.mp3",
+      "script": "eine Tasche",
+      "translationVi": "một chiếc túi xách"
+    },
+    {
+      "filename": "a12-tag12-09-eine-tasse.mp3",
+      "script": "eine Tasse",
+      "translationVi": "một cái tách"
+    },
+    {
+      "filename": "a12-tag12-10-eine-plastiktuete.mp3",
+      "script": "eine Plastiktüte",
+      "translationVi": "một chiếc túi ni lông"
+    },
+    {
+      "filename": "a12-tag12-11-eine-rechnung.mp3",
+      "script": "eine Rechnung",
+      "translationVi": "một hóa đơn"
+    },
+    {
+      "filename": "a12-tag12-12-eine-quittung.mp3",
+      "script": "eine Quittung",
+      "translationVi": "một biên lai"
+    },
+    {
+      "filename": "a12-tag12-13-einen-verkaeufer.mp3",
+      "script": "einen Verkäufer",
+      "translationVi": "một nhân viên bán hàng nam (Akkusativ)"
+    },
+    {
+      "filename": "a12-tag12-14-kaputt.mp3",
+      "script": "kaputt",
+      "translationVi": "bị hỏng"
+    },
+    {
+      "filename": "a12-tag12-15-etwas-ist-kaputt.mp3",
+      "script": "Etwas ist kaputt.",
+      "translationVi": "Có thứ gì đó bị hỏng."
+    },
+    {
+      "filename": "a12-tag12-16-ich-bin-kaputt.mp3",
+      "script": "Ich bin kaputt.",
+      "translationVi": "Tôi mệt rã rời."
+    },
+    {
+      "filename": "a12-tag12-17-laras-tasche-war-teuer.mp3",
+      "script": "Laras Tasche war teuer.",
+      "translationVi": "Túi xách của Lara đắt tiền."
+    },
+    {
+      "filename": "a12-tag12-18-die-tasche-ist-neu-aber-schon-kaputt.mp3",
+      "script": "Die Tasche ist neu, aber schon kaputt.",
+      "translationVi": "Chiếc túi còn mới mà đã hỏng rồi."
+    },
+    {
+      "filename": "a12-tag12-19-reparieren.mp3",
+      "script": "reparieren",
+      "translationVi": "sửa chữa máy móc, thiết bị"
+    },
+    {
+      "filename": "a12-tag12-20-der-verkaeufer-repariert-die-tasche-heute.mp3",
+      "script": "Der Verkäufer repariert die Tasche heute.",
+      "translationVi": "Hôm nay người bán hàng sửa chiếc túi."
+    },
+    {
+      "filename": "a12-tag12-21-lara-bekommt-ihre-tasche-am-dienstag.mp3",
+      "script": "Lara bekommt ihre Tasche am Dienstag.",
+      "translationVi": "Lara sẽ nhận lại túi vào thứ Ba."
+    },
+    {
+      "filename": "a12-tag12-22-lara-findet-den-service-gut.mp3",
+      "script": "Lara findet den Service gut.",
+      "translationVi": "Lara thấy dịch vụ tốt."
+    },
+    {
+      "filename": "a12-tag12-23-guenstig.mp3",
+      "script": "günstig",
+      "translationVi": "giá phải chăng"
+    },
+    {
+      "filename": "a12-tag12-24-die-maschine.mp3",
+      "script": "die Maschine",
+      "translationVi": "máy móc"
+    },
+    {
+      "filename": "a12-tag12-25-das-geraet.mp3",
+      "script": "das Gerät",
+      "translationVi": "thiết bị"
+    },
+    {
+      "filename": "a12-tag12-26-korrigieren.mp3",
+      "script": "korrigieren",
+      "translationVi": "sửa lỗi"
+    },
+    {
+      "filename": "a12-tag12-27-der-fehler.mp3",
+      "script": "der Fehler",
+      "translationVi": "lỗi sai"
+    },
+    {
+      "filename": "a12-tag12-28-renovieren.mp3",
+      "script": "renovieren",
+      "translationVi": "sửa sang, tân trang"
+    },
+    {
+      "filename": "a12-tag12-29-die-wohnung.mp3",
+      "script": "die Wohnung",
+      "translationVi": "căn hộ"
+    },
+    {
+      "filename": "a12-tag12-30-lara-hat-eine-tasche-gekauft.mp3",
+      "script": "Lara hat eine Tasche gekauft.",
+      "translationVi": "Lara đã mua một chiếc túi."
+    },
+    {
+      "filename": "a12-tag12-31-sie-ist-schon-kaputt.mp3",
+      "script": "Sie ist schon kaputt.",
+      "translationVi": "Nó đã hỏng rồi."
+    },
+    {
+      "filename": "a12-tag12-32-lara-geht-in-den-laden.mp3",
+      "script": "Lara geht in den Laden.",
+      "translationVi": "Lara đi vào cửa hàng."
+    },
+    {
+      "filename": "a12-tag12-33-der-verkaeufer-soll-die-tasche-reparieren.mp3",
+      "script": "Der Verkäufer soll die Tasche reparieren.",
+      "translationVi": "Người bán hàng cần sửa chiếc túi."
+    },
+    {
+      "filename": "a12-tag12-34-er-sagt-lara-soll-die-tasche-reparieren.mp3",
+      "script": "Er sagt, Lara soll die Tasche reparieren.",
+      "translationVi": "Anh ấy nói Lara phải sửa chiếc túi."
+    },
+    {
+      "filename": "a12-tag12-35-aber-das-macht-lara-nicht.mp3",
+      "script": "Aber das macht Lara nicht.",
+      "translationVi": "Nhưng Lara không làm vậy."
+    },
+    {
+      "filename": "a12-tag12-36-lara-bekommt-die-tasche-am-dienstag-zurueck.mp3",
+      "script": "Lara bekommt die Tasche am Dienstag zurück.",
+      "translationVi": "Lara sẽ nhận lại chiếc túi vào thứ Ba."
+    },
+    {
+      "filename": "a12-tag12-37-am-ende-gibt-der-verkaeufer-lara-eine-plastiktuete.mp3",
+      "script": "Am Ende gibt der Verkäufer Lara eine Plastiktüte.",
+      "translationVi": "Cuối cùng người bán hàng đưa cho Lara một chiếc túi ni lông."
+    },
+    {
+      "filename": "a12-tag12-38-die-freunde-henry-flo-und-paul-bekommen-um-zweiundzwanzig-uhr-hunger-und-haben-nichts-im-kuehlschrank.mp3",
+      "script": "Die Freunde Henry, Flo und Paul bekommen um zweiundzwanzig Uhr Hunger und haben nichts im Kühlschrank.",
+      "translationVi": "Ba người bạn Henry, Flo và Paul thấy đói lúc mười giờ tối mà trong tủ lạnh chẳng có gì."
+    },
+    {
+      "filename": "a12-tag12-39-frau-bertrams-ist-achtzig-jahre-alt.mp3",
+      "script": "Frau Bertrams ist achtzig Jahre alt.",
+      "translationVi": "Bà Bertrams tám mươi tuổi."
+    },
+    {
+      "filename": "a12-tag12-40-ihre-enkel-kommen.mp3",
+      "script": "Ihre Enkel kommen.",
+      "translationVi": "Các cháu của bà sắp đến."
+    },
+    {
+      "filename": "a12-tag12-41-sie-moechte-gut-aussehen.mp3",
+      "script": "Sie möchte gut aussehen.",
+      "translationVi": "Bà muốn trông thật đẹp."
+    },
+    {
+      "filename": "a12-tag12-42-sie-kann-nicht-aus-der-wohnung-gehen.mp3",
+      "script": "Sie kann nicht aus der Wohnung gehen.",
+      "translationVi": "Bà không thể ra khỏi căn hộ."
+    },
+    {
+      "filename": "a12-tag12-43-familie-cornelis-ist-in-urlaub.mp3",
+      "script": "Familie Cornelis ist in Urlaub.",
+      "translationVi": "Gia đình Cornelis đang đi nghỉ."
+    },
+    {
+      "filename": "a12-tag12-44-draussen-vor-ihrem-haus-liegt-schnee.mp3",
+      "script": "Draußen vor ihrem Haus liegt Schnee.",
+      "translationVi": "Ngoài trời có tuyết phủ trước nhà họ."
+    },
+    {
+      "filename": "a12-tag12-46-die-kaffeemaschine-von-lena-und-bert-funktioniert-nicht-mehr.mp3",
+      "script": "Die Kaffeemaschine von Lena und Bert funktioniert nicht mehr.",
+      "translationVi": "Máy pha cà phê của Lena và Bert không hoạt động nữa."
+    },
+    {
+      "filename": "a12-tag12-47-der-sohn-von-frau-foertsch-ist-schlecht-in-deutsch.mp3",
+      "script": "Der Sohn von Frau Förtsch ist schlecht in Deutsch.",
+      "translationVi": "Con trai bà Förtsch học tiếng Đức kém."
+    },
+    {
+      "filename": "a12-tag12-48-die-gebrauchsanweisung.mp3",
+      "script": "die Gebrauchsanweisung",
+      "translationVi": "hướng dẫn sử dụng"
+    },
+    {
+      "filename": "a12-tag12-49-einschalten.mp3",
+      "script": "einschalten",
+      "translationVi": "bật thiết bị"
+    },
+    {
+      "filename": "a12-tag12-50-ausschalten.mp3",
+      "script": "ausschalten",
+      "translationVi": "tắt thiết bị"
+    },
+    {
+      "filename": "a12-tag12-51-druecken.mp3",
+      "script": "drücken",
+      "translationVi": "nhấn, ấn"
+    },
+    {
+      "filename": "a12-tag12-52-die-taste.mp3",
+      "script": "die Taste",
+      "translationVi": "nút bấm, phím"
+    },
+    {
+      "filename": "a12-tag12-53-die-rueckseite.mp3",
+      "script": "die Rückseite",
+      "translationVi": "mặt sau"
+    },
+    {
+      "filename": "a12-tag12-54-die-reinigung.mp3",
+      "script": "die Reinigung",
+      "translationVi": "việc vệ sinh, làm sạch"
+    },
+    {
+      "filename": "a12-tag12-55-die-steckdose.mp3",
+      "script": "die Steckdose",
+      "translationVi": "ổ cắm điện"
+    },
+    {
+      "filename": "a12-tag12-56-der-deckel.mp3",
+      "script": "der Deckel",
+      "translationVi": "nắp đậy"
+    },
+    {
+      "filename": "a12-tag12-57-herausnehmen.mp3",
+      "script": "herausnehmen",
+      "translationVi": "lấy ra",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "nehme heraus",
+          "filename": "a12-tag12-57-ich-nehme-heraus.mp3"
+        },
+        {
+          "person": "du",
+          "form": "nimmst heraus",
+          "filename": "a12-tag12-57-du-nimmst-heraus.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "nimmt heraus",
+          "filename": "a12-tag12-57-er-nimmt-heraus.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "nehmen heraus",
+          "filename": "a12-tag12-57-wir-nehmen-heraus.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "nehmt heraus",
+          "filename": "a12-tag12-57-ihr-nehmt-heraus.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "nehmen heraus",
+          "filename": "a12-tag12-57-sie-nehmen-heraus.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag12-58-der-wasserbehaelter.mp3",
+      "script": "der Wasserbehälter",
+      "translationVi": "bình chứa nước"
+    },
+    {
+      "filename": "a12-tag12-59-der-essig.mp3",
+      "script": "der Essig",
+      "translationVi": "giấm"
+    }
+  ]
 }
