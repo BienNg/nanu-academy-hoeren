@@ -1,3 +1,299 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a12-tag18-01-letztes-jahr.mp3",
+      "script": "letztes Jahr",
+      "translationVi": "năm ngoái"
+    },
+    {
+      "filename": "a12-tag18-02-dieses-jahr.mp3",
+      "script": "dieses Jahr",
+      "translationVi": "năm nay"
+    },
+    {
+      "filename": "a12-tag18-04-letztes-jahr-habe-ich-thomas-ein-buch-gekauft-dieses-jahr.mp3",
+      "script": "Letztes Jahr habe ich Thomas ein Buch gekauft, dieses Jahr möchte ich ihm eine Jacke kaufen, denn das Wetter in Berlin ist im Winter sehr kalt.",
+      "translationVi": "Năm ngoái tôi đã mua cho Thomas một quyển sách, năm nay tôi muốn mua cho anh ấy một chiếc áo khoác vì mùa đông ở Berlin rất lạnh."
+    },
+    {
+      "filename": "a12-tag18-05-darueber.mp3",
+      "script": "darüber",
+      "translationVi": "về điều đó"
+    },
+    {
+      "filename": "a12-tag18-06-was-denkst-du-darueber.mp3",
+      "script": "Was denkst du darüber?",
+      "translationVi": "Bạn nghĩ sao về điều đó?"
+    },
+    {
+      "filename": "a12-tag18-07-das-hoert-sich-gut-an.mp3",
+      "script": "Das hört sich gut an.",
+      "translationVi": "Nghe có vẻ hay đấy."
+    },
+    {
+      "filename": "a12-tag18-08-die-suessigkeit.mp3",
+      "script": "die Süßigkeit",
+      "translationVi": "món đồ ngọt"
+    },
+    {
+      "filename": "a12-tag18-09-du-kaufst-eine-jacke-ich-werde-einen-kuchen-backen-denn-er-isst.mp3",
+      "script": "Du kaufst eine Jacke, ich werde einen Kuchen backen, denn er isst gerne Süßigkeiten und ich kann sehr gut backen.",
+      "translationVi": "Bạn mua áo khoác, tôi sẽ nướng bánh vì anh ấy thích ăn đồ ngọt và tôi làm bánh rất ngon."
+    },
+    {
+      "filename": "a12-tag18-10-einverstanden.mp3",
+      "script": "Einverstanden.",
+      "translationVi": "Đồng ý."
+    },
+    {
+      "filename": "a12-tag18-11-organisieren.mp3",
+      "script": "organisieren",
+      "translationVi": "tổ chức"
+    },
+    {
+      "filename": "a12-tag18-12-das-klassentreffen.mp3",
+      "script": "das Klassentreffen",
+      "translationVi": "buổi họp lớp"
+    },
+    {
+      "filename": "a12-tag18-13-schon-lange.mp3",
+      "script": "schon lange",
+      "translationVi": "từ lâu"
+    },
+    {
+      "filename": "a12-tag18-14-ich-moechte-am-wochenende-ein-klassentreffen-organisieren.mp3",
+      "script": "Ich möchte am Wochenende ein Klassentreffen organisieren, vielleicht am Samstag oder am Sonntag, denn wir haben uns schon lange nicht getroffen.",
+      "translationVi": "Tôi muốn tổ chức họp lớp vào cuối tuần, có thể là thứ Bảy hoặc Chủ nhật, vì lâu rồi chúng ta chưa gặp nhau."
+    },
+    {
+      "filename": "a12-tag18-15-hast-du-am-wochenende-zeit.mp3",
+      "script": "Hast du am Wochenende Zeit?",
+      "translationVi": "Cuối tuần bạn có rảnh không?"
+    },
+    {
+      "filename": "a12-tag18-16-schwer.mp3",
+      "script": "schwer",
+      "translationVi": "khó"
+    },
+    {
+      "filename": "a12-tag18-17-ein-bisschen-schwer.mp3",
+      "script": "ein bisschen schwer",
+      "translationVi": "hơi khó"
+    },
+    {
+      "filename": "a12-tag18-18-wichtig.mp3",
+      "script": "wichtig",
+      "translationVi": "quan trọng"
+    },
+    {
+      "filename": "a12-tag18-19-verpassen.mp3",
+      "script": "verpassen",
+      "translationVi": "bỏ lỡ"
+    },
+    {
+      "filename": "a12-tag18-20-am-wochenende-ist-es-ein-bisschen-schwer-denn-ich-muss-am.mp3",
+      "script": "Am Wochenende ist es ein bisschen schwer, denn ich muss am Wochenende Deutsch lernen.",
+      "translationVi": "Cuối tuần thì hơi khó vì cuối tuần tôi phải học tiếng Đức."
+    },
+    {
+      "filename": "a12-tag18-21-es-ist-sehr-wichtig.mp3",
+      "script": "Es ist sehr wichtig.",
+      "translationVi": "Việc đó rất quan trọng."
+    },
+    {
+      "filename": "a12-tag18-22-ich-kann-es-nicht-verpassen.mp3",
+      "script": "Ich kann es nicht verpassen.",
+      "translationVi": "Tôi không thể bỏ lỡ việc đó."
+    },
+    {
+      "filename": "a12-tag18-23-geht-es-bei-dir-auch-am-freitag.mp3",
+      "script": "Geht es bei dir auch am Freitag?",
+      "translationVi": "Thứ Sáu bạn có tiện không?"
+    },
+    {
+      "filename": "a12-tag18-24-die-ganze-woche.mp3",
+      "script": "die ganze Woche",
+      "translationVi": "cả tuần"
+    },
+    {
+      "filename": "a12-tag18-25-ja-ich-habe-die-ganze-woche-zeit.mp3",
+      "script": "Ja, ich habe die ganze Woche Zeit.",
+      "translationVi": "Được, tôi rảnh cả tuần."
+    },
+    {
+      "filename": "a12-tag18-26-dann-treffen-wir-uns-am-freitag.mp3",
+      "script": "Dann treffen wir uns am Freitag.",
+      "translationVi": "Vậy chúng ta gặp nhau vào thứ Sáu nhé."
+    },
+    {
+      "filename": "a12-tag18-28-ich-denke-wir-koennen-eine-party-im-restaurant-machen-denn-ich.mp3",
+      "script": "Ich denke, wir können eine Party im Restaurant machen, denn ich habe dort schon zweimal gegessen.",
+      "translationVi": "Tôi nghĩ chúng ta có thể tổ chức tiệc ở nhà hàng vì tôi đã ăn ở đó hai lần rồi."
+    },
+    {
+      "filename": "a12-tag18-30-die-getraenke-sind-guenstig-und-das-essen-ist-sehr-lecker.mp3",
+      "script": "Die Getränke sind günstig und das Essen ist sehr lecker.",
+      "translationVi": "Đồ uống rẻ và đồ ăn rất ngon."
+    },
+    {
+      "filename": "a12-tag18-31-ich-bin-nicht-dagegen.mp3",
+      "script": "Ich bin nicht dagegen.",
+      "translationVi": "Tôi không phản đối."
+    },
+    {
+      "filename": "a12-tag18-33-wie-waere-es-mit-haidilao.mp3",
+      "script": "Wie wäre es mit Haidilao?",
+      "translationVi": "Haidilao thì sao?"
+    },
+    {
+      "filename": "a12-tag18-34-in-ordnung.mp3",
+      "script": "In Ordnung.",
+      "translationVi": "Được thôi."
+    },
+    {
+      "filename": "a12-tag18-35-noch-nie.mp3",
+      "script": "noch nie",
+      "translationVi": "chưa bao giờ"
+    },
+    {
+      "filename": "a12-tag18-36-ich-habe-noch-nie-bei-haidilao-gegessen.mp3",
+      "script": "Ich habe noch nie bei Haidilao gegessen.",
+      "translationVi": "Tôi chưa bao giờ ăn ở Haidilao."
+    },
+    {
+      "filename": "a12-tag18-37-das-machen-wir-so.mp3",
+      "script": "Das machen wir so.",
+      "translationVi": "Chúng ta cứ làm như vậy nhé."
+    },
+    {
+      "filename": "a12-tag18-40-ende-gut-alles-gut.mp3",
+      "script": "Ende gut, alles gut!",
+      "translationVi": "Kết thúc tốt đẹp thì mọi chuyện đều tốt đẹp!"
+    },
+    {
+      "filename": "a12-tag18-47-wer-schenkt-die-hausschuhe.mp3",
+      "script": "Wer schenkt die Hausschuhe?",
+      "translationVi": "Ai tặng đôi dép đi trong nhà?"
+    },
+    {
+      "filename": "a12-tag18-48-lara-schenkt-die-hausschuhe.mp3",
+      "script": "Lara schenkt die Hausschuhe.",
+      "translationVi": "Lara tặng đôi dép đi trong nhà."
+    },
+    {
+      "filename": "a12-tag18-49-wer-schenkt-den-hula-hoop-reifen.mp3",
+      "script": "Wer schenkt den Hula-Hoop-Reifen?",
+      "translationVi": "Ai tặng chiếc vòng lắc eo?"
+    },
+    {
+      "filename": "a12-tag18-50-tim-schenkt-den-hula-hoop-reifen.mp3",
+      "script": "Tim schenkt den Hula-Hoop-Reifen.",
+      "translationVi": "Tim tặng chiếc vòng lắc eo."
+    },
+    {
+      "filename": "a12-tag18-51-warum-sehen-alle-traurig-aus.mp3",
+      "script": "Warum sehen alle traurig aus?",
+      "translationVi": "Tại sao mọi người trông buồn vậy?"
+    },
+    {
+      "filename": "a12-tag18-52-ich-denke-sie-sehen-traurig-aus-denn-tim-und-lara-fahren-nach.mp3",
+      "script": "Ich denke, sie sehen traurig aus, denn Tim und Lara fahren nach Hause.",
+      "translationVi": "Tôi nghĩ họ trông buồn vì Tim và Lara sắp về nhà."
+    },
+    {
+      "filename": "a12-tag18-54-tim-hat-keine-lust-mehr-auf-das-lernen.mp3",
+      "script": "Tim hat keine Lust mehr auf das Lernen.",
+      "translationVi": "Tim không còn hứng thú học nữa."
+    },
+    {
+      "filename": "a12-tag18-55-was-erzaehlt-tim.mp3",
+      "script": "Was erzählt Tim?",
+      "translationVi": "Tim kể gì?"
+    },
+    {
+      "filename": "a12-tag18-56-der-abschied.mp3",
+      "script": "der Abschied",
+      "translationVi": "lời chia tay"
+    },
+    {
+      "filename": "a12-tag18-57-bald.mp3",
+      "script": "bald",
+      "translationVi": "sớm, sắp"
+    },
+    {
+      "filename": "a12-tag18-58-die-arbeitsstelle.mp3",
+      "script": "die Arbeitsstelle",
+      "translationVi": "chỗ làm, vị trí công việc"
+    },
+    {
+      "filename": "a12-tag18-59-die-freunde-feiern-heute-nicht-nur-geburtstag.mp3",
+      "script": "Die Freunde feiern heute nicht nur Geburtstag.",
+      "translationVi": "Hôm nay nhóm bạn không chỉ mừng sinh nhật."
+    },
+    {
+      "filename": "a12-tag18-60-sie-feiern-auch-abschied.mp3",
+      "script": "Sie feiern auch Abschied.",
+      "translationVi": "Họ còn tổ chức tiệc chia tay."
+    },
+    {
+      "filename": "a12-tag18-61-lara-und-tim-fahren-bald-nach-hause.mp3",
+      "script": "Lara und Tim fahren bald nach Hause.",
+      "translationVi": "Lara và Tim sắp về nhà."
+    },
+    {
+      "filename": "a12-tag18-62-fuer-walter-ist-lara-wie-eine-tochter.mp3",
+      "script": "Für Walter ist Lara wie eine Tochter.",
+      "translationVi": "Đối với Walter, Lara như một người con gái."
+    },
+    {
+      "filename": "a12-tag18-63-tim-arbeitet-bald-in-einem-hotel-in-deutschland.mp3",
+      "script": "Tim arbeitet bald in einem Hotel in Deutschland.",
+      "translationVi": "Tim sắp làm việc tại một khách sạn ở Đức."
+    },
+    {
+      "filename": "a12-tag18-64-was-haeltst-du-davon.mp3",
+      "script": "Was hältst du davon?",
+      "translationVi": "Bạn thấy chuyện đó thế nào?"
+    },
+    {
+      "filename": "a12-tag18-65-geht-es-bei-dir-um-zehn-uhr.mp3",
+      "script": "Geht es bei dir um zehn Uhr?",
+      "translationVi": "Mười giờ bạn có tiện không?"
+    },
+    {
+      "filename": "a12-tag18-66-passt-dir-die-uhrzeit.mp3",
+      "script": "Passt dir die Uhrzeit?",
+      "translationVi": "Giờ đó có tiện cho bạn không?"
+    },
+    {
+      "filename": "a12-tag18-67-wie-waere-es-mit-sechzehn-uhr.mp3",
+      "script": "Wie wäre es mit sechzehn Uhr?",
+      "translationVi": "Bốn giờ chiều thì sao?"
+    },
+    {
+      "filename": "a12-tag18-68-was-ist-deine-meinung.mp3",
+      "script": "Was ist deine Meinung?",
+      "translationVi": "Ý kiến của bạn là gì?"
+    },
+    {
+      "filename": "a12-tag18-69-was-meinst-du.mp3",
+      "script": "Was meinst du?",
+      "translationVi": "Bạn nghĩ sao?"
+    },
+    {
+      "filename": "a12-tag18-70-ist-es-in-ordnung-fuer-dich.mp3",
+      "script": "Ist es in Ordnung für dich?",
+      "translationVi": "Như vậy có ổn với bạn không?"
+    },
+    {
+      "filename": "a12-tag18-71-da.mp3",
+      "script": "da",
+      "translationVi": "lúc đó"
+    },
+    {
+      "filename": "a12-tag18-72-um-die-uhrzeit.mp3",
+      "script": "um die Uhrzeit",
+      "translationVi": "vào giờ đó"
+    }
+  ]
 }
