@@ -26,6 +26,7 @@ import {
 import { buildPairingSet, isPairingItemEligible } from "./pairing";
 import { blankScript, buildGapOptions, type GrammarGap } from "./grammar-gaps";
 import { pickTableFillBlanks, TABLE_FILL_BLANK_MIN } from "./grammar-node";
+import { lessonConjugation } from "./conjugation";
 
 /**
  * Fewest pronouns with distinct forms on a conjugation-pairing card, and the
@@ -275,7 +276,7 @@ export function insertGrammarCards<C extends OrderSourceClip>(
 }
 
 function conjugationRows(clip: OrderSourceClip) {
-  return clip.conjugation ?? clip.perfectConjugation ?? [];
+  return lessonConjugation(clip)?.rows ?? [];
 }
 
 /** A verb clip with enough forms for a table gets one conjugation card. */
@@ -283,7 +284,12 @@ export function hasConjugationCard(clip: OrderSourceClip): boolean {
   return conjugationRows(clip).length >= TABLE_FILL_BLANK_MIN;
 }
 
-/** The forms in row order, each first person with a form kept: ich kann and er kann share one. */
+/**
+ * The forms in row order, one chip per distinct form: ich könnte and
+ * er/sie/es könnte share "könnte", so only the first pronoun is shown.
+ * A match is still by form (see conjugationPairingAccepts), so either
+ * pronoun would accept that chip if both were on the card.
+ */
 function distinctFormRows(clip: OrderSourceClip): { id: string; person: string; form: string }[] {
   const seen = new Set<string>();
   return conjugationRows(clip).flatMap((row, index) => {

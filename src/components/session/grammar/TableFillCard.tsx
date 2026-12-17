@@ -12,7 +12,8 @@ type TableFillCardProps = {
   verb: string;
   /** Vietnamese gloss of the infinitive. */
   translation?: string | null;
-  tense: GrammarTense;
+  /** Lesson Konjunktiv II uses the conjugation card's blue, not a grammar-column color. */
+  tense: GrammarTense | "konjunktiv-ii";
   tenseLabel: string;
   rows: TableFillRow[];
   bank: WordChip[];
@@ -43,7 +44,10 @@ export function TableFillCard({
   const chipById = new Map(bank.map((chip) => [chip.id, chip]));
   const used = new Set(placed.filter((id): id is string => id !== null));
   const full = placed.every((id) => id !== null);
-  const tone = TENSE_TONE[tense];
+  const tone =
+    tense === "konjunktiv-ii"
+      ? { head: "bg-[#0066cc]/10 text-[#0066cc]", text: "text-[#0066cc]" }
+      : TENSE_TONE[tense];
 
   const submit = () => {
     if (!full || checked) return;

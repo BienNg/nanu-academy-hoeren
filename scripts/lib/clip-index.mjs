@@ -11,11 +11,16 @@ export const repoRoot = join(dirname(fileURLToPath(import.meta.url)), "../..");
 export const levelsDataDir = join(repoRoot, "src/data/levels");
 export const clipIndexDir = join(repoRoot, "src/data/clip-index");
 
-/** Verb-card fields on a clip, with the tense name used in the index and reports. */
+/**
+ * Verb-card fields on a clip, with the tense name used in the index and reports.
+ * `prefix` is the filename letter when a card is added to a Lektion that already
+ * has numbers: p Präsens, k Perfekt, t Präteritum, j Konjunktiv II.
+ */
 export const VERB_CARD_FIELDS = [
   { field: "conjugation", tense: "Präsens", prefix: "p" },
   { field: "perfectConjugation", tense: "Perfekt", prefix: "k" },
   { field: "praeteritumConjugation", tense: "Präteritum", prefix: "t" },
+  { field: "konjunktivIIConjugation", tense: "Konjunktiv II", prefix: "j" },
 ];
 
 const ARTICLES = new Set(["der", "die", "das", "den", "dem", "des", "ein", "eine", "einen", "einem", "einer"]);

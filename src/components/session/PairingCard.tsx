@@ -10,6 +10,7 @@ import {
   isCardEnter,
   isKeyboardClick,
 } from "@/lib/keyboard";
+import { sameConjugationForm } from "@/lib/conjugation";
 
 /** `image` (a public URL) replaces the Vietnamese text in the left column. */
 type PairingItem = { id: string; vi: string; de: string; image?: string };
@@ -28,6 +29,11 @@ type PairingCardProps = {
   heading?: ReactNode;
   /** Sits in the top-right of the instruction card, beside the eyebrow. */
   badge?: ReactNode;
+  /**
+   * "id" pairs a chip with itself. "text" pairs any two chips whose German
+   * matches, so two pronouns that share a form both accept either copy.
+   */
+  matchBy?: "id" | "text";
 };
 
 const MISS_MS = 720;
@@ -91,6 +97,7 @@ export function PairingCard({
   locked = false,
   heading = null,
   badge = null,
+  matchBy = "id",
 }: PairingCardProps) {
   const [viIds] = useState(() => shuffleOnce(items.map((item) => item.id)));
   const [deIds] = useState(() => shuffleOnce(items.map((item) => item.id)));
@@ -104,7 +111,10 @@ export function PairingCard({
     return item ? [item] : [];
   });
 
+  const textMode = matchBy === "text";
   const [matchedIds, setMatchedIds] = useState<ReadonlySet<string>>(() => new Set());
+  const [matchedVi, setMatchedVi] = useState<ReadonlySet<string>>(() => new Set());
+  const [matchedDe, setMatchedDe] = useState<ReadonlySet<string>>(() => new Set());
   const [pendingVi, setPendingVi] = useState<string | null>(null);
   const [pendingDe, setPendingDe] = useState<string | null>(null);
   const [wrong, setWrong] = useState<{ viId: string; deId: string } | null>(null);
@@ -112,7 +122,12 @@ export function PairingCard({
   const gridRef = useRef<HTMLElement>(null);
   /** Column whose focused chip just locked; its next open chip takes focus. */
   const refocusColumn = useRef<"vi" | "de" | null>(null);
-  const solved = items.length > 0 && matchedIds.size >= items.length;
+  const viMatched = (id: string) => (textMode ? matchedVi.has(id) : matchedIds.has(id));
+  const deMatched = (id: string) => (textMode ? matchedDe.has(id) : matchedIds.has(id));
+  const matchedCount = textMode ? matchedVi.size : matchedIds.size;
+  const solved = items.length > 0 && matchedCount >= items.length;
+  const pairFits = (viId: string, deId: string) =>
+    textMode ? sameConjugationForm(byId.get(viId)?.de ?? "", byId.get(deId)?.de ?? "") : viId === deId;
   // Two columns share the ten digit keys, so larger sets go without them.
   const keyed = items.length * 2 <= 10;
 
@@ -122,13 +137,14 @@ export function PairingCard({
     };
   }, []);
 
-  const accept = (id: string) => {
-    const complete = matchedIds.size + 1 >= items.length;
-    setMatchedIds((current) => {
-      const next = new Set(current);
-      next.add(id);
-      return next;
-    });
+  const accept = (viId: string, deId: string) => {
+    const complete = matchedCount + 1 >= items.length;
+    if (textMode) {
+      setMatchedVi((current) => new Set(current).add(viId));
+      setMatchedDe((current) => new Set(current).add(deId));
+    } else {
+      setMatchedIds((current) => new Set(current).add(viId));
+    }
     setPendingVi(null);
     setPendingDe(null);
     setWrong(null);
@@ -151,9 +167,9 @@ export function PairingCard({
   };
 
   const tapVi = (id: string) => {
-    if (locked || wrong || solved || matchedIds.has(id)) return;
+    if (locked || wrong || solved || viMatched(id)) return;
     if (pendingDe) {
-      if (pendingDe === id) accept(id);
+      if (pairFits(id, pendingDe)) accept(id, pendingDe);
       else reject(id, pendingDe);
       return;
     }
@@ -161,9 +177,9 @@ export function PairingCard({
   };
 
   const tapDe = (id: string) => {
-    if (locked || wrong || solved || matchedIds.has(id)) return;
+    if (locked || wrong || solved || deMatched(id)) return;
     if (pendingVi) {
-      if (pendingVi === id) accept(id);
+      if (pairFits(pendingVi, id)) accept(pendingVi, id);
       else reject(pendingVi, id);
       return;
     }
@@ -201,7 +217,7 @@ export function PairingCard({
         `[data-column="${name}"] button:not([disabled])`,
       );
     (openChip(column) ?? openChip(column === "vi" ? "de" : "vi"))?.focus();
-  }, [matchedIds, solved]);
+  }, [matchedIds, matchedVi, matchedDe, solved]);
 
   return (
     <>
@@ -223,7 +239,7 @@ export function PairingCard({
       <section ref={gridRef} className="mt-4 grid grid-cols-2 gap-3 rounded-[24px] bg-white/80 backdrop-blur-xl border border-white/20 p-5 shadow-[0_8px_30px_rgb(0,0,0,0.04)] md:p-6">
         <div data-column="vi" className="flex flex-col gap-2">
           {viColumn.map((item, index) => {
-            const matched = matchedIds.has(item.id);
+            const matched = viMatched(item.id);
             const isWrong = wrong?.viId === item.id;
             const shortcut = keyed && !matched ? digitLabel(index) : null;
             return (
@@ -236,7 +252,7 @@ export function PairingCard({
                 aria-pressed={pendingVi === item.id || matched}
                 aria-keyshortcuts={shortcut ?? undefined}
                 onClick={(event) => {
-                  if (isKeyboardClick(event) && pendingDe === item.id) refocusColumn.current = "vi";
+                  if (isKeyboardClick(event) && pendingDe && pairFits(item.id, pendingDe)) refocusColumn.current = "vi";
                   tapVi(item.id);
                 }}
                 className={`relative min-h-11 rounded-xl border px-3 py-2.5 text-left text-[15px] font-medium motion-reduce:animate-none disabled:cursor-default disabled:opacity-100 ${
@@ -262,7 +278,7 @@ export function PairingCard({
         </div>
         <div data-column="de" className="flex flex-col gap-2">
           {deColumn.map((item, index) => {
-            const matched = matchedIds.has(item.id);
+            const matched = deMatched(item.id);
             const isWrong = wrong?.deId === item.id;
             const shortcut = keyed && !matched ? digitLabel(items.length + index) : null;
             return (
@@ -274,7 +290,7 @@ export function PairingCard({
                 aria-pressed={pendingDe === item.id || matched}
                 aria-keyshortcuts={shortcut ?? undefined}
                 onClick={(event) => {
-                  if (isKeyboardClick(event) && pendingVi === item.id) refocusColumn.current = "de";
+                  if (isKeyboardClick(event) && pendingVi && pairFits(pendingVi, item.id)) refocusColumn.current = "de";
                   tapDe(item.id);
                 }}
                 className={`relative min-h-11 rounded-xl border px-3 py-2.5 text-left text-[15px] font-medium motion-reduce:animate-none disabled:cursor-default disabled:opacity-100 md:pl-10 ${chipClass(

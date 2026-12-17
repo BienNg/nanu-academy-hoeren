@@ -16,6 +16,7 @@ import { PairingCard } from "@/components/session/PairingCard";
 import { TableFillCard } from "@/components/session/grammar/TableFillCard";
 import { FeedbackSheet, SheetLine, praiseFor } from "@/components/session/FeedbackSheet";
 import { checkTableFill } from "@/lib/grammar-node";
+import { lessonConjugation, lessonConjugationLabel } from "@/lib/conjugation";
 import { NumberInputCard } from "@/components/session/NumberInputCard";
 import { checkNumberAnswer } from "@/lib/living-content";
 import {
@@ -475,6 +476,7 @@ export function LearnSession({
 
   const currentCard = partCards?.[clipIndex];
   const currentClip = currentCard?.clip;
+  const currentConjugation = currentClip ? lessonConjugation(currentClip) : null;
   const cardKey = `${currentCard?.key ?? currentClip?.id}-${attempt}`;
   const ready = partCards !== null;
   const isPerfect =
@@ -1121,8 +1123,8 @@ export function LearnSession({
                 key={`conj-table-${cardKey}`}
                 verb={currentClip.script}
                 translation={currentClip.translationVi}
-                tense={currentClip.perfectConjugation && !currentClip.conjugation ? "perfekt" : "praesens"}
-                tenseLabel={currentClip.perfectConjugation && !currentClip.conjugation ? "Perfekt" : "Präsens"}
+                tense={currentConjugation?.kind ?? "praesens"}
+                tenseLabel={currentConjugation ? lessonConjugationLabel(currentConjugation.kind) : "Präsens"}
                 rows={currentCard.tableRows ?? []}
                 bank={currentCard.bank ?? []}
                 result={tableResult}
@@ -1135,13 +1137,14 @@ export function LearnSession({
                   <div className="flex items-center gap-2">
                     <span className="text-[20px] font-semibold tracking-tight text-[#1d1d1f]">{currentClip.script}</span>
                     <span className="rounded-md bg-[#0066cc]/10 px-2 py-0.5 text-[12px] font-bold text-[#0066cc]">
-                      {currentClip.perfectConjugation && !currentClip.conjugation ? "Perfekt" : "Präsens"}
+                      {currentConjugation ? lessonConjugationLabel(currentConjugation.kind) : "Präsens"}
                     </span>
                     {currentClip.translationVi ? (
                       <span className="text-[15px] font-medium text-[#86868b] italic">“{currentClip.translationVi}”</span>
                     ) : null}
                   </div>
                 }
+                matchBy="text"
                 items={(currentCard.formPairs ?? []).map((pair) => ({ id: pair.id, vi: pair.person, de: pair.form }))}
                 onMistake={handlePairingMistake}
                 onSolved={handlePairingSolved}

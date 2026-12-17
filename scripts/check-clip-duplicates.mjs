@@ -86,8 +86,9 @@ draft.forEach((clip, index) => {
   const key = exactKey(script);
   const info = classifyClip(clip);
 
-  // A verb card is judged by verb and tense only: a Präteritum "sein" card is
-  // new even though A1.1 already has a Präsens "sein" card with the same script.
+  // A verb card is judged by verb and tense only: a Konjunktiv II "können" card is
+  // new even though A1.1 already has a Präsens "können" card with the same script.
+  // A second Konjunktiv II card for that infinitive is a duplicate.
   if (info.kind === "verb") {
     if (!info.infinitive) {
       verbs.push(`${label}: ${info.tense} card "${script}" has no "Partizip II của <verb>" in its gloss, so it can't be checked`);

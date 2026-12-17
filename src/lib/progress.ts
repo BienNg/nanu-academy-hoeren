@@ -4013,6 +4013,7 @@ function asOrderClip(clip: {
   gaps?: OrderSourceClip["gaps"];
   conjugation?: OrderSourceClip["conjugation"];
   perfectConjugation?: OrderSourceClip["perfectConjugation"];
+  konjunktivIIConjugation?: OrderSourceClip["konjunktivIIConjugation"];
 }): OrderSourceClip {
   return {
     id: clip.id,
@@ -4026,6 +4027,9 @@ function asOrderClip(clip: {
     ...(clip.conjugation !== undefined ? { conjugation: clip.conjugation } : {}),
     ...(clip.perfectConjugation !== undefined
       ? { perfectConjugation: clip.perfectConjugation }
+      : {}),
+    ...(clip.konjunktivIIConjugation !== undefined
+      ? { konjunktivIIConjugation: clip.konjunktivIIConjugation }
       : {}),
   };
 }

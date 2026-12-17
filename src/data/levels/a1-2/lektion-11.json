@@ -1,3 +1,347 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a12-tag11-01-koennen-sie-bitte-die-tuer-zumachen.mp3",
+      "script": "Können Sie bitte die Tür zumachen?",
+      "translationVi": "Anh/chị có thể đóng cửa giúp tôi không?"
+    },
+    {
+      "filename": "a12-tag11-j01-koennen.mp3",
+      "script": "können",
+      "translationVi": "có thể (Konjunktiv II)",
+      "konjunktivIIConjugation": [
+        {
+          "person": "ich",
+          "form": "könnte",
+          "filename": "a12-tag11-j01-ich-koennte.mp3"
+        },
+        {
+          "person": "du",
+          "form": "könntest",
+          "filename": "a12-tag11-j01-du-koenntest.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "könnte",
+          "filename": "a12-tag11-j01-er-koennte.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "könnten",
+          "filename": "a12-tag11-j01-wir-koennten.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "könntet",
+          "filename": "a12-tag11-j01-ihr-koenntet.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "könnten",
+          "filename": "a12-tag11-j01-sie-koennten.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag11-03-koennten-sie-bitte-die-tuer-zumachen.mp3",
+      "script": "Könnten Sie bitte die Tür zumachen?",
+      "translationVi": "Xin anh/chị vui lòng đóng cửa giúp tôi được không ạ?"
+    },
+    {
+      "filename": "a12-tag11-04-werden-sie-bitte-die-tuer-zumachen.mp3",
+      "script": "Werden Sie bitte die Tür zumachen?",
+      "translationVi": "Anh/chị sẽ đóng cửa giúp tôi chứ?"
+    },
+    {
+      "filename": "a12-tag11-j02-werden.mp3",
+      "script": "werden",
+      "translationVi": "sẽ (Konjunktiv II)",
+      "konjunktivIIConjugation": [
+        {
+          "person": "ich",
+          "form": "würde",
+          "filename": "a12-tag11-j02-ich-wuerde.mp3"
+        },
+        {
+          "person": "du",
+          "form": "würdest",
+          "filename": "a12-tag11-j02-du-wuerdest.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "würde",
+          "filename": "a12-tag11-j02-er-wuerde.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "würden",
+          "filename": "a12-tag11-j02-wir-wuerden.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "würdet",
+          "filename": "a12-tag11-j02-ihr-wuerdet.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "würden",
+          "filename": "a12-tag11-j02-sie-wuerden.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag11-06-wuerden-sie-bitte-die-tuer-zumachen.mp3",
+      "script": "Würden Sie bitte die Tür zumachen?",
+      "translationVi": "Anh/chị có thể đóng cửa giúp tôi được không ạ?"
+    },
+    {
+      "filename": "a12-tag11-07-sie-werden-ein-haus-in-berlin-kaufen.mp3",
+      "script": "Sie werden ein Haus in Berlin kaufen.",
+      "translationVi": "Họ sẽ mua một căn nhà ở Berlin."
+    },
+    {
+      "filename": "a12-tag11-08-sie-wuerden-ein-haus-in-berlin-kaufen.mp3",
+      "script": "Sie würden ein Haus in Berlin kaufen.",
+      "translationVi": "Họ sẽ mua một căn nhà ở Berlin nếu có điều kiện."
+    },
+    {
+      "filename": "a12-tag11-15-kannst-du-mir-bitte-das-handy-geben.mp3",
+      "script": "Kannst du mir bitte das Handy geben?",
+      "translationVi": "Bạn đưa điện thoại cho mình được không?"
+    },
+    {
+      "filename": "a12-tag11-16-koenntest-du-mir-bitte-das-handy-geben.mp3",
+      "script": "Könntest du mir bitte das Handy geben?",
+      "translationVi": "Bạn có thể đưa giúp mình chiếc điện thoại được không?"
+    },
+    {
+      "filename": "a12-tag11-17-das-fenster.mp3",
+      "script": "das Fenster",
+      "translationVi": "cửa sổ"
+    },
+    {
+      "filename": "a12-tag11-18-koennen-sie-bitte-das-fenster-aufmachen.mp3",
+      "script": "Können Sie bitte das Fenster aufmachen?",
+      "translationVi": "Anh/chị mở cửa sổ giúp tôi được không?"
+    },
+    {
+      "filename": "a12-tag11-19-koennten-sie-bitte-das-fenster-aufmachen.mp3",
+      "script": "Könnten Sie bitte das Fenster aufmachen?",
+      "translationVi": "Anh/chị có thể mở cửa sổ giúp tôi được không ạ?"
+    },
+    {
+      "filename": "a12-tag11-20-kann-ich-zu-hause-fernsehen.mp3",
+      "script": "Kann ich zu Hause fernsehen?",
+      "translationVi": "Con có thể xem ti vi ở nhà không?"
+    },
+    {
+      "filename": "a12-tag11-21-koennte-ich-zu-hause-fernsehen.mp3",
+      "script": "Könnte ich zu Hause fernsehen?",
+      "translationVi": "Con có thể xem ti vi ở nhà được không ạ?"
+    },
+    {
+      "filename": "a12-tag11-22-wechseln.mp3",
+      "script": "wechseln",
+      "translationVi": "đổi tiền",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "wechsle",
+          "filename": "a12-tag11-22-ich-wechsle.mp3"
+        },
+        {
+          "person": "du",
+          "form": "wechselst",
+          "filename": "a12-tag11-22-du-wechselst.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "wechselt",
+          "filename": "a12-tag11-22-er-wechselt.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "wechseln",
+          "filename": "a12-tag11-22-wir-wechseln.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "wechselt",
+          "filename": "a12-tag11-22-ihr-wechselt.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "wechseln",
+          "filename": "a12-tag11-22-sie-wechseln.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag11-23-kannst-du-mir-bitte-zehn-euro-wechseln.mp3",
+      "script": "Kannst du mir bitte zehn Euro wechseln?",
+      "translationVi": "Bạn đổi giúp mình mười euro được không?"
+    },
+    {
+      "filename": "a12-tag11-24-koenntest-du-mir-bitte-zehn-euro-wechseln.mp3",
+      "script": "Könntest du mir bitte zehn Euro wechseln?",
+      "translationVi": "Bạn có thể đổi giúp mình mười euro được không?"
+    },
+    {
+      "filename": "a12-tag11-25-an-deiner-stelle.mp3",
+      "script": "an deiner Stelle",
+      "translationVi": "nếu ở vị trí của bạn"
+    },
+    {
+      "filename": "a12-tag11-26-an-deiner-stelle-wuerde-ich-den-laden-kaufen.mp3",
+      "script": "An deiner Stelle würde ich den Laden kaufen.",
+      "translationVi": "Nếu là bạn, tôi sẽ mua cửa hàng này."
+    },
+    {
+      "filename": "a12-tag11-27-ein-stueck.mp3",
+      "script": "ein Stück",
+      "translationVi": "một đoạn"
+    },
+    {
+      "filename": "a12-tag11-28-mitnehmen.mp3",
+      "script": "mitnehmen",
+      "translationVi": "mang theo, cho đi nhờ",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "nehme mit",
+          "filename": "a12-tag11-28-ich-nehme-mit.mp3"
+        },
+        {
+          "person": "du",
+          "form": "nimmst mit",
+          "filename": "a12-tag11-28-du-nimmst-mit.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "nimmt mit",
+          "filename": "a12-tag11-28-er-nimmt-mit.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "nehmen mit",
+          "filename": "a12-tag11-28-wir-nehmen-mit.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "nehmt mit",
+          "filename": "a12-tag11-28-ihr-nehmt-mit.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "nehmen mit",
+          "filename": "a12-tag11-28-sie-nehmen-mit.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag11-29-koennten-sie-mich-ein-stueck-mitnehmen.mp3",
+      "script": "Könnten Sie mich ein Stück mitnehmen?",
+      "translationVi": "Anh/chị có thể cho tôi đi nhờ một đoạn được không ạ?"
+    },
+    {
+      "filename": "a12-tag11-30-habt-ihr-alles-verstanden.mp3",
+      "script": "Habt ihr alles verstanden?",
+      "translationVi": "Các bạn đã hiểu hết chưa?"
+    },
+    {
+      "filename": "a12-tag11-31-koennten-sie-bitte-heute-noch-die-rechnung-hier-bezahlen.mp3",
+      "script": "Könnten Sie bitte heute noch die Rechnung hier bezahlen?",
+      "translationVi": "Anh/chị có thể thanh toán hóa đơn này ngay trong hôm nay được không ạ?"
+    },
+    {
+      "filename": "a12-tag11-32-natuerlich.mp3",
+      "script": "Natürlich.",
+      "translationVi": "Tất nhiên rồi."
+    },
+    {
+      "filename": "a12-tag11-33-ja-gern.mp3",
+      "script": "Ja, gern.",
+      "translationVi": "Vâng, tôi rất sẵn lòng."
+    },
+    {
+      "filename": "a12-tag11-34-nein-das-geht-leider-gerade-nicht.mp3",
+      "script": "Nein, das geht leider gerade nicht.",
+      "translationVi": "Tiếc là bây giờ tôi không làm được."
+    },
+    {
+      "filename": "a12-tag11-35-wuerden-sie-bitte-den-computer-anmachen.mp3",
+      "script": "Würden Sie bitte den Computer anmachen?",
+      "translationVi": "Anh/chị vui lòng bật máy tính lên được không ạ?"
+    },
+    {
+      "filename": "a12-tag11-36-koennten-sie-bitte-heute-noch-die-e-mail-an-die-firma-fischer-schreiben.mp3",
+      "script": "Könnten Sie bitte heute noch die E-Mail an die Firma Fischer schreiben?",
+      "translationVi": "Anh/chị có thể viết email cho công ty Fischer trong hôm nay được không ạ?"
+    },
+    {
+      "filename": "a12-tag11-38-koennten-sie-bitte-gleich-kaffee-machen.mp3",
+      "script": "Könnten Sie bitte gleich Kaffee machen?",
+      "translationVi": "Anh/chị có thể pha cà phê ngay được không ạ?"
+    },
+    {
+      "filename": "a12-tag11-39-wuerden-sie-die-tuer-kurz-mal-zumachen.mp3",
+      "script": "Würden Sie die Tür kurz mal zumachen?",
+      "translationVi": "Anh/chị đóng cửa một lát giúp tôi được không ạ?"
+    },
+    {
+      "filename": "a12-tag11-40-koennten-sie-bitte-das-fenster-einen-moment-aufmachen.mp3",
+      "script": "Könnten Sie bitte das Fenster einen Moment aufmachen?",
+      "translationVi": "Anh/chị có thể mở cửa sổ một lát được không ạ?"
+    },
+    {
+      "filename": "a12-tag11-41-wuerden-sie-bitte-papier-fuer-den-drucker-kaufen.mp3",
+      "script": "Würden Sie bitte Papier für den Drucker kaufen?",
+      "translationVi": "Anh/chị vui lòng mua giấy cho máy in được không ạ?"
+    },
+    {
+      "filename": "a12-tag11-42-koennten-sie-bitte-das-licht-ausmachen.mp3",
+      "script": "Könnten Sie bitte das Licht ausmachen?",
+      "translationVi": "Anh/chị có thể tắt đèn giúp tôi được không ạ?"
+    },
+    {
+      "filename": "a12-tag11-43-wuerden-sie-mir-hustensaft-oder-tabletten-empfehlen.mp3",
+      "script": "Würden Sie mir Hustensaft oder Tabletten empfehlen?",
+      "translationVi": "Anh/chị khuyên tôi nên dùng siro ho hay thuốc viên ạ?"
+    },
+    {
+      "filename": "a12-tag11-44-koennten-sie-mir-bitte-etwas-gegen-husten-empfehlen.mp3",
+      "script": "Könnten Sie mir bitte etwas gegen Husten empfehlen?",
+      "translationVi": "Anh/chị có thể tư vấn cho tôi thuốc trị ho được không ạ?"
+    },
+    {
+      "filename": "a12-tag11-45-koennten-sie-bitte-einen-tisch-im-restaurant-reservieren.mp3",
+      "script": "Könnten Sie bitte einen Tisch im Restaurant reservieren?",
+      "translationVi": "Anh/chị có thể đặt giúp tôi một bàn ở nhà hàng được không ạ?"
+    },
+    {
+      "filename": "a12-tag11-46-wuerden-sie-bitte-einen-tisch-fuer-zwei-personen-reservieren.mp3",
+      "script": "Würden Sie bitte einen Tisch für zwei Personen reservieren?",
+      "translationVi": "Anh/chị vui lòng đặt một bàn cho hai người được không ạ?"
+    },
+    {
+      "filename": "a12-tag11-47-koennten-sie-mir-bitte-die-tuer-aufmachen.mp3",
+      "script": "Könnten Sie mir bitte die Tür aufmachen?",
+      "translationVi": "Anh/chị có thể mở cửa giúp tôi được không ạ?"
+    },
+    {
+      "filename": "a12-tag11-48-wuerden-sie-mir-bitte-die-wohnungstuer-aufmachen.mp3",
+      "script": "Würden Sie mir bitte die Wohnungstür aufmachen?",
+      "translationVi": "Anh/chị vui lòng mở cửa căn hộ giúp tôi được không ạ?"
+    },
+    {
+      "filename": "a12-tag11-49-koennten-sie-bitte-die-spuelmaschine-reparieren.mp3",
+      "script": "Könnten Sie bitte die Spülmaschine reparieren?",
+      "translationVi": "Anh/chị có thể sửa máy rửa bát giúp tôi được không ạ?"
+    },
+    {
+      "filename": "a12-tag11-50-wuerden-sie-bitte-nach-der-spuelmaschine-sehen.mp3",
+      "script": "Würden Sie bitte nach der Spülmaschine sehen?",
+      "translationVi": "Anh/chị vui lòng kiểm tra máy rửa bát giúp tôi được không ạ?"
+    }
+  ]
 }

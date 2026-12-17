@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { buildPracticeDeck, type PracticeCard } from "./sentence-order.js";
+import { checkTableFill } from "./grammar-node.js";
 import {
   capOrderCards,
   conjugationCard,
@@ -484,6 +485,60 @@ test("Perfekt clips also deal conjugation cards in practice", () => {
 
   const deck = dealPracticePart(perfectVerbClips, perfectVerbClips, [], seeded(5));
   assert.equal(deck.filter((card) => card.kind.startsWith("conjugation-")).length, 2);
+});
+
+const koennenRows = [
+  { person: "ich", form: "könnte" },
+  { person: "du", form: "könntest" },
+  { person: "er/sie/es", form: "könnte" },
+  { person: "wir", form: "könnten" },
+  { person: "ihr", form: "könntet" },
+  { person: "sie/Sie", form: "könnten" },
+];
+const wuerdenRows = [
+  { person: "ich", form: "würde" },
+  { person: "du", form: "würdest" },
+  { person: "er/sie/es", form: "würde" },
+  { person: "wir", form: "würden" },
+  { person: "ihr", form: "würdet" },
+  { person: "sie/Sie", form: "würden" },
+];
+const konjunktivClips = [
+  { id: "k1", script: "können", translationVi: "có thể (Konjunktiv II)", konjunktivIIConjugation: koennenRows },
+  { id: "k2", script: "werden", translationVi: "sẽ (Konjunktiv II)", konjunktivIIConjugation: wuerdenRows },
+];
+
+test("Konjunktiv II clips deal a table and a pairing, and shared forms stay valid", () => {
+  const table = conjugationCard(konjunktivClips[0]!, konjunktivClips, seeded(7));
+  assert.equal(table?.kind, "conjugation-table");
+  assert.deepEqual(table?.tableRows?.map((row) => row.answer), koennenRows.map((row) => row.form));
+
+  let sawSharedBlanks = false;
+  for (let seed = 1; seed <= 40; seed += 1) {
+    const dealt = conjugationCard(konjunktivClips[0]!, konjunktivClips, seeded(seed));
+    if (dealt?.kind !== "conjugation-table" || !dealt.tableRows || !dealt.bank) continue;
+    const blankKoennte = dealt.tableRows.filter((row) => row.text === null && row.answer === "könnte");
+    if (blankKoennte.length < 2) continue;
+    sawSharedBlanks = true;
+    assert.equal(dealt.bank.filter((chip) => chip.text === "könnte").length, blankKoennte.length);
+    const placed = dealt.tableRows.filter((row) => row.text === null).map((row) => row.answer);
+    assert.equal(checkTableFill(dealt.tableRows, placed).accuracy, 100);
+    break;
+  }
+  assert.equal(sawSharedBlanks, true);
+
+  const pairing = conjugationCard(konjunktivClips[1]!, konjunktivClips, seeded(7));
+  assert.equal(pairing?.kind, "conjugation-pairing");
+  assert.deepEqual(
+    pairing!.formPairs!.map((pair) => `${pair.person} ${pair.form}`).sort(),
+    ["du würdest", "ich würde", "ihr würdet", "wir würden"],
+  );
+
+  const praesens = { id: "p-koennen", script: "können", translationVi: "có thể", conjugation: kannRows };
+  const together = [konjunktivClips[0]!, praesens];
+  const deck = dealPracticePart(together, together, [], seeded(4));
+  assert.equal(deck.filter((card) => card.kind.startsWith("conjugation-") && card.clip.id === "k1").length, 1);
+  assert.equal(deck.filter((card) => card.kind.startsWith("conjugation-") && card.clip.id === "p-koennen").length, 1);
 });
 
 test("a deck without verb clips deals the same cards as before", () => {

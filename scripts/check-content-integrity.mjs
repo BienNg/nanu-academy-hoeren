@@ -945,15 +945,27 @@ function checkGrammarAudio() {
 }
 
 /** A clip's "gaps" must name words in its script and known topics; "noGaps" is true or a word list. */
+/** Row labels of every conjugation table, in order. Same list as CONJUGATION_PERSONS in conjugation.ts. */
+const CONJUGATION_PERSONS = ["ich", "du", "er/sie/es", "wir", "ihr", "sie/Sie"];
+const CONJUGATION_FIELDS = [
+  "conjugation",
+  "perfectConjugation",
+  "praeteritumConjugation",
+  "konjunktivIIConjugation",
+];
+
 /**
  * A conjugation row (Präsens `conjugation`, Perfekt `perfectConjugation`,
- * or Präteritum `praeteritumConjugation`): person, form, and the row's MP3.
- * Perfekt rows are full phrases ("ich bin gegangen") and still count as listed audio.
+ * Präteritum `praeteritumConjugation`, or Konjunktiv II `konjunktivIIConjugation`):
+ * person, form, and the row's MP3. Perfekt rows are full phrases ("ich bin gegangen")
+ * and still count as listed audio. A missing MP3 is reported, not invented.
  */
 function checkConjugationRows(rows, field, where, audioDir, listedFilenames) {
-  if (!Array.isArray(rows) || rows.length === 0) {
-    errors.push(`${where} "${field}" must be a non-empty array`);
-    return;
+  if (!Array.isArray(rows) || rows.length !== CONJUGATION_PERSONS.length) {
+    errors.push(
+      `${where} "${field}" must be ${CONJUGATION_PERSONS.length} rows in order: ${CONJUGATION_PERSONS.join(", ")}`,
+    );
+    if (!Array.isArray(rows)) return;
   }
   const persons = new Set();
   rows.forEach((row, index) => {
@@ -968,6 +980,10 @@ function checkConjugationRows(rows, field, where, audioDir, listedFilenames) {
       }
     }
     if (typeof row.person === "string") {
+      const expected = CONJUGATION_PERSONS[index];
+      if (expected && row.person !== expected) {
+        errors.push(`${rowWhere} "person" must be "${expected}"`);
+      }
       if (persons.has(row.person)) errors.push(`${rowWhere} repeats person "${row.person}"`);
       persons.add(row.person);
     }
@@ -981,14 +997,12 @@ function checkConjugationRows(rows, field, where, audioDir, listedFilenames) {
 }
 
 function checkClipConjugation(clip, where, audioDir, listedFilenames) {
-  if (clip.conjugation !== undefined) {
-    checkConjugationRows(clip.conjugation, "conjugation", where, audioDir, listedFilenames);
+  const present = CONJUGATION_FIELDS.filter((field) => clip[field] !== undefined);
+  if (present.length > 1) {
+    errors.push(`${where} has ${present.join(" and ")}; a card has only one conjugation table`);
   }
-  if (clip.perfectConjugation !== undefined) {
-    checkConjugationRows(clip.perfectConjugation, "perfectConjugation", where, audioDir, listedFilenames);
-  }
-  if (clip.praeteritumConjugation !== undefined) {
-    checkConjugationRows(clip.praeteritumConjugation, "praeteritumConjugation", where, audioDir, listedFilenames);
+  for (const field of present) {
+    checkConjugationRows(clip[field], field, where, audioDir, listedFilenames);
   }
 }
 

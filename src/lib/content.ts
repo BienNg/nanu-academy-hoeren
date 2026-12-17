@@ -37,6 +37,8 @@ export type SessionClip = {
   conjugation?: ConjugationRow[];
   /** Perfekt full forms: "ich bin gegangen", "du bist gegangen", ... */
   perfectConjugation?: ConjugationRow[];
+  /** Konjunktiv II forms: "ich könnte", "du könntest", ... The script is the infinitive. */
+  konjunktivIIConjugation?: ConjugationRow[];
 };
 
 export type Ausbildungsberuf = {

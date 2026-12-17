@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { Howl } from "howler";
 import type { SessionClip } from "@/lib/content";
+import { lessonConjugation } from "@/lib/conjugation";
 import { createClipHowl, resolveAudioUrl } from "@/lib/audio";
 
 type StudyClipListProps = {
@@ -16,9 +17,9 @@ type StudyClipListProps = {
   playableIds?: ReadonlySet<string>;
 };
 
-/** "ich fahre · du fährst · …" for a conjugation or Perfekt card clip. */
+/** "ich fahre · du fährst · …" for a conjugation card clip. */
 function conjugationLine(clip: SessionClip): string {
-  const rows = clip.conjugation ?? clip.perfectConjugation ?? [];
+  const rows = lessonConjugation(clip)?.rows ?? [];
   return rows.map((row) => `${row.person} ${row.form}`).join(" · ");
 }
 
@@ -97,7 +98,7 @@ export function StudyClipList({ clips, variant = "rows", playableIds }: StudyCli
                   >
                     {clip.script}
                   </span>
-                  {clip.conjugation || clip.perfectConjugation ? (
+                  {lessonConjugation(clip) ? (
                     <span className={`text-[15px] leading-snug ${locked ? "text-[#c8c8c8]" : "text-[#3c3c3c]"}`}>
                       {conjugationLine(clip)}
                     </span>
@@ -150,7 +151,7 @@ export function StudyClipList({ clips, variant = "rows", playableIds }: StudyCli
               </span>
               <span className="min-w-0 flex-1 text-[16px] font-medium leading-snug text-[#1d1d1f]">
                 {clip.script}
-                {clip.conjugation || clip.perfectConjugation ? (
+                {lessonConjugation(clip) ? (
                   <span className="block text-[14px] font-normal text-[#86868b]">{conjugationLine(clip)}</span>
                 ) : null}
               </span>

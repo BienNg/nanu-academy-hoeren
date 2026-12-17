@@ -87,10 +87,24 @@ function FormText({ segments }: { segments: readonly ConjugationSegment[] }) {
   );
 }
 
-type ConjugationMode = "present" | "perfect";
+type ConjugationMode = "present" | "perfect" | "konjunktiv-ii";
 
 function cardRows(clip: SessionClip, mode: ConjugationMode): ConjugationRow[] {
-  return mode === "perfect" ? (clip.perfectConjugation ?? []) : (clip.conjugation ?? []);
+  if (mode === "perfect") return clip.perfectConjugation ?? [];
+  if (mode === "konjunktiv-ii") return clip.konjunktivIIConjugation ?? [];
+  return clip.conjugation ?? [];
+}
+
+function cardEyebrow(mode: ConjugationMode): string {
+  if (mode === "perfect") return "Chia Perfekt";
+  if (mode === "konjunktiv-ii") return "Konjunktiv II";
+  return "Chia động từ";
+}
+
+function recallPrompt(mode: ConjugationMode): string {
+  if (mode === "perfect") return "Gõ cụm Perfekt đúng";
+  if (mode === "konjunktiv-ii") return "Gõ dạng Konjunktiv II";
+  return "Gõ dạng đúng của động từ";
 }
 
 function CardHeader({
@@ -107,7 +121,7 @@ function CardHeader({
       {badge}
       <div className="flex flex-col gap-1">
         <span className="text-[12px] font-bold uppercase tracking-wider text-[#86868b]">
-          {mode === "perfect" ? "Chia Perfekt" : "Chia động từ"}
+          {cardEyebrow(mode)}
         </span>
         <p className="text-[26px] font-bold leading-tight text-[#1d1d1f]">{clip.script}</p>
         {clip.translationVi ? <p className="text-[15px] italic text-[#86868b]">“{clip.translationVi}”</p> : null}
@@ -163,15 +177,15 @@ function ConjugationStudyCardBody({
         })}
       </ul>
       <div className="flex flex-wrap items-center justify-between gap-3">
-        {mode === "present" ? (
+        {mode === "perfect" ? (
+          <p className="text-[13px] text-[#86868b]">Mỗi ngôi dùng trợ động từ + Partizip II.</p>
+        ) : (
           <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px] text-[#86868b]">
             <span className={`font-semibold ${SEGMENT_CLASS.ending}`}>đuôi</span>
             {rows.some((row) => row.segments.some((segment) => segment.tone === "change")) ? (
               <span className={`font-semibold ${SEGMENT_CLASS.change}`}>nguyên âm thay đổi</span>
             ) : null}
           </p>
-        ) : (
-          <p className="text-[13px] text-[#86868b]">Mỗi ngôi dùng trợ động từ + Partizip II.</p>
         )}
         {player.canPlayAll ? (
           <button
@@ -196,6 +210,11 @@ export function ConjugationStudyCard({ clip, badge }: { clip: SessionClip; badge
 /** Study face for Perfekt rows (ich bin gegangen, du bist gegangen, ...). */
 export function PerfectConjugationStudyCard({ clip, badge }: { clip: SessionClip; badge?: ReactNode }) {
   return <ConjugationStudyCardBody clip={clip} badge={badge} mode="perfect" />;
+}
+
+/** Study face for Konjunktiv II rows (ich könnte, du könntest, ...). */
+export function KonjunktivIIConjugationStudyCard({ clip, badge }: { clip: SessionClip; badge?: ReactNode }) {
+  return <ConjugationStudyCardBody clip={clip} badge={badge} mode="konjunktiv-ii" />;
 }
 
 /**
@@ -260,9 +279,7 @@ function ConjugationRecallCardBody({
   return (
     <div className="flex w-full flex-col gap-4 rounded-[24px] border border-white/20 bg-white/80 p-5 shadow-[0_8px_30px_rgb(0,0,0,0.04)] backdrop-blur-xl md:p-6">
       <CardHeader clip={clip} mode={mode} />
-      <p className="text-[20px] font-extrabold leading-tight text-[#1d1d1f]">
-        {mode === "perfect" ? "Gõ cụm Perfekt đúng" : "Gõ dạng đúng của động từ"}
-      </p>
+      <p className="text-[20px] font-extrabold leading-tight text-[#1d1d1f]">{recallPrompt(mode)}</p>
       <ul className="flex flex-col gap-2">
         {rows.map((row, index) => {
           const result = checked?.[index];
@@ -378,4 +395,14 @@ export function PerfectConjugationRecallCard(props: {
   onSubmit: () => void;
 }) {
   return <ConjugationRecallCardBody {...props} mode="perfect" />;
+}
+
+export function KonjunktivIIConjugationRecallCard(props: {
+  clip: SessionClip;
+  values: readonly string[];
+  onChange: (values: string[]) => void;
+  checked: readonly boolean[] | null;
+  onSubmit: () => void;
+}) {
+  return <ConjugationRecallCardBody {...props} mode="konjunktiv-ii" />;
 }

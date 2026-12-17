@@ -27,7 +27,12 @@ import {
   type StoredGrammarTopic,
   type TenseTables,
 } from "@/lib/grammar-lessons";
-import { conjugationSegments, type StoredConjugationRow } from "@/lib/conjugation";
+import {
+  conjugationSegments,
+  konjunktivIISegments,
+  type ConjugationSegment,
+  type StoredConjugationRow,
+} from "@/lib/conjugation";
 import { grammarNodeLayout, type GrammarNodeLayout } from "@/lib/grammar-node";
 import { isSentenceOrderEligible } from "@/lib/sentence-order";
 import { parseYouTubeUrl } from "@/lib/youtube";
@@ -58,6 +63,8 @@ type StoredClip = {
   conjugation?: StoredConjugationRow[];
   /** Perfekt forms with person labels, e.g. "ich" + "bin gegangen". */
   perfectConjugation?: StoredConjugationRow[];
+  /** Konjunktiv II forms. The clip's script is the infinitive. One table per card. */
+  konjunktivIIConjugation?: StoredConjugationRow[];
 };
 
 type StoredVideo = {
@@ -140,25 +147,19 @@ function toSessionClip(
   topics: readonly GrammarTopic[],
 ): SessionClip {
   const gaps = findClipGaps(clip, topics, grammarVerbs, `${levelSlug}/${chapterSlug}`);
-  const conjugation = clip.conjugation?.map((row) => {
-    const audioPath = `${levelSlug}/${chapterSlug}/${row.filename}`;
-    return {
-      person: row.person,
-      form: row.form,
-      segments: conjugationSegments(clip.script, row.person, row.form),
-      audioPath: publicMediaExists(`audio/${audioPath}`) ? audioPath : null,
-    };
-  });
-  const perfectConjugation = clip.perfectConjugation?.map((row) => {
-    const audioPath = `${levelSlug}/${chapterSlug}/${row.filename}`;
-    return {
-      person: row.person,
-      form: row.form,
-      // Full Perfekt phrase is authored already (auxiliary + Partizip II).
-      segments: [{ text: row.form, tone: "stem" as const }],
-      audioPath: publicMediaExists(`audio/${audioPath}`) ? audioPath : null,
-    };
-  });
+  const conjugation = mapConjugationRows(clip.conjugation, levelSlug, chapterSlug, (row) =>
+    conjugationSegments(clip.script, row.person, row.form),
+  );
+  const perfectConjugation = mapConjugationRows(clip.perfectConjugation, levelSlug, chapterSlug, (row) => [
+    // Full Perfekt phrase is authored already (auxiliary + Partizip II).
+    { text: row.form, tone: "stem" as const },
+  ]);
+  const konjunktivIIConjugation = mapConjugationRows(
+    clip.konjunktivIIConjugation,
+    levelSlug,
+    chapterSlug,
+    (row) => konjunktivIISegments(clip.script, row.person, row.form),
+  );
   return {
     id: stripExtension(clip.filename),
     filename: clip.filename,
@@ -169,7 +170,28 @@ function toSessionClip(
     ...(gaps.length > 0 ? { gaps } : {}),
     ...(conjugation && conjugation.length > 0 ? { conjugation } : {}),
     ...(perfectConjugation && perfectConjugation.length > 0 ? { perfectConjugation } : {}),
+    ...(konjunktivIIConjugation && konjunktivIIConjugation.length > 0
+      ? { konjunktivIIConjugation }
+      : {}),
   };
+}
+
+/** Row audio is omitted until the MP3 is on disk. Missing files stay listed in the content check. */
+function mapConjugationRows(
+  rows: StoredConjugationRow[] | undefined,
+  levelSlug: string,
+  chapterSlug: string,
+  segmentsFor: (row: StoredConjugationRow) => ConjugationSegment[],
+) {
+  return rows?.map((row) => {
+    const audioPath = `${levelSlug}/${chapterSlug}/${row.filename}`;
+    return {
+      person: row.person,
+      form: row.form,
+      segments: segmentsFor(row),
+      audioPath: publicMediaExists(`audio/${audioPath}`) ? audioPath : null,
+    };
+  });
 }
 
 /**

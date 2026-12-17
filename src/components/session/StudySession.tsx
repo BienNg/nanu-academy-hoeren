@@ -21,6 +21,8 @@ import { ClipContentCard } from "@/components/session/ClipContentCard";
 import {
   ConjugationRecallCard,
   ConjugationStudyCard,
+  KonjunktivIIConjugationRecallCard,
+  KonjunktivIIConjugationStudyCard,
   PerfectConjugationRecallCard,
   PerfectConjugationStudyCard,
 } from "@/components/session/ConjugationCard";
@@ -43,7 +45,7 @@ import { isAdminUser } from "@/lib/admins";
 import { clearQuestBoardCache } from "@/lib/quest-badge";
 import { questZoneHeaders, readQuestUpdate, type QuestUpdate } from "@/lib/quests";
 import { scoreAttempt, type ScoreResult } from "@/lib/scoring";
-import { conjugationAnswerMatches } from "@/lib/conjugation";
+import { conjugationAnswerMatches, lessonConjugation } from "@/lib/conjugation";
 import { playSuccessSound } from "@/lib/sfx";
 import { useProgress } from "@/lib/useProgress";
 import { ChunkyButton } from "@/components/chunkyButton";
@@ -336,9 +338,10 @@ export function StudySession({
 
   const [furthest, setFurthest] = useState(0);
   const currentClip = clips[clipIndex];
-  const activeFormRows = currentClip?.conjugation ?? currentClip?.perfectConjugation;
-  const hasConjugationCard = Boolean(activeFormRows && activeFormRows.length > 0);
-  const isPerfectConjugationCard = !currentClip?.conjugation && Boolean(currentClip?.perfectConjugation);
+  const activeForms = currentClip ? lessonConjugation(currentClip) : null;
+  const activeFormRows = activeForms?.rows;
+  const hasConjugationCard = activeForms !== null;
+  const conjugationKind = activeForms?.kind ?? "praesens";
   const complete =
     visitPart === "done" || (ready && clips.length > 0 && clipIndex >= clips.length);
   const lastPart = partCount > 0 && activePart >= partCount;
@@ -445,7 +448,7 @@ export function StudySession({
 
   /** Checks every row. Rows already right stay right; the card is done when all are. */
   const handleFormsSubmit = useCallback(() => {
-    const rows = currentClip?.conjugation ?? currentClip?.perfectConjugation;
+    const rows = currentClip ? lessonConjugation(currentClip)?.rows : undefined;
     if (!rows) return;
     const checked = rows.map(
       (row, index) => formChecked?.[index] === true || conjugationAnswerMatches(row, formDrafts[index] ?? ""),
@@ -928,8 +931,14 @@ export function StudySession({
                   style={{ transformOrigin: "center center", backfaceVisibility: "hidden" }}
                 >
                   {shownPhase === "study" && hasConjugationCard ? (
-                    isPerfectConjugationCard ? (
+                    conjugationKind === "perfekt" ? (
                       <PerfectConjugationStudyCard
+                        key={currentClip.id}
+                        clip={currentClip}
+                        badge={reviewedBadge}
+                      />
+                    ) : conjugationKind === "konjunktiv-ii" ? (
+                      <KonjunktivIIConjugationStudyCard
                         key={currentClip.id}
                         clip={currentClip}
                         badge={reviewedBadge}
@@ -940,8 +949,19 @@ export function StudySession({
                   ) : shownPhase === "study" ? (
                     <ClipContentCard clip={currentClip} badge={reviewedBadge} />
                   ) : hasConjugationCard ? (
-                    isPerfectConjugationCard ? (
+                    conjugationKind === "perfekt" ? (
                       <PerfectConjugationRecallCard
+                        key={`forms-${currentClip.id}`}
+                        clip={currentClip}
+                        values={formDrafts}
+                        onChange={setFormDrafts}
+                        checked={formChecked}
+                        onSubmit={() => {
+                          if (formsReady && !recallPerfect) handleFormsSubmit();
+                        }}
+                      />
+                    ) : conjugationKind === "konjunktiv-ii" ? (
+                      <KonjunktivIIConjugationRecallCard
                         key={`forms-${currentClip.id}`}
                         clip={currentClip}
                         values={formDrafts}

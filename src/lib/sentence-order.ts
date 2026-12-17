@@ -66,6 +66,8 @@ export type OrderSourceClip = {
   conjugation?: readonly { person: string; form: string }[];
   /** Level lessons: Perfekt forms, e.g. "ich bin gegangen". */
   perfectConjugation?: readonly { person: string; form: string }[];
+  /** Level lessons: Konjunktiv II forms. The script is the infinitive. */
+  konjunktivIIConjugation?: readonly { person: string; form: string }[];
 };
 
 export type PracticeCard<C extends OrderSourceClip = OrderSourceClip> = {

@@ -16,7 +16,10 @@ import { FeedbackSheet, SheetLine } from "@/components/session/FeedbackSheet";
 import { DictationInputCard } from "@/components/session/DictationInputCard";
 import { McCard } from "@/components/session/McCard";
 import { NumberInputCard } from "@/components/session/NumberInputCard";
+import { KonjunktivIIConjugationStudyCard } from "@/components/session/ConjugationCard";
 import { PairingCard } from "@/components/session/PairingCard";
+import { konjunktivIISegments } from "@/lib/conjugation";
+import type { SessionClip } from "@/lib/content";
 import { PartHearts } from "@/components/session/PartHearts";
 import { SentenceOrderCard } from "@/components/session/SentenceOrderCard";
 import { AudioPlayerCard } from "@/components/session/AudioPlayerCard";
@@ -558,6 +561,30 @@ const EXTRA_ITEMS: readonly CatalogItem[] = [
     detail: "Match pronouns to the forms of eingeschlafen.",
   },
   {
+    id: "card-conjugation-study-konjunktiv",
+    category: "cards",
+    group: "Conjugation",
+    icon: "table",
+    title: "Konjunktiv II study",
+    detail: "können with six rows. No audio in this preview.",
+  },
+  {
+    id: "card-conjugation-table-konjunktiv",
+    category: "cards",
+    group: "Conjugation",
+    icon: "table",
+    title: "Konjunktiv II table",
+    detail: "Fill könnten and the two könnte blanks.",
+  },
+  {
+    id: "card-conjugation-pairing-konjunktiv",
+    category: "cards",
+    group: "Conjugation",
+    icon: "join_inner",
+    title: "Konjunktiv II pairing",
+    detail: "ich and er/sie/es both accept könnte.",
+  },
+  {
     id: "duel-challenge",
     category: "duels",
     group: "Before the clips",
@@ -926,6 +953,7 @@ function OpenPreview({ id, onClose }: { id: string; onClose: () => void }) {
   if (id === "card-type") return <DictationPreview onClose={onClose} />;
   if (id === "card-number") return <NumberPreview onClose={onClose} />;
   if (id === "card-table") return <TablePreview onClose={onClose} />;
+  if (id === "card-conjugation-study-konjunktiv") return <KonjunktivStudyPreview onClose={onClose} />;
   const conjugation = CONJUGATION_SAMPLES[id];
   if (conjugation && id.includes("table")) return <ConjugationTablePreview sample={conjugation} onClose={onClose} />;
   if (conjugation) return <ConjugationPairingPreview sample={conjugation} onClose={onClose} />;
@@ -1760,12 +1788,14 @@ function TablePreview({ onClose }: { onClose: () => void }) {
 type ConjugationSample = {
   verb: string;
   gloss: string;
-  tense: "praesens" | "perfekt";
+  tense: "praesens" | "perfekt" | "konjunktiv-ii";
   tenseLabel: string;
   rows: { personLabel: string; text: string | null; answer: string }[];
   bank: { id: string; text: string }[];
   answerLine: string;
   pairs: { id: string; vi: string; de: string }[];
+  /** Shared forms: either German chip of that form matches either pronoun. */
+  matchBy?: "id" | "text";
 };
 
 const CONJUGATION_SAMPLES: Record<string, ConjugationSample> = {
@@ -1847,7 +1877,78 @@ const CONJUGATION_SAMPLES: Record<string, ConjugationSample> = {
       { id: "ihr", vi: "ihr", de: "seid eingeschlafen" },
     ],
   },
+  "card-conjugation-table-konjunktiv": {
+    verb: "können",
+    gloss: "có thể (Konjunktiv II)",
+    tense: "konjunktiv-ii",
+    tenseLabel: "Konjunktiv II",
+    rows: [
+      { personLabel: "ich", text: null, answer: "könnte" },
+      { personLabel: "du", text: "könntest", answer: "könntest" },
+      { personLabel: "er/sie/es", text: null, answer: "könnte" },
+      { personLabel: "wir", text: null, answer: "könnten" },
+      { personLabel: "ihr", text: "könntet", answer: "könntet" },
+      { personLabel: "sie/Sie", text: "könnten", answer: "könnten" },
+    ],
+    bank: [
+      { id: "1", text: "könnte" },
+      { id: "2", text: "könnte" },
+      { id: "3", text: "könnten" },
+      { id: "4", text: "kann" },
+    ],
+    answerLine: "ich könnte · er/sie/es könnte · wir könnten",
+    pairs: [],
+  },
+  "card-conjugation-pairing-konjunktiv": {
+    verb: "können",
+    gloss: "có thể (Konjunktiv II)",
+    tense: "konjunktiv-ii",
+    tenseLabel: "Konjunktiv II",
+    rows: [],
+    bank: [],
+    answerLine: "",
+    matchBy: "text",
+    pairs: [
+      { id: "ich", vi: "ich", de: "könnte" },
+      { id: "du", vi: "du", de: "könntest" },
+      { id: "er", vi: "er/sie/es", de: "könnte" },
+      { id: "wir", vi: "wir", de: "könnten" },
+    ],
+  },
 };
+
+const KONJUNKTIV_PREVIEW_ROWS = [
+  ["ich", "könnte"],
+  ["du", "könntest"],
+  ["er/sie/es", "könnte"],
+  ["wir", "könnten"],
+  ["ihr", "könntet"],
+  ["sie/Sie", "könnten"],
+] as const;
+
+function konjunktivPreviewClip(): SessionClip {
+  return {
+    id: "preview-koennen-konjunktiv",
+    filename: "a12-tag11-j01-koennen.mp3",
+    script: "können",
+    translationVi: "có thể (Konjunktiv II)",
+    audioPath: "a1-2/lektion-11/a12-tag11-j01-koennen.mp3",
+    konjunktivIIConjugation: KONJUNKTIV_PREVIEW_ROWS.map(([person, form]) => ({
+      person,
+      form,
+      segments: konjunktivIISegments("können", person, form),
+      audioPath: null,
+    })),
+  };
+}
+
+function KonjunktivStudyPreview({ onClose }: { onClose: () => void }) {
+  return (
+    <CardStage onClose={onClose} hint="Chưa có file nghe cho bản xem thử này.">
+      <KonjunktivIIConjugationStudyCard clip={konjunktivPreviewClip()} />
+    </CardStage>
+  );
+}
 
 function ConjugationTablePreview({ sample, onClose }: { sample: ConjugationSample; onClose: () => void }) {
   const [attempt, setAttempt] = useState(0);
@@ -1899,6 +2000,7 @@ function ConjugationPairingPreview({ sample, onClose }: { sample: ConjugationSam
             <span className="text-[15px] font-medium text-[#86868b] italic">“{sample.gloss}”</span>
           </div>
         }
+        matchBy={sample.matchBy ?? "id"}
         items={sample.pairs}
         onMistake={() => {}}
         onSolved={() => {}}
