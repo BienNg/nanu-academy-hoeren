@@ -1,3 +1,987 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a12-tag17-01-die-zahl.mp3",
+      "script": "die Zahl",
+      "translationVi": "số"
+    },
+    {
+      "filename": "a12-tag17-02-die-ordinalzahl.mp3",
+      "script": "die Ordinalzahl",
+      "translationVi": "số thứ tự"
+    },
+    {
+      "filename": "a12-tag17-03-erste.mp3",
+      "script": "erste",
+      "translationVi": "thứ nhất"
+    },
+    {
+      "filename": "a12-tag17-04-zweite.mp3",
+      "script": "zweite",
+      "translationVi": "thứ hai"
+    },
+    {
+      "filename": "a12-tag17-05-dritte.mp3",
+      "script": "dritte",
+      "translationVi": "thứ ba"
+    },
+    {
+      "filename": "a12-tag17-06-vierte.mp3",
+      "script": "vierte",
+      "translationVi": "thứ tư"
+    },
+    {
+      "filename": "a12-tag17-07-fuenfte.mp3",
+      "script": "fünfte",
+      "translationVi": "thứ năm"
+    },
+    {
+      "filename": "a12-tag17-08-sechste.mp3",
+      "script": "sechste",
+      "translationVi": "thứ sáu"
+    },
+    {
+      "filename": "a12-tag17-09-siebte.mp3",
+      "script": "siebte",
+      "translationVi": "thứ bảy"
+    },
+    {
+      "filename": "a12-tag17-10-achte.mp3",
+      "script": "achte",
+      "translationVi": "thứ tám"
+    },
+    {
+      "filename": "a12-tag17-11-zwanzigste.mp3",
+      "script": "zwanzigste",
+      "translationVi": "thứ hai mươi"
+    },
+    {
+      "filename": "a12-tag17-12-einundzwanzigste.mp3",
+      "script": "einundzwanzigste",
+      "translationVi": "thứ hai mươi mốt"
+    },
+    {
+      "filename": "a12-tag17-13-dreissigste.mp3",
+      "script": "dreißigste",
+      "translationVi": "thứ ba mươi"
+    },
+    {
+      "filename": "a12-tag17-14-vierzigste.mp3",
+      "script": "vierzigste",
+      "translationVi": "thứ bốn mươi"
+    },
+    {
+      "filename": "a12-tag17-15-fuenfzigste.mp3",
+      "script": "fünfzigste",
+      "translationVi": "thứ năm mươi"
+    },
+    {
+      "filename": "a12-tag17-16-sechzigste.mp3",
+      "script": "sechzigste",
+      "translationVi": "thứ sáu mươi"
+    },
+    {
+      "filename": "a12-tag17-17-siebzigste.mp3",
+      "script": "siebzigste",
+      "translationVi": "thứ bảy mươi"
+    },
+    {
+      "filename": "a12-tag17-18-achtzigste.mp3",
+      "script": "achtzigste",
+      "translationVi": "thứ tám mươi"
+    },
+    {
+      "filename": "a12-tag17-19-die-erste-person.mp3",
+      "script": "die erste Person",
+      "translationVi": "người thứ nhất"
+    },
+    {
+      "filename": "a12-tag17-20-der-zweite-tag.mp3",
+      "script": "der zweite Tag",
+      "translationVi": "ngày thứ hai"
+    },
+    {
+      "filename": "a12-tag17-21-die-vierte-frage.mp3",
+      "script": "die vierte Frage",
+      "translationVi": "câu hỏi thứ tư"
+    },
+    {
+      "filename": "a12-tag17-23-am-fuenften-tag.mp3",
+      "script": "am fünften Tag",
+      "translationVi": "vào ngày thứ năm"
+    },
+    {
+      "filename": "a12-tag17-24-am-fuenfundzwanzigsten-siebten-zweitausendvierundzwanzig.mp3",
+      "script": "am fünfundzwanzigsten Siebten zweitausendvierundzwanzig",
+      "translationVi": "vào ngày 25 tháng 7 năm 2024"
+    },
+    {
+      "filename": "a12-tag17-25-spicken.mp3",
+      "script": "spicken",
+      "translationVi": "quay cóp"
+    },
+    {
+      "filename": "a12-tag17-26-strikt.mp3",
+      "script": "strikt",
+      "translationVi": "nghiêm ngặt"
+    },
+    {
+      "filename": "a12-tag17-27-mein-taeglicher-ablauf-ist-ziemlich-strikt.mp3",
+      "script": "Mein täglicher Ablauf ist ziemlich strikt.",
+      "translationVi": "Lịch sinh hoạt hằng ngày của tôi khá nghiêm ngặt."
+    },
+    {
+      "filename": "a12-tag17-28-mein-wecker-klingelt-um-sechs-uhr-morgens-und-ich-stehe-sofort.mp3",
+      "script": "Mein Wecker klingelt um sechs Uhr morgens, und ich stehe sofort auf.",
+      "translationVi": "Đồng hồ báo thức reo lúc 6 giờ sáng và tôi dậy ngay."
+    },
+    {
+      "filename": "a12-tag17-29-das-zimmer.mp3",
+      "script": "das Zimmer",
+      "translationVi": "phòng"
+    },
+    {
+      "filename": "a12-tag17-30-zuerst-mache-ich-mein-bett-und-dann-gehe-ich-in-das-badezimmer.mp3",
+      "script": "Zuerst mache ich mein Bett und dann gehe ich in das Badezimmer, und ich putze meine Zähne.",
+      "translationVi": "Đầu tiên tôi dọn giường, sau đó vào phòng tắm và đánh răng."
+    },
+    {
+      "filename": "a12-tag17-31-angezogen.mp3",
+      "script": "angezogen",
+      "translationVi": "đã mặc quần áo (Partizip II của anziehen – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe angezogen",
+          "filename": "a12-tag17-31-ich-habe-angezogen.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast angezogen",
+          "filename": "a12-tag17-31-du-hast-angezogen.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat angezogen",
+          "filename": "a12-tag17-31-er-hat-angezogen.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben angezogen",
+          "filename": "a12-tag17-31-wir-haben-angezogen.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt angezogen",
+          "filename": "a12-tag17-31-ihr-habt-angezogen.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben angezogen",
+          "filename": "a12-tag17-31-sie-haben-angezogen.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag17-32-nachdem-ich-mich-angezogen-habe-mache-ich-fruehstueck.mp3",
+      "script": "Nachdem ich mich angezogen habe, mache ich Frühstück.",
+      "translationVi": "Sau khi mặc quần áo xong, tôi chuẩn bị bữa sáng."
+    },
+    {
+      "filename": "a12-tag17-33-normalerweise-esse-ich-muesli-mit-joghurt-und-trinke-eine-tasse.mp3",
+      "script": "Normalerweise esse ich Müsli mit Joghurt und trinke eine Tasse Kaffee.",
+      "translationVi": "Thường thì tôi ăn ngũ cốc với sữa chua và uống một tách cà phê."
+    },
+    {
+      "filename": "a12-tag17-34-dann-mache-ich-mich-bereit-fuer-die-arbeit.mp3",
+      "script": "Dann mache ich mich bereit für die Arbeit.",
+      "translationVi": "Sau đó tôi chuẩn bị đi làm."
+    },
+    {
+      "filename": "a12-tag17-35-ich-fahre-mit-dem-auto-zur-arbeit.mp3",
+      "script": "Ich fahre mit dem Auto zur Arbeit.",
+      "translationVi": "Tôi đi làm bằng ô tô."
+    },
+    {
+      "filename": "a12-tag17-37-etwa.mp3",
+      "script": "etwa",
+      "translationVi": "khoảng"
+    },
+    {
+      "filename": "a12-tag17-38-die-fahrt-dauert-etwa-dreissig-minuten.mp3",
+      "script": "Die Fahrt dauert etwa dreißig Minuten.",
+      "translationVi": "Chuyến đi mất khoảng 30 phút."
+    },
+    {
+      "filename": "a12-tag17-39-ich-mache-viele-verschiedene-aufgaben-bei-der-arbeit.mp3",
+      "script": "Ich mache viele verschiedene Aufgaben bei der Arbeit.",
+      "translationVi": "Ở chỗ làm tôi làm nhiều việc khác nhau."
+    },
+    {
+      "filename": "a12-tag17-40-ich-beantworte-e-mails-und-treffe-mich-mit-kollegen.mp3",
+      "script": "Ich beantworte E-Mails und treffe mich mit Kollegen.",
+      "translationVi": "Tôi trả lời email và gặp đồng nghiệp."
+    },
+    {
+      "filename": "a12-tag17-41-um-die-mittagszeit-mache-ich-eine-pause-und-esse-mein.mp3",
+      "script": "Um die Mittagszeit mache ich eine Pause und esse mein mitgebrachtes Mittagessen.",
+      "translationVi": "Đến trưa tôi nghỉ và ăn bữa trưa mang theo."
+    },
+    {
+      "filename": "a12-tag17-42-das-fitnessstudio.mp3",
+      "script": "das Fitnessstudio",
+      "translationVi": "phòng tập thể hình"
+    },
+    {
+      "filename": "a12-tag17-43-nach-der-arbeit-fahre-ich-normalerweise-in-das-fitnessstudio.mp3",
+      "script": "Nach der Arbeit fahre ich normalerweise in das Fitnessstudio.",
+      "translationVi": "Sau giờ làm tôi thường đến phòng tập."
+    },
+    {
+      "filename": "a12-tag17-44-ich-mache-sehr-gern-sport.mp3",
+      "script": "Ich mache sehr gern Sport.",
+      "translationVi": "Tôi rất thích chơi thể thao."
+    },
+    {
+      "filename": "a12-tag17-45-ich-trainiere-mindestens-dreimal-pro-woche.mp3",
+      "script": "Ich trainiere mindestens dreimal pro Woche.",
+      "translationVi": "Tôi tập ít nhất ba lần mỗi tuần."
+    },
+    {
+      "filename": "a12-tag17-46-danach-fahre-ich-nach-hause-dusche-und-koche-das-abendessen.mp3",
+      "script": "Danach fahre ich nach Hause, dusche und koche das Abendessen.",
+      "translationVi": "Sau đó tôi về nhà, tắm và nấu bữa tối."
+    },
+    {
+      "filename": "a12-tag17-47-abends-verbringe-ich-oft-zeit-mit-meiner-familie-oder-meinen.mp3",
+      "script": "Abends verbringe ich oft Zeit mit meiner Familie oder meinen Freunden.",
+      "translationVi": "Buổi tối tôi thường dành thời gian cho gia đình hoặc bạn bè."
+    },
+    {
+      "filename": "a12-tag17-48-plaudern.mp3",
+      "script": "plaudern",
+      "translationVi": "trò chuyện phiếm"
+    },
+    {
+      "filename": "a12-tag17-49-wir-schauen-gerne-filme-spielen-spiele-oder-plaudern-einfach-nur.mp3",
+      "script": "Wir schauen gerne Filme, spielen Spiele oder plaudern einfach nur.",
+      "translationVi": "Chúng tôi thích xem phim, chơi trò chơi hoặc chỉ trò chuyện với nhau."
+    },
+    {
+      "filename": "a12-tag17-50-gegen-zweiundzwanzig-uhr-gehe-ich-ins-bett.mp3",
+      "script": "Gegen zweiundzwanzig Uhr gehe ich ins Bett.",
+      "translationVi": "Khoảng 10 giờ tối tôi đi ngủ."
+    },
+    {
+      "filename": "a12-tag17-51-das-ist-mein-tag.mp3",
+      "script": "Das ist mein Tag.",
+      "translationVi": "Đó là một ngày của tôi."
+    },
+    {
+      "filename": "a12-tag17-52-vor-ein-paar-wochen-habe-ich-einen-ausflug-in-berlin-gemacht.mp3",
+      "script": "Vor ein paar Wochen habe ich einen Ausflug in Berlin gemacht.",
+      "translationVi": "Vài tuần trước tôi đã đi tham quan Berlin."
+    },
+    {
+      "filename": "a12-tag17-53-es-war-ein-unvergessliches-erlebnis.mp3",
+      "script": "Es war ein unvergessliches Erlebnis.",
+      "translationVi": "Đó là một trải nghiệm khó quên."
+    },
+    {
+      "filename": "a12-tag17-54-das-moechte-ich-gerne-mit-dir-teilen.mp3",
+      "script": "Das möchte ich gerne mit dir teilen.",
+      "translationVi": "Tôi muốn chia sẻ điều đó với bạn."
+    },
+    {
+      "filename": "a12-tag17-55-gebucht.mp3",
+      "script": "gebucht",
+      "translationVi": "đã đặt (Partizip II của buchen – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe gebucht",
+          "filename": "a12-tag17-55-ich-habe-gebucht.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast gebucht",
+          "filename": "a12-tag17-55-du-hast-gebucht.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat gebucht",
+          "filename": "a12-tag17-55-er-hat-gebucht.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben gebucht",
+          "filename": "a12-tag17-55-wir-haben-gebucht.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt gebucht",
+          "filename": "a12-tag17-55-ihr-habt-gebucht.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben gebucht",
+          "filename": "a12-tag17-55-sie-haben-gebucht.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag17-56-ich-habe-ein-zugticket-fuer-freitagabend-gebucht.mp3",
+      "script": "Ich habe ein Zugticket für Freitagabend gebucht.",
+      "translationVi": "Tôi đã đặt vé tàu cho tối thứ Sáu."
+    },
+    {
+      "filename": "a12-tag17-57-aber-zwei-stunden-vor-der-reise-habe-ich-eine-nachricht-bekommen.mp3",
+      "script": "Aber zwei Stunden vor der Reise habe ich eine Nachricht bekommen.",
+      "translationVi": "Nhưng hai tiếng trước chuyến đi tôi nhận được một tin nhắn."
+    },
+    {
+      "filename": "a12-tag17-58-es-hat-geregnet.mp3",
+      "script": "Es hat geregnet.",
+      "translationVi": "Trời đã mưa."
+    },
+    {
+      "filename": "a12-tag17-59-der-zug-ist-nicht-gekommen-denn-es-hat-zu-stark-geregnet.mp3",
+      "script": "Der Zug ist nicht gekommen, denn es hat zu stark geregnet.",
+      "translationVi": "Tàu đã không đến vì trời mưa quá to."
+    },
+    {
+      "filename": "a12-tag17-60-ich-bin-danach-mit-dem-bus-gefahren.mp3",
+      "script": "Ich bin danach mit dem Bus gefahren.",
+      "translationVi": "Sau đó tôi đã đi xe buýt."
+    },
+    {
+      "filename": "a12-tag17-61-abgefahren.mp3",
+      "script": "abgefahren",
+      "translationVi": "đã khởi hành (Partizip II của abfahren – đi với sein)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "bin abgefahren",
+          "filename": "a12-tag17-61-ich-bin-abgefahren.mp3"
+        },
+        {
+          "person": "du",
+          "form": "bist abgefahren",
+          "filename": "a12-tag17-61-du-bist-abgefahren.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "ist abgefahren",
+          "filename": "a12-tag17-61-er-ist-abgefahren.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "sind abgefahren",
+          "filename": "a12-tag17-61-wir-sind-abgefahren.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "seid abgefahren",
+          "filename": "a12-tag17-61-ihr-seid-abgefahren.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "sind abgefahren",
+          "filename": "a12-tag17-61-sie-sind-abgefahren.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag17-62-der-bus-ist-puenktlich-abgefahren.mp3",
+      "script": "Der Bus ist pünktlich abgefahren.",
+      "translationVi": "Xe buýt đã khởi hành đúng giờ."
+    },
+    {
+      "filename": "a12-tag17-63-losgefahren.mp3",
+      "script": "losgefahren",
+      "translationVi": "đã lên đường (Partizip II của losfahren – đi với sein)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "bin losgefahren",
+          "filename": "a12-tag17-63-ich-bin-losgefahren.mp3"
+        },
+        {
+          "person": "du",
+          "form": "bist losgefahren",
+          "filename": "a12-tag17-63-du-bist-losgefahren.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "ist losgefahren",
+          "filename": "a12-tag17-63-er-ist-losgefahren.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "sind losgefahren",
+          "filename": "a12-tag17-63-wir-sind-losgefahren.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "seid losgefahren",
+          "filename": "a12-tag17-63-ihr-seid-losgefahren.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "sind losgefahren",
+          "filename": "a12-tag17-63-sie-sind-losgefahren.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag17-64-ich-bin-um-neunzehn-uhr-fuenf-von-hannover-losgefahren-und-um.mp3",
+      "script": "Ich bin um neunzehn Uhr fünf von Hannover losgefahren und um einundzwanzig Uhr dreißig bin ich in Berlin angekommen.",
+      "translationVi": "Tôi khởi hành từ Hannover lúc 19 giờ 05 và đến Berlin lúc 21 giờ 30."
+    },
+    {
+      "filename": "a12-tag17-65-es-war-da-dunkel-aber-die-stadt-war-voller-leben.mp3",
+      "script": "Es war da dunkel, aber die Stadt war voller Leben.",
+      "translationVi": "Lúc đó trời đã tối nhưng thành phố vẫn tràn đầy sức sống."
+    },
+    {
+      "filename": "a12-tag17-66-besucht.mp3",
+      "script": "besucht",
+      "translationVi": "đã đến thăm (Partizip II của besuchen – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe besucht",
+          "filename": "a12-tag17-66-ich-habe-besucht.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast besucht",
+          "filename": "a12-tag17-66-du-hast-besucht.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat besucht",
+          "filename": "a12-tag17-66-er-hat-besucht.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben besucht",
+          "filename": "a12-tag17-66-wir-haben-besucht.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt besucht",
+          "filename": "a12-tag17-66-ihr-habt-besucht.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben besucht",
+          "filename": "a12-tag17-66-sie-haben-besucht.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag17-67-am-samstagmorgen-habe-ich-das-brandenburger-tor-besucht.mp3",
+      "script": "Am Samstagmorgen habe ich das Brandenburger Tor besucht.",
+      "translationVi": "Sáng thứ Bảy tôi đã đến thăm Cổng Brandenburg."
+    },
+    {
+      "filename": "a12-tag17-68-danach-habe-ich-einen-spaziergang-entlang-der-east-side-gallery.mp3",
+      "script": "Danach habe ich einen Spaziergang entlang der East Side Gallery gemacht.",
+      "translationVi": "Sau đó tôi đi dạo dọc theo East Side Gallery."
+    },
+    {
+      "filename": "a12-tag17-69-es-war-richtig-schoen-und-sauber-hier.mp3",
+      "script": "Es war richtig schön und sauber hier.",
+      "translationVi": "Ở đây thật đẹp và sạch sẽ."
+    },
+    {
+      "filename": "a12-tag17-70-getroffen.mp3",
+      "script": "getroffen",
+      "translationVi": "đã gặp (Partizip II của treffen – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe getroffen",
+          "filename": "a12-tag17-70-ich-habe-getroffen.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast getroffen",
+          "filename": "a12-tag17-70-du-hast-getroffen.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat getroffen",
+          "filename": "a12-tag17-70-er-hat-getroffen.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben getroffen",
+          "filename": "a12-tag17-70-wir-haben-getroffen.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt getroffen",
+          "filename": "a12-tag17-70-ihr-habt-getroffen.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben getroffen",
+          "filename": "a12-tag17-70-sie-haben-getroffen.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag17-71-am-abend-habe-ich-mich-mit-einigen-freunden-getroffen.mp3",
+      "script": "Am Abend habe ich mich mit einigen Freunden getroffen.",
+      "translationVi": "Buổi tối tôi đã gặp vài người bạn."
+    },
+    {
+      "filename": "a12-tag17-72-sie-leben-alle-in-berlin.mp3",
+      "script": "Sie leben alle in Berlin.",
+      "translationVi": "Tất cả họ đều sống ở Berlin."
+    },
+    {
+      "filename": "a12-tag17-73-wir-sind-in-ein-gemuetliches-restaurant-gegangen.mp3",
+      "script": "Wir sind in ein gemütliches Restaurant gegangen.",
+      "translationVi": "Chúng tôi đã đến một nhà hàng ấm cúng."
+    },
+    {
+      "filename": "a12-tag17-74-das-essen-war-besonders-lecker.mp3",
+      "script": "Das Essen war besonders lecker.",
+      "translationVi": "Đồ ăn đặc biệt ngon."
+    },
+    {
+      "filename": "a12-tag17-75-die-ddr.mp3",
+      "script": "die DDR",
+      "translationVi": "Cộng hòa Dân chủ Đức"
+    },
+    {
+      "filename": "a12-tag17-76-angeschaut.mp3",
+      "script": "angeschaut",
+      "translationVi": "đã xem (Partizip II của anschauen – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe angeschaut",
+          "filename": "a12-tag17-76-ich-habe-angeschaut.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast angeschaut",
+          "filename": "a12-tag17-76-du-hast-angeschaut.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat angeschaut",
+          "filename": "a12-tag17-76-er-hat-angeschaut.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben angeschaut",
+          "filename": "a12-tag17-76-wir-haben-angeschaut.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt angeschaut",
+          "filename": "a12-tag17-76-ihr-habt-angeschaut.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben angeschaut",
+          "filename": "a12-tag17-76-sie-haben-angeschaut.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag17-77-am-sonntag-war-das-wetter-super-und-ich-habe-das-ddr-museum.mp3",
+      "script": "Am Sonntag war das Wetter super und ich habe das DDR-Museum angeschaut.",
+      "translationVi": "Chủ nhật thời tiết rất đẹp và tôi đã tham quan Bảo tàng DDR."
+    },
+    {
+      "filename": "a12-tag17-78-es-war-eine-fantastisch-schoene-reise.mp3",
+      "script": "Es war eine fantastisch schöne Reise.",
+      "translationVi": "Đó là một chuyến đi tuyệt đẹp."
+    },
+    {
+      "filename": "a12-tag17-82-das-wetter-war-schlecht.mp3",
+      "script": "Das Wetter war schlecht.",
+      "translationVi": "Thời tiết xấu."
+    },
+    {
+      "filename": "a12-tag17-86-das-brandenburger-tor.mp3",
+      "script": "das Brandenburger Tor",
+      "translationVi": "Cổng Brandenburg"
+    },
+    {
+      "filename": "a12-tag17-88-er-hat-das-ddr-museum-besucht.mp3",
+      "script": "Er hat das DDR-Museum besucht.",
+      "translationVi": "Anh ấy đã tham quan Bảo tàng DDR."
+    },
+    {
+      "filename": "a12-tag17-91-in-der-sprachschule-koennen-sie-nichts-zu-essen-bekommen.mp3",
+      "script": "In der Sprachschule können Sie nichts zu essen bekommen.",
+      "translationVi": "Ở trường ngoại ngữ không có gì để ăn."
+    },
+    {
+      "filename": "a12-tag17-92-alle-zuege-haben-heute-leider-verspaetung.mp3",
+      "script": "Alle Züge haben heute leider Verspätung.",
+      "translationVi": "Rất tiếc hôm nay tất cả các chuyến tàu đều bị trễ."
+    },
+    {
+      "filename": "a12-tag17-93-wir-bitten-um-ihr-verstaendnis.mp3",
+      "script": "Wir bitten um Ihr Verständnis.",
+      "translationVi": "Mong quý vị thông cảm."
+    },
+    {
+      "filename": "a12-tag17-94-sie-koennen-heute-leider-keinen-zug-nehmen.mp3",
+      "script": "Sie können heute leider keinen Zug nehmen.",
+      "translationVi": "Rất tiếc hôm nay quý vị không thể đi tàu."
+    },
+    {
+      "filename": "a12-tag17-99-leider-haben-wir-heute-keine-freien-tickets-mehr-fuer-den-film.mp3",
+      "script": "Leider haben wir heute keine freien Tickets mehr für den Film Avatar zwei.",
+      "translationVi": "Rất tiếc hôm nay chúng tôi hết vé xem phim Avatar 2 rồi."
+    },
+    {
+      "filename": "a12-tag17-100-kommen-sie-morgen-nochmal.mp3",
+      "script": "Kommen Sie morgen nochmal!",
+      "translationVi": "Ngày mai xin mời ông quay lại!"
+    },
+    {
+      "filename": "a12-tag17-101-sie-koennen-heute-und-morgen-keine-tickets-mehr-kaufen.mp3",
+      "script": "Sie können heute und morgen keine Tickets mehr kaufen.",
+      "translationVi": "Hôm nay và ngày mai ông đều không thể mua vé nữa."
+    },
+    {
+      "filename": "a12-tag17-102-die-lehrerin-frau-wecker-ist-heute-leider-krank.mp3",
+      "script": "Die Lehrerin Frau Wecker ist heute leider krank.",
+      "translationVi": "Rất tiếc hôm nay cô giáo Wecker bị ốm."
+    },
+    {
+      "filename": "a12-tag17-103-die-klasse-faellt-heute-aus.mp3",
+      "script": "Die Klasse fällt heute aus.",
+      "translationVi": "Hôm nay lớp học bị hủy."
+    },
+    {
+      "filename": "a12-tag17-104-frau-wecker-kann-heute-noch-kommen.mp3",
+      "script": "Frau Wecker kann heute noch kommen.",
+      "translationVi": "Hôm nay cô Wecker vẫn có thể đến."
+    },
+    {
+      "filename": "a12-tag17-105-fuenf-vor-zehn.mp3",
+      "script": "fünf vor zehn",
+      "translationVi": "9 giờ 55"
+    },
+    {
+      "filename": "a12-tag17-106-vier-vor-halb-sieben.mp3",
+      "script": "vier vor halb sieben",
+      "translationVi": "6 giờ 26"
+    },
+    {
+      "filename": "a12-tag17-107-acht-nach-vier.mp3",
+      "script": "acht nach vier",
+      "translationVi": "4 giờ 08"
+    },
+    {
+      "filename": "a12-tag17-108-vier-nach-acht.mp3",
+      "script": "vier nach acht",
+      "translationVi": "8 giờ 04"
+    },
+    {
+      "filename": "a12-tag17-109-drei-vor-drei.mp3",
+      "script": "drei vor drei",
+      "translationVi": "2 giờ 57"
+    },
+    {
+      "filename": "a12-tag17-110-fuenf-uhr-achtundzwanzig.mp3",
+      "script": "fünf Uhr achtundzwanzig",
+      "translationVi": "5 giờ 28"
+    },
+    {
+      "filename": "a12-tag17-116-was-studiert-dein-bruder-in-deutschland.mp3",
+      "script": "Was studiert dein Bruder in Deutschland?",
+      "translationVi": "Anh trai bạn học ngành gì ở Đức?"
+    },
+    {
+      "filename": "a12-tag17-117-was-fragt-er-denn.mp3",
+      "script": "Was fragt er denn?",
+      "translationVi": "Anh ấy hỏi gì vậy?"
+    },
+    {
+      "filename": "a12-tag17-118-lernt-deine-freundin-deutsch.mp3",
+      "script": "Lernt deine Freundin Deutsch?",
+      "translationVi": "Bạn gái của bạn có học tiếng Đức không?"
+    },
+    {
+      "filename": "a12-tag17-121-guten-tag-leider-haben-wir-im-oktober-keine-freien-plaetze-mehr.mp3",
+      "script": "Guten Tag, leider haben wir im Oktober keine freien Plätze mehr.",
+      "translationVi": "Xin chào, rất tiếc tháng 10 chúng tôi không còn chỗ trống."
+    },
+    {
+      "filename": "a12-tag17-122-der-naechste-kurs.mp3",
+      "script": "der nächste Kurs",
+      "translationVi": "khóa học tiếp theo"
+    },
+    {
+      "filename": "a12-tag17-123-wann-beginnt-der-naechste-kurs.mp3",
+      "script": "Wann beginnt der nächste Kurs?",
+      "translationVi": "Khi nào khóa học tiếp theo bắt đầu?"
+    },
+    {
+      "filename": "a12-tag17-124-wann-faengt-der-naechste-kurs-an.mp3",
+      "script": "Wann fängt der nächste Kurs an?",
+      "translationVi": "Khóa học tiếp theo bắt đầu khi nào?"
+    },
+    {
+      "filename": "a12-tag17-125-am-fuenfzehnten-november.mp3",
+      "script": "am fünfzehnten November",
+      "translationVi": "vào ngày 15 tháng 11"
+    },
+    {
+      "filename": "a12-tag17-126-der-naechste-kurs-beginnt-am-fuenfzehnten-november.mp3",
+      "script": "Der nächste Kurs beginnt am fünfzehnten November.",
+      "translationVi": "Khóa học tiếp theo bắt đầu ngày 15 tháng 11."
+    },
+    {
+      "filename": "a12-tag17-127-der-naechste-kurs-faengt-am-fuenfzehnten-november-an.mp3",
+      "script": "Der nächste Kurs fängt am fünfzehnten November an.",
+      "translationVi": "Khóa học tiếp theo khai giảng ngày 15 tháng 11."
+    },
+    {
+      "filename": "a12-tag17-129-das-ist-aber-ein-bisschen-spaet.mp3",
+      "script": "Das ist aber ein bisschen spät.",
+      "translationVi": "Như vậy thì hơi muộn."
+    },
+    {
+      "filename": "a12-tag17-130-wie-lange-dauert-der-kurs.mp3",
+      "script": "Wie lange dauert der Kurs?",
+      "translationVi": "Khóa học kéo dài bao lâu?"
+    },
+    {
+      "filename": "a12-tag17-132-der-kurs-dauert-normalerweise-drei-monate.mp3",
+      "script": "Der Kurs dauert normalerweise drei Monate.",
+      "translationVi": "Khóa học thường kéo dài ba tháng."
+    },
+    {
+      "filename": "a12-tag17-133-die-pruefung.mp3",
+      "script": "die Prüfung",
+      "translationVi": "kỳ thi"
+    },
+    {
+      "filename": "a12-tag17-135-werde-ich-die-pruefung-bei-ihnen-ablegen.mp3",
+      "script": "Werde ich die Prüfung bei Ihnen ablegen?",
+      "translationVi": "Tôi sẽ thi ở chỗ quý vị phải không?"
+    },
+    {
+      "filename": "a12-tag17-136-ich-schreibe-die-pruefung-bei-ihnen-oder.mp3",
+      "script": "Ich schreibe die Prüfung bei Ihnen, oder?",
+      "translationVi": "Tôi thi ở đây đúng không ạ?"
+    },
+    {
+      "filename": "a12-tag17-137-nein-wir-haben-viele-modelltests-fuer-sie.mp3",
+      "script": "Nein, wir haben viele Modelltests für Sie.",
+      "translationVi": "Không, chúng tôi có nhiều đề thi mẫu cho ông."
+    },
+    {
+      "filename": "a12-tag17-139-jedoch.mp3",
+      "script": "jedoch",
+      "translationVi": "tuy nhiên"
+    },
+    {
+      "filename": "a12-tag17-140-die-abschlusspruefung-muessen-sie-jedoch-beim-goethe-institut.mp3",
+      "script": "Die Abschlussprüfung müssen Sie jedoch beim Goethe-Institut ablegen.",
+      "translationVi": "Tuy nhiên ông phải thi cuối khóa tại Viện Goethe."
+    },
+    {
+      "filename": "a12-tag17-141-verstanden.mp3",
+      "script": "Verstanden.",
+      "translationVi": "Tôi hiểu rồi."
+    },
+    {
+      "filename": "a12-tag17-148-wie-viele-schueler-sind-in-einer-klasse.mp3",
+      "script": "Wie viele Schüler sind in einer Klasse?",
+      "translationVi": "Mỗi lớp có bao nhiêu học viên?"
+    },
+    {
+      "filename": "a12-tag17-149-rund.mp3",
+      "script": "rund",
+      "translationVi": "khoảng"
+    },
+    {
+      "filename": "a12-tag17-150-ungefaehr.mp3",
+      "script": "ungefähr",
+      "translationVi": "xấp xỉ"
+    },
+    {
+      "filename": "a12-tag17-151-in-einer-klasse-sind-etwa-acht-bis-zehn-schueler.mp3",
+      "script": "In einer Klasse sind etwa acht bis zehn Schüler.",
+      "translationVi": "Mỗi lớp có khoảng 8 đến 10 học viên."
+    },
+    {
+      "filename": "a12-tag17-152-ueberweisen.mp3",
+      "script": "überweisen",
+      "translationVi": "chuyển khoản",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "überweise",
+          "filename": "a12-tag17-152-ich-ueberweise.mp3"
+        },
+        {
+          "person": "du",
+          "form": "überweist",
+          "filename": "a12-tag17-152-du-ueberweist.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "überweist",
+          "filename": "a12-tag17-152-er-ueberweist.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "überweisen",
+          "filename": "a12-tag17-152-wir-ueberweisen.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "überweist",
+          "filename": "a12-tag17-152-ihr-ueberweist.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "überweisen",
+          "filename": "a12-tag17-152-sie-ueberweisen.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag17-153-wann-muss-ich-die-kursgebuehren-bezahlen.mp3",
+      "script": "Wann muss ich die Kursgebühren bezahlen?",
+      "translationVi": "Khi nào tôi phải đóng học phí?"
+    },
+    {
+      "filename": "a12-tag17-154-vor-kursbeginn.mp3",
+      "script": "vor Kursbeginn",
+      "translationVi": "trước khi khóa học bắt đầu"
+    },
+    {
+      "filename": "a12-tag17-155-sie-muessen-die-gebuehren-vor-kursbeginn-bezahlen.mp3",
+      "script": "Sie müssen die Gebühren vor Kursbeginn bezahlen.",
+      "translationVi": "Ông phải đóng học phí trước khi khóa học bắt đầu."
+    },
+    {
+      "filename": "a12-tag17-159-bar.mp3",
+      "script": "bar",
+      "translationVi": "bằng tiền mặt"
+    },
+    {
+      "filename": "a12-tag17-160-zahlen-sie-mit-karte-oder-bar.mp3",
+      "script": "Zahlen Sie mit Karte oder bar?",
+      "translationVi": "Ông trả bằng thẻ hay tiền mặt?"
+    },
+    {
+      "filename": "a12-tag17-161-ich-zahle-zweihundert-euro-mit-karte-und-neunzig-euro-bar-geht.mp3",
+      "script": "Ich zahle zweihundert Euro mit Karte und neunzig Euro bar, geht das?",
+      "translationVi": "Tôi trả 200 euro bằng thẻ và 90 euro tiền mặt có được không?"
+    },
+    {
+      "filename": "a12-tag17-162-leider-geht-das-nicht.mp3",
+      "script": "Leider geht das nicht.",
+      "translationVi": "Rất tiếc, như vậy không được."
+    },
+    {
+      "filename": "a12-tag17-163-das-geht-leider-nicht.mp3",
+      "script": "Das geht leider nicht.",
+      "translationVi": "Như vậy rất tiếc là không được."
+    },
+    {
+      "filename": "a12-tag17-164-abheben.mp3",
+      "script": "abheben",
+      "translationVi": "rút tiền",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "hebe ab",
+          "filename": "a12-tag17-164-ich-hebe-ab.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hebst ab",
+          "filename": "a12-tag17-164-du-hebst-ab.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hebt ab",
+          "filename": "a12-tag17-164-er-hebt-ab.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "heben ab",
+          "filename": "a12-tag17-164-wir-heben-ab.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "hebt ab",
+          "filename": "a12-tag17-164-ihr-hebt-ab.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "heben ab",
+          "filename": "a12-tag17-164-sie-heben-ab.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag17-165-dann-gehe-ich-geld-abheben-und-komme-gleich-zurueck.mp3",
+      "script": "Dann gehe ich Geld abheben und komme gleich zurück.",
+      "translationVi": "Vậy tôi đi rút tiền rồi quay lại ngay."
+    },
+    {
+      "filename": "a12-tag17-166-kein-problem.mp3",
+      "script": "Kein Problem.",
+      "translationVi": "Không vấn đề gì."
+    },
+    {
+      "filename": "a12-tag17-168-muss-ich-noch-etwas-mitbringen.mp3",
+      "script": "Muss ich noch etwas mitbringen?",
+      "translationVi": "Tôi có cần mang theo gì nữa không?"
+    },
+    {
+      "filename": "a12-tag17-169-der-aufenthaltstitel.mp3",
+      "script": "der Aufenthaltstitel",
+      "translationVi": "giấy phép cư trú"
+    },
+    {
+      "filename": "a12-tag17-170-der-ausweis.mp3",
+      "script": "der Ausweis",
+      "translationVi": "giấy tờ tùy thân"
+    },
+    {
+      "filename": "a12-tag17-171-der-reisepass.mp3",
+      "script": "der Reisepass",
+      "translationVi": "hộ chiếu"
+    },
+    {
+      "filename": "a12-tag17-172-ja-bitte-bringen-sie-ihren-ausweis-oder-reisepass-mit.mp3",
+      "script": "Ja, bitte bringen Sie Ihren Ausweis oder Reisepass mit.",
+      "translationVi": "Có, xin ông mang theo căn cước hoặc hộ chiếu."
+    },
+    {
+      "filename": "a12-tag17-174-ich-habe-jedoch-meinen-fuehrerschein-dabei.mp3",
+      "script": "Ich habe jedoch meinen Führerschein dabei.",
+      "translationVi": "Nhưng tôi có mang theo bằng lái xe."
+    },
+    {
+      "filename": "a12-tag17-175-mein-name-und-meine-adresse-stehen-darauf.mp3",
+      "script": "Mein Name und meine Adresse stehen darauf.",
+      "translationVi": "Trên đó có tên và địa chỉ của tôi."
+    },
+    {
+      "filename": "a12-tag17-176-das-ist-auch-in-ordnung.mp3",
+      "script": "Das ist auch in Ordnung.",
+      "translationVi": "Như vậy cũng được."
+    }
+  ]
 }
