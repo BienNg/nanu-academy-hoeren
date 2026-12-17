@@ -1,3 +1,159 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a12-tag14-08-ich-spiele-mit-dem-kind.mp3",
+      "script": "Ich spiele mit dem Kind.",
+      "translationVi": "Con chơi với đứa trẻ này, mẹ ạ."
+    },
+    {
+      "filename": "a12-tag14-09-ich-spiele-mit-einem-kind.mp3",
+      "script": "Ich spiele mit einem Kind.",
+      "translationVi": "Con chơi với một đứa trẻ, mẹ ạ."
+    },
+    {
+      "filename": "a12-tag14-10-mit-welchem-kind-spielst-du.mp3",
+      "script": "Mit welchem Kind spielst du?",
+      "translationVi": "Con chơi với đứa trẻ nào?"
+    },
+    {
+      "filename": "a12-tag14-11-welche.mp3",
+      "script": "welche",
+      "translationVi": "nào (giống cái hoặc số nhiều ở Nominativ và Akkusativ)"
+    },
+    {
+      "filename": "a12-tag14-12-welches.mp3",
+      "script": "welches",
+      "translationVi": "nào (giống trung ở Nominativ và Akkusativ)"
+    },
+    {
+      "filename": "a12-tag14-13-welches-geschenk-hast-du-fuer-deine-mutter-gekauft.mp3",
+      "script": "Welches Geschenk hast du für deine Mutter gekauft?",
+      "translationVi": "Bạn đã mua món quà nào cho mẹ?"
+    },
+    {
+      "filename": "a12-tag14-14-der-pullover.mp3",
+      "script": "der Pullover",
+      "translationVi": "áo len"
+    },
+    {
+      "filename": "a12-tag14-15-welcher-pullover-ist-schoener.mp3",
+      "script": "Welcher Pullover ist schöner?",
+      "translationVi": "Chiếc áo len nào đẹp hơn?"
+    },
+    {
+      "filename": "a12-tag14-16-von-welcher-frau-ist-die-tasche.mp3",
+      "script": "Von welcher Frau ist die Tasche?",
+      "translationVi": "Chiếc túi là của người phụ nữ nào?"
+    },
+    {
+      "filename": "a12-tag14-17-welcher-pullover-gefaellt-dir.mp3",
+      "script": "Welcher Pullover gefällt dir?",
+      "translationVi": "Bạn thích chiếc áo len nào?"
+    },
+    {
+      "filename": "a12-tag14-18-welche-jacke-kaufst-du.mp3",
+      "script": "Welche Jacke kaufst du?",
+      "translationVi": "Bạn mua chiếc áo khoác nào?"
+    },
+    {
+      "filename": "a12-tag14-19-das-kleid.mp3",
+      "script": "das Kleid",
+      "translationVi": "váy liền"
+    },
+    {
+      "filename": "a12-tag14-20-welches-kleid-ist-schoen.mp3",
+      "script": "Welches Kleid ist schön?",
+      "translationVi": "Chiếc váy nào đẹp?"
+    },
+    {
+      "filename": "a12-tag14-21-der-schuh.mp3",
+      "script": "der Schuh",
+      "translationVi": "chiếc giày"
+    },
+    {
+      "filename": "a12-tag14-22-welche-schuhe-traegst-du-heute.mp3",
+      "script": "Welche Schuhe trägst du heute?",
+      "translationVi": "Hôm nay bạn đi đôi giày nào?"
+    },
+    {
+      "filename": "a12-tag14-23-der-film.mp3",
+      "script": "der Film",
+      "translationVi": "bộ phim"
+    },
+    {
+      "filename": "a12-tag14-24-welchen-film-moechtest-du-sehen.mp3",
+      "script": "Welchen Film möchtest du sehen?",
+      "translationVi": "Bạn muốn xem bộ phim nào?"
+    },
+    {
+      "filename": "a12-tag14-25-mit-welchem-bus-faehrst-du-zur-schule.mp3",
+      "script": "Mit welchem Bus fährst du zur Schule?",
+      "translationVi": "Bạn đi học bằng xe buýt nào?"
+    },
+    {
+      "filename": "a12-tag14-26-die-stadt.mp3",
+      "script": "die Stadt",
+      "translationVi": "thành phố"
+    },
+    {
+      "filename": "a12-tag14-27-in-welcher-stadt-wohnst-du.mp3",
+      "script": "In welcher Stadt wohnst du?",
+      "translationVi": "Bạn sống ở thành phố nào?"
+    },
+    {
+      "filename": "a12-tag14-28-welches-buch-liest-du-gerade.mp3",
+      "script": "Welches Buch liest du gerade?",
+      "translationVi": "Bạn đang đọc quyển sách nào?"
+    },
+    {
+      "filename": "a12-tag14-29-mit-welchen-freunden-gehst-du-ins-kino.mp3",
+      "script": "Mit welchen Freunden gehst du ins Kino?",
+      "translationVi": "Bạn đi xem phim với những người bạn nào?"
+    },
+    {
+      "filename": "a12-tag14-30-in-welchem-restaurant-moechtest-du-essen.mp3",
+      "script": "In welchem Restaurant möchtest du essen?",
+      "translationVi": "Bạn muốn ăn ở nhà hàng nào?"
+    },
+    {
+      "filename": "a12-tag14-31-dieser.mp3",
+      "script": "dieser",
+      "translationVi": "này (Nominativ giống đực hoặc Dativ giống cái)"
+    },
+    {
+      "filename": "a12-tag14-32-dieser-pullover-ist-sehr-schoen.mp3",
+      "script": "Dieser Pullover ist sehr schön.",
+      "translationVi": "Chiếc áo len này rất đẹp."
+    },
+    {
+      "filename": "a12-tag14-33-ich-moechte-diese-jacke-kaufen.mp3",
+      "script": "Ich möchte diese Jacke kaufen.",
+      "translationVi": "Tôi muốn mua chiếc áo khoác này."
+    },
+    {
+      "filename": "a12-tag14-34-dieses-kleid-gefaellt-mir-sehr-gut.mp3",
+      "script": "Dieses Kleid gefällt mir sehr gut.",
+      "translationVi": "Tôi rất thích chiếc váy này."
+    },
+    {
+      "filename": "a12-tag14-35-diesen.mp3",
+      "script": "diesen",
+      "translationVi": "này (Akkusativ giống đực hoặc Dativ số nhiều)"
+    },
+    {
+      "filename": "a12-tag14-36-mit-diesen-schuhen-kann-ich-gut-laufen.mp3",
+      "script": "Mit diesen Schuhen kann ich gut laufen.",
+      "translationVi": "Tôi đi lại rất thoải mái với đôi giày này."
+    },
+    {
+      "filename": "a12-tag14-37-diesem.mp3",
+      "script": "diesem",
+      "translationVi": "này (Dativ, giống đực hoặc giống trung)"
+    },
+    {
+      "filename": "a12-tag14-38-ich-fahre-mit-diesem-bus-zur-arbeit.mp3",
+      "script": "Ich fahre mit diesem Bus zur Arbeit.",
+      "translationVi": "Tôi đi làm bằng xe buýt này."
+    }
+  ]
 }
