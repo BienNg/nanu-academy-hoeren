@@ -1,3 +1,655 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a12-tag20-01-was-kostet-der-pullover.mp3",
+      "script": "Was kostet der Pullover?",
+      "translationVi": "Chiếc áo len giá bao nhiêu?"
+    },
+    {
+      "filename": "a12-tag20-02-entschuldigung-was-kostet-dieser-pullover-jetzt.mp3",
+      "script": "Entschuldigung, was kostet dieser Pullover jetzt?",
+      "translationVi": "Xin lỗi, hiện giờ chiếc áo len này giá bao nhiêu?"
+    },
+    {
+      "filename": "a12-tag20-03-da-steht-dreissig-prozent-billiger.mp3",
+      "script": "Da steht dreißig Prozent billiger.",
+      "translationVi": "Ở đó ghi là giảm 30 phần trăm."
+    },
+    {
+      "filename": "a12-tag20-04-einen-moment-bitte.mp3",
+      "script": "Einen Moment bitte.",
+      "translationVi": "Xin chờ một lát."
+    },
+    {
+      "filename": "a12-tag20-05-neunzehn-euro-fuenfundneunzig.mp3",
+      "script": "Neunzehn Euro fünfundneunzig.",
+      "translationVi": "Mười chín euro chín mươi lăm xu."
+    },
+    {
+      "filename": "a12-tag20-07-ja-euro-natuerlich.mp3",
+      "script": "Ja, Euro natürlich.",
+      "translationVi": "Vâng, tất nhiên là euro."
+    },
+    {
+      "filename": "a12-tag20-11-haben-sie-eine-uhr.mp3",
+      "script": "Haben Sie eine Uhr?",
+      "translationVi": "Bà có đồng hồ không?"
+    },
+    {
+      "filename": "a12-tag20-12-wie-spaet-ist-es-bitte.mp3",
+      "script": "Wie spät ist es bitte?",
+      "translationVi": "Xin hỏi bây giờ là mấy giờ?"
+    },
+    {
+      "filename": "a12-tag20-13-ja-jetzt-ist-es-gleich-fuenf-uhr.mp3",
+      "script": "Ja, jetzt ist es gleich fünf Uhr.",
+      "translationVi": "Vâng, bây giờ sắp 5 giờ rồi."
+    },
+    {
+      "filename": "a12-tag20-14-was-schon-fuenf.mp3",
+      "script": "Was, schon fünf?",
+      "translationVi": "Sao, đã 5 giờ rồi à?"
+    },
+    {
+      "filename": "a12-tag20-15-vielen-dank-wiedersehen.mp3",
+      "script": "Vielen Dank, Wiedersehen.",
+      "translationVi": "Cảm ơn nhiều, chào bà."
+    },
+    {
+      "filename": "a12-tag20-17-was-isst-die-frau-im-restaurant.mp3",
+      "script": "Was isst die Frau im Restaurant?",
+      "translationVi": "Người phụ nữ ăn gì ở nhà hàng?"
+    },
+    {
+      "filename": "a12-tag20-18-was-wuenschen-sie-bitte.mp3",
+      "script": "Was wünschen Sie bitte?",
+      "translationVi": "Quý khách muốn dùng gì ạ?"
+    },
+    {
+      "filename": "a12-tag20-19-ich-haette-gern-die-salatplatte.mp3",
+      "script": "Ich hätte gern die Salatplatte.",
+      "translationVi": "Tôi muốn một đĩa salad."
+    },
+    {
+      "filename": "a12-tag20-20-entschuldigung-die-salatplatte-ist-leider-aus-aber-die-bratwurst.mp3",
+      "script": "Entschuldigung, die Salatplatte ist leider aus, aber die Bratwurst kann ich Ihnen empfehlen.",
+      "translationVi": "Xin lỗi, rất tiếc món salad đã hết, nhưng tôi xin giới thiệu món xúc xích nướng."
+    },
+    {
+      "filename": "a12-tag20-22-nein-danke-ich-esse-kein-fleisch.mp3",
+      "script": "Nein danke, ich esse kein Fleisch.",
+      "translationVi": "Không, cảm ơn, tôi không ăn thịt."
+    },
+    {
+      "filename": "a12-tag20-23-gibt-es-etwas-ohne-fleisch.mp3",
+      "script": "Gibt es etwas ohne Fleisch?",
+      "translationVi": "Có món nào không có thịt không?"
+    },
+    {
+      "filename": "a12-tag20-26-in-welche-klasse-geht-frau-hegers-sohn.mp3",
+      "script": "In welche Klasse geht Frau Hegers Sohn?",
+      "translationVi": "Con trai bà Heger học lớp mấy?"
+    },
+    {
+      "filename": "a12-tag20-27-haben-sie-kinder-frau-heger.mp3",
+      "script": "Haben Sie Kinder, Frau Heger?",
+      "translationVi": "Bà Heger có con không?"
+    },
+    {
+      "filename": "a12-tag20-28-ja-einen-sohn.mp3",
+      "script": "Ja, einen Sohn.",
+      "translationVi": "Có, một con trai."
+    },
+    {
+      "filename": "a12-tag20-29-und-wie-alt-ist-er.mp3",
+      "script": "Und wie alt ist er?",
+      "translationVi": "Cháu bao nhiêu tuổi rồi?"
+    },
+    {
+      "filename": "a12-tag20-30-neun-jahre-seit-gestern.mp3",
+      "script": "Neun Jahre, seit gestern.",
+      "translationVi": "Cháu vừa tròn chín tuổi hôm qua."
+    },
+    {
+      "filename": "a12-tag20-31-ah-dann-geht-er-ja-schon-zur-schule.mp3",
+      "script": "Ah, dann geht er ja schon zur Schule?",
+      "translationVi": "À, vậy cháu đã đi học rồi nhỉ?"
+    },
+    {
+      "filename": "a12-tag20-32-ja-klar-schon-in-die-dritte-klasse.mp3",
+      "script": "Ja klar, schon in die dritte Klasse.",
+      "translationVi": "Vâng, cháu đã học lớp ba rồi."
+    },
+    {
+      "filename": "a12-tag20-34-entschuldigen-sie-wie-komme-ich-denn-hier-in-den-zweiten-stock.mp3",
+      "script": "Entschuldigen Sie, wie komme ich denn hier in den zweiten Stock?",
+      "translationVi": "Xin lỗi, ở đây tôi lên tầng hai bằng cách nào?"
+    },
+    {
+      "filename": "a12-tag20-35-die-rolltreppe-da-vorn-ist-kaputt.mp3",
+      "script": "Die Rolltreppe da vorn ist kaputt.",
+      "translationVi": "Thang cuốn phía trước bị hỏng rồi."
+    },
+    {
+      "filename": "a12-tag20-36-da-gehen-sie-hier-rechts-um-die-ecke-und-nehmen-den-aufzug.mp3",
+      "script": "Da gehen Sie hier rechts um die Ecke und nehmen den Aufzug.",
+      "translationVi": "Bà rẽ phải ở góc này rồi đi thang máy."
+    },
+    {
+      "filename": "a12-tag20-37-um-die-ecke-rechts.mp3",
+      "script": "Um die Ecke rechts.",
+      "translationVi": "Rẽ phải ở góc đường."
+    },
+    {
+      "filename": "a12-tag20-39-mit-dem-aufzug.mp3",
+      "script": "Mit dem Aufzug.",
+      "translationVi": "Bằng thang máy."
+    },
+    {
+      "filename": "a12-tag20-40-wohin-faehrt-herr-albers.mp3",
+      "script": "Wohin fährt Herr Albers?",
+      "translationVi": "Ông Albers đi đâu?"
+    },
+    {
+      "filename": "a12-tag20-42-so-frueh-schon-bei-der-arbeit.mp3",
+      "script": "So früh schon bei der Arbeit?",
+      "translationVi": "Mới sớm thế mà ông đã đi làm rồi sao?"
+    },
+    {
+      "filename": "a12-tag20-43-ja-ich-habe-noch-viel-zu-tun.mp3",
+      "script": "Ja, ich habe noch viel zu tun.",
+      "translationVi": "Vâng, tôi còn nhiều việc phải làm."
+    },
+    {
+      "filename": "a12-tag20-44-morgen-fahre-ich-doch-fuer-drei-wochen-weg.mp3",
+      "script": "Morgen fahre ich doch für drei Wochen weg.",
+      "translationVi": "Ngày mai tôi sẽ đi xa ba tuần mà."
+    },
+    {
+      "filename": "a12-tag20-45-ach-ja-das-habe-ich-vergessen.mp3",
+      "script": "Ach ja, das habe ich vergessen.",
+      "translationVi": "À đúng rồi, tôi quên mất."
+    },
+    {
+      "filename": "a12-tag20-46-wohin-fahren-sie-denn.mp3",
+      "script": "Wohin fahren Sie denn?",
+      "translationVi": "Thế ông đi đâu?"
+    },
+    {
+      "filename": "a12-tag20-47-zu-meinen-verwandten-nach-polen.mp3",
+      "script": "Zu meinen Verwandten nach Polen.",
+      "translationVi": "Sang Ba Lan thăm họ hàng."
+    },
+    {
+      "filename": "a12-tag20-48-na-dann-schoene-zeit.mp3",
+      "script": "Na dann, schöne Zeit!",
+      "translationVi": "Vậy chúc ông đi chơi vui vẻ!"
+    },
+    {
+      "filename": "a12-tag20-49-zur-familie.mp3",
+      "script": "Zur Familie.",
+      "translationVi": "Về thăm gia đình."
+    },
+    {
+      "filename": "a12-tag20-50-die-kunden-sollen-die-weihnachtsfeier-besuchen.mp3",
+      "script": "Die Kunden sollen die Weihnachtsfeier besuchen.",
+      "translationVi": "Khách hàng được yêu cầu đến dự tiệc Giáng sinh."
+    },
+    {
+      "filename": "a12-tag20-51-liebe-kunden-zu-weihnachten-bieten-wir-ihnen-superpreise-an.mp3",
+      "script": "Liebe Kunden, zu Weihnachten bieten wir Ihnen Superpreise an.",
+      "translationVi": "Kính thưa quý khách, dịp Giáng sinh này chúng tôi có giá ưu đãi đặc biệt."
+    },
+    {
+      "filename": "a12-tag20-53-besuchen-sie-uns-im-dritten-stock.mp3",
+      "script": "Besuchen Sie uns im dritten Stock.",
+      "translationVi": "Mời quý khách ghé thăm chúng tôi ở tầng ba."
+    },
+    {
+      "filename": "a12-tag20-54-frohe-weihnachten.mp3",
+      "script": "Frohe Weihnachten!",
+      "translationVi": "Chúc mừng Giáng sinh!"
+    },
+    {
+      "filename": "a12-tag20-55-die-fahrgaeste-sollen-sich-im-restaurant-treffen.mp3",
+      "script": "Die Fahrgäste sollen sich im Restaurant treffen.",
+      "translationVi": "Hành khách được yêu cầu gặp nhau ở nhà hàng."
+    },
+    {
+      "filename": "a12-tag20-57-wir-sind-kurz-vor-wuerzburg.mp3",
+      "script": "Wir sind kurz vor Würzburg.",
+      "translationVi": "Chúng ta sắp đến Würzburg."
+    },
+    {
+      "filename": "a12-tag20-58-sicherlich-haben-sie-schon-hunger.mp3",
+      "script": "Sicherlich haben Sie schon Hunger.",
+      "translationVi": "Chắc hẳn quý khách đã đói."
+    },
+    {
+      "filename": "a12-tag20-59-an-der-naechsten-raststaette-halten-wir-fuer-eine-stunde.mp3",
+      "script": "An der nächsten Raststätte halten wir für eine Stunde.",
+      "translationVi": "Chúng ta sẽ dừng một tiếng ở trạm nghỉ tiếp theo."
+    },
+    {
+      "filename": "a12-tag20-60-wir-treffen-uns-wieder-um-halb-eins-am-bus-aber-bitte-puenktlich.mp3",
+      "script": "Wir treffen uns wieder um halb eins am Bus, aber bitte pünktlich sein.",
+      "translationVi": "Chúng ta gặp lại nhau bên xe buýt lúc 12 giờ 30, xin hãy đúng giờ."
+    },
+    {
+      "filename": "a12-tag20-61-die-fahrgaeste-sollen-im-zug-bleiben.mp3",
+      "script": "Die Fahrgäste sollen im Zug bleiben.",
+      "translationVi": "Hành khách được yêu cầu ở lại trên tàu."
+    },
+    {
+      "filename": "a12-tag20-63-bitte-hier-nicht-aussteigen.mp3",
+      "script": "Bitte hier nicht aussteigen.",
+      "translationVi": "Xin đừng xuống tàu ở đây."
+    },
+    {
+      "filename": "a12-tag20-64-in-ein-paar-minuten-erreichen-wir-den-bahnhof-bonn-bad-godesberg.mp3",
+      "script": "In ein paar Minuten erreichen wir den Bahnhof Bonn-Bad Godesberg.",
+      "translationVi": "Vài phút nữa chúng ta sẽ đến ga Bonn-Bad Godesberg."
+    },
+    {
+      "filename": "a12-tag20-65-der-herr-soll-sofort-zum-schalter-kommen.mp3",
+      "script": "Der Herr soll sofort zum Schalter kommen.",
+      "translationVi": "Người đàn ông phải đến quầy ngay."
+    },
+    {
+      "filename": "a12-tag20-67-der-flug-wird-in-ein-paar-minuten-geschlossen.mp3",
+      "script": "Der Flug wird in ein paar Minuten geschlossen.",
+      "translationVi": "Chuyến bay sẽ đóng cửa lên máy bay trong vài phút nữa."
+    },
+    {
+      "filename": "a12-tag20-71-geaendert.mp3",
+      "script": "geändert",
+      "translationVi": "đã thay đổi (Partizip II của ändern – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe geändert",
+          "filename": "a12-tag20-71-ich-habe-geaendert.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast geändert",
+          "filename": "a12-tag20-71-du-hast-geaendert.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat geändert",
+          "filename": "a12-tag20-71-er-hat-geaendert.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben geändert",
+          "filename": "a12-tag20-71-wir-haben-geaendert.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt geändert",
+          "filename": "a12-tag20-71-ihr-habt-geaendert.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben geändert",
+          "filename": "a12-tag20-71-sie-haben-geaendert.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag20-72-die-rufnummer-des-teilnehmers-hat-sich-geaendert.mp3",
+      "script": "Die Rufnummer des Teilnehmers hat sich geändert.",
+      "translationVi": "Số điện thoại của thuê bao đã thay đổi."
+    },
+    {
+      "filename": "a12-tag20-74-wo-genau-treffen-sich-die-maenner.mp3",
+      "script": "Wo genau treffen sich die Männer?",
+      "translationVi": "Hai người đàn ông gặp nhau chính xác ở đâu?"
+    },
+    {
+      "filename": "a12-tag20-77-du-holst-mich-doch-vom-bahnhof-ab.mp3",
+      "script": "Du holst mich doch vom Bahnhof ab?",
+      "translationVi": "Bạn sẽ đón tôi ở nhà ga mà, phải không?"
+    },
+    {
+      "filename": "a12-tag20-78-ich-warte-an-der-information-auf-dich.mp3",
+      "script": "Ich warte an der Information auf dich.",
+      "translationVi": "Tôi đợi bạn ở quầy thông tin."
+    },
+    {
+      "filename": "a12-tag20-79-an-der-information.mp3",
+      "script": "An der Information.",
+      "translationVi": "Ở quầy thông tin."
+    },
+    {
+      "filename": "a12-tag20-80-wie-lange-will-der-mann-noch-warten.mp3",
+      "script": "Wie lange will der Mann noch warten?",
+      "translationVi": "Người đàn ông định đợi thêm bao lâu?"
+    },
+    {
+      "filename": "a12-tag20-84-wo-bist-du-denn.mp3",
+      "script": "Wo bist du denn?",
+      "translationVi": "Bạn đang ở đâu vậy?"
+    },
+    {
+      "filename": "a12-tag20-85-ich-warte-schon-ueber-zwanzig-minuten-auf-dich.mp3",
+      "script": "Ich warte schon über zwanzig Minuten auf dich.",
+      "translationVi": "Tôi đợi bạn hơn 20 phút rồi."
+    },
+    {
+      "filename": "a12-tag20-88-an-welchem-tag-will-die-frau-kommen.mp3",
+      "script": "An welchem Tag will die Frau kommen?",
+      "translationVi": "Người phụ nữ muốn đến vào ngày nào?"
+    },
+    {
+      "filename": "a12-tag20-90-wir-koennen-am-samstag-leider-nicht-zu-ihnen-kommen.mp3",
+      "script": "Wir können am Samstag leider nicht zu Ihnen kommen.",
+      "translationVi": "Rất tiếc thứ Bảy chúng tôi không thể đến chỗ ông."
+    },
+    {
+      "filename": "a12-tag20-91-am-sonntag-haben-wir-aber-zeit.mp3",
+      "script": "Am Sonntag haben wir aber Zeit.",
+      "translationVi": "Nhưng Chủ nhật chúng tôi có thời gian."
+    },
+    {
+      "filename": "a12-tag20-97-kannst-du-schnell-mal-rueberkommen.mp3",
+      "script": "Kannst du schnell mal rüberkommen?",
+      "translationVi": "Bạn có thể qua đây một lát ngay bây giờ không?"
+    },
+    {
+      "filename": "a12-tag20-98-mein-computer-hat-einen-fehler.mp3",
+      "script": "Mein Computer hat einen Fehler.",
+      "translationVi": "Máy tính của tôi bị lỗi."
+    },
+    {
+      "filename": "a12-tag20-99-ich-kann-nichts-drucken.mp3",
+      "script": "Ich kann nichts drucken.",
+      "translationVi": "Tôi không in được gì cả."
+    },
+    {
+      "filename": "a12-tag20-100-melde-dich-doch-bitte-gleich-wenn-du-nach-hause-kommst.mp3",
+      "script": "Melde dich doch bitte gleich, wenn du nach Hause kommst.",
+      "translationVi": "Khi về đến nhà hãy liên lạc ngay với tôi nhé."
+    },
+    {
+      "filename": "a12-tag20-101-der-computer.mp3",
+      "script": "der Computer",
+      "translationVi": "máy tính"
+    },
+    {
+      "filename": "a12-tag20-102-lis-zug-kommt-aus-hannover.mp3",
+      "script": "Lis Zug kommt aus Hannover.",
+      "translationVi": "Tàu của Li đến từ Hannover."
+    },
+    {
+      "filename": "a12-tag20-103-hallo-li-danke-fuer-deine-mail.mp3",
+      "script": "Hallo Li, danke für deine Mail.",
+      "translationVi": "Chào Li, cảm ơn email của bạn."
+    },
+    {
+      "filename": "a12-tag20-104-dein-zug-kommt-hier-in-hannover-um-zwoelf-uhr-sechsunddreissig.mp3",
+      "script": "Dein Zug kommt hier in Hannover um zwölf Uhr sechsunddreißig an.",
+      "translationVi": "Tàu của bạn đến Hannover lúc 12 giờ 36."
+    },
+    {
+      "filename": "a12-tag20-105-ich-bin-ab-zwoelf-uhr-fuenfzehn-im-hauptbahnhof-und-warte-auf.mp3",
+      "script": "Ich bin ab zwölf Uhr fünfzehn im Hauptbahnhof und warte auf dich vor der Auskunft.",
+      "translationVi": "Từ 12 giờ 15 tôi sẽ ở ga trung tâm và đợi bạn trước quầy thông tin."
+    },
+    {
+      "filename": "a12-tag20-106-du-kannst-mich-den-ganzen-vormittag-auf-meinem-handy-erreichen.mp3",
+      "script": "Du kannst mich den ganzen Vormittag auf meinem Handy erreichen.",
+      "translationVi": "Bạn có thể gọi vào di động của tôi suốt buổi sáng."
+    },
+    {
+      "filename": "a12-tag20-107-lis-zug-kommt-nach-halb-eins-an.mp3",
+      "script": "Lis Zug kommt nach halb eins an.",
+      "translationVi": "Tàu của Li đến sau 12 giờ 30."
+    },
+    {
+      "filename": "a12-tag20-108-karin-wartet-den-ganzen-vormittag-vor-der-auskunft.mp3",
+      "script": "Karin wartet den ganzen Vormittag vor der Auskunft.",
+      "translationVi": "Karin đợi trước quầy thông tin cả buổi sáng."
+    },
+    {
+      "filename": "a12-tag20-110-ich-moechte-gerne-mit-euch-feiern-und-lade-euch-herzlich-zu.mp3",
+      "script": "Ich möchte gerne mit euch feiern und lade euch herzlich zu meiner Party am Samstagabend ein.",
+      "translationVi": "Tôi muốn ăn mừng cùng các bạn và thân mời các bạn đến dự tiệc của tôi vào tối thứ Bảy."
+    },
+    {
+      "filename": "a12-tag20-111-wir-fangen-um-einundzwanzig-uhr-an.mp3",
+      "script": "Wir fangen um einundzwanzig Uhr an.",
+      "translationVi": "Chúng ta bắt đầu lúc 21 giờ."
+    },
+    {
+      "filename": "a12-tag20-112-ist-das-okay-fuer-euch.mp3",
+      "script": "Ist das okay für euch?",
+      "translationVi": "Như vậy có tiện cho các bạn không?"
+    },
+    {
+      "filename": "a12-tag20-113-es-werden-eine-ganze-menge-leute-da-sein-die-ihr-auch-kennt.mp3",
+      "script": "Es werden eine ganze Menge Leute da sein, die ihr auch kennt.",
+      "translationVi": "Sẽ có rất nhiều người mà các bạn cũng quen."
+    },
+    {
+      "filename": "a12-tag20-114-koenntet-ihr-vielleicht-einen-salat-mitbringen.mp3",
+      "script": "Könntet ihr vielleicht einen Salat mitbringen?",
+      "translationVi": "Các bạn có thể mang theo một món salad được không?"
+    },
+    {
+      "filename": "a12-tag20-115-und-vergesst-bitte-nicht-einen-pullover-oder-eine-jacke.mp3",
+      "script": "Und vergesst bitte nicht einen Pullover oder eine Jacke!",
+      "translationVi": "Và đừng quên mang theo áo len hoặc áo khoác nhé!"
+    },
+    {
+      "filename": "a12-tag20-116-wir-wollen-naemlich-draussen-im-garten-feiern.mp3",
+      "script": "Wir wollen nämlich draußen im Garten feiern.",
+      "translationVi": "Vì chúng tôi muốn tổ chức tiệc ngoài vườn."
+    },
+    {
+      "filename": "a12-tag20-117-ich-freue-mich-sehr-auf-euch.mp3",
+      "script": "Ich freue mich sehr auf euch!",
+      "translationVi": "Tôi rất mong được gặp các bạn!"
+    },
+    {
+      "filename": "a12-tag20-118-bis-zum-wochenende.mp3",
+      "script": "Bis zum Wochenende!",
+      "translationVi": "Hẹn gặp cuối tuần!"
+    },
+    {
+      "filename": "a12-tag20-119-eingeladen.mp3",
+      "script": "eingeladen",
+      "translationVi": "đã mời (Partizip II của einladen – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe eingeladen",
+          "filename": "a12-tag20-119-ich-habe-eingeladen.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast eingeladen",
+          "filename": "a12-tag20-119-du-hast-eingeladen.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat eingeladen",
+          "filename": "a12-tag20-119-er-hat-eingeladen.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben eingeladen",
+          "filename": "a12-tag20-119-wir-haben-eingeladen.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt eingeladen",
+          "filename": "a12-tag20-119-ihr-habt-eingeladen.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben eingeladen",
+          "filename": "a12-tag20-119-sie-haben-eingeladen.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag20-120-ralf-hat-nur-zwei-oder-drei-leute-eingeladen.mp3",
+      "script": "Ralf hat nur zwei oder drei Leute eingeladen.",
+      "translationVi": "Ralf chỉ mời hai hoặc ba người."
+    },
+    {
+      "filename": "a12-tag20-121-ralf-hatte-am-letzten-wochenende-geburtstag.mp3",
+      "script": "Ralf hatte am letzten Wochenende Geburtstag.",
+      "translationVi": "Sinh nhật của Ralf là cuối tuần trước."
+    },
+    {
+      "filename": "a12-tag20-123-das-open-air-konzert-am-dreissigsten-mai-findet-bei-regen-in-der.mp3",
+      "script": "Das Open-Air-Konzert am dreißigsten Mai findet bei Regen in der Stadthalle statt.",
+      "translationVi": "Nếu trời mưa, buổi hòa nhạc ngoài trời ngày 30 tháng 5 sẽ diễn ra tại hội trường thành phố."
+    },
+    {
+      "filename": "a12-tag20-124-es-gibt-noch-karten-zu-kaufen.mp3",
+      "script": "Es gibt noch Karten zu kaufen!",
+      "translationVi": "Vẫn còn vé để mua!"
+    },
+    {
+      "filename": "a12-tag20-125-sie-moechten-mit-dem-schiff-auf-dem-rhein-fahren.mp3",
+      "script": "Sie möchten mit dem Schiff auf dem Rhein fahren.",
+      "translationVi": "Ông muốn đi tàu thủy trên sông Rhein."
+    },
+    {
+      "filename": "a12-tag20-126-wo-bekommen-sie-informationen.mp3",
+      "script": "Wo bekommen Sie Informationen?",
+      "translationVi": "Ông có thể lấy thông tin ở đâu?"
+    },
+    {
+      "filename": "a12-tag20-127-sie-moechten-deutsch-in-deutschland-lernen.mp3",
+      "script": "Sie möchten Deutsch in Deutschland lernen.",
+      "translationVi": "Ông muốn học tiếng Đức tại Đức."
+    },
+    {
+      "filename": "a12-tag20-128-wo-finden-sie-informationen.mp3",
+      "script": "Wo finden Sie Informationen?",
+      "translationVi": "Ông tìm thông tin ở đâu?"
+    },
+    {
+      "filename": "a12-tag20-129-sie-moechten-ein-zugticket-im-internet-kaufen.mp3",
+      "script": "Sie möchten ein Zugticket im Internet kaufen.",
+      "translationVi": "Ông muốn mua vé tàu trên mạng."
+    },
+    {
+      "filename": "a12-tag20-130-wo-koennen-sie-das.mp3",
+      "script": "Wo können Sie das machen?",
+      "translationVi": "Ông có thể làm việc đó ở đâu?"
+    },
+    {
+      "filename": "a12-tag20-131-sie-moechten-informationen-ueber-den-bodensee.mp3",
+      "script": "Sie möchten Informationen über den Bodensee.",
+      "translationVi": "Ông muốn có thông tin về hồ Bodensee."
+    },
+    {
+      "filename": "a12-tag20-132-wo-finden-sie-das.mp3",
+      "script": "Wo finden Sie das?",
+      "translationVi": "Ông có thể tìm thấy thông tin đó ở đâu?"
+    },
+    {
+      "filename": "a12-tag20-135-zum-deutschlernen-gehen-sie-in-die-beethovenstrasse.mp3",
+      "script": "Zum Deutschlernen gehen Sie in die Beethovenstraße dreiundzwanzig.",
+      "translationVi": "Để học tiếng Đức, ông đến số 23 phố Beethoven."
+    },
+    {
+      "filename": "a12-tag20-136-umgezogen.mp3",
+      "script": "umgezogen",
+      "translationVi": "đã chuyển địa điểm (Partizip II của umziehen – đi với sein)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "bin umgezogen",
+          "filename": "a12-tag20-136-ich-bin-umgezogen.mp3"
+        },
+        {
+          "person": "du",
+          "form": "bist umgezogen",
+          "filename": "a12-tag20-136-du-bist-umgezogen.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "ist umgezogen",
+          "filename": "a12-tag20-136-er-ist-umgezogen.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "sind umgezogen",
+          "filename": "a12-tag20-136-wir-sind-umgezogen.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "seid umgezogen",
+          "filename": "a12-tag20-136-ihr-seid-umgezogen.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "sind umgezogen",
+          "filename": "a12-tag20-136-sie-sind-umgezogen.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a12-tag20-137-das-sprachenzentrum-ist-umgezogen.mp3",
+      "script": "Das Sprachenzentrum ist umgezogen.",
+      "translationVi": "Trung tâm ngoại ngữ đã chuyển địa điểm."
+    },
+    {
+      "filename": "a12-tag20-138-sie-finden-uns-jetzt-in-der-beethovenstrasse-dreiundzwanzig.mp3",
+      "script": "Sie finden uns jetzt in der Beethovenstraße dreiundzwanzig.",
+      "translationVi": "Hiện nay quý vị có thể tìm chúng tôi ở số 23 phố Beethoven."
+    },
+    {
+      "filename": "a12-tag20-139-in-der-sprachschule-koennen-sie-etwas-zu-essen-kaufen.mp3",
+      "script": "In der Sprachschule können Sie etwas zu essen kaufen.",
+      "translationVi": "Ở trường ngoại ngữ ông có thể mua đồ ăn."
+    },
+    {
+      "filename": "a12-tag20-141-sie-koennen-auf-der-post-briefmarken-kaufen.mp3",
+      "script": "Sie können auf der Post Briefmarken kaufen.",
+      "translationVi": "Ông có thể mua tem ở bưu điện."
+    },
+    {
+      "filename": "a12-tag20-142-sie-koennen-hier-zigaretten-rauchen.mp3",
+      "script": "Sie können hier Zigaretten rauchen.",
+      "translationVi": "Ông có thể hút thuốc lá ở đây."
+    },
+    {
+      "filename": "a12-tag20-143-auf-dem-gesamten-bahnhof-ist-das-rauchen-verboten.mp3",
+      "script": "Auf dem gesamten Bahnhof ist das Rauchen verboten.",
+      "translationVi": "Cấm hút thuốc trong toàn bộ khu vực nhà ga."
+    },
+    {
+      "filename": "a12-tag20-144-heute-abend-koennen-sie-in-diesem-restaurant-tanzen.mp3",
+      "script": "Heute Abend können Sie in diesem Restaurant tanzen.",
+      "translationVi": "Tối nay ông có thể khiêu vũ ở nhà hàng này."
+    },
+    {
+      "filename": "a12-tag20-145-von-dreiundzwanzig-uhr-bis-ein-uhr-faehrt-kein-bus.mp3",
+      "script": "Von dreiundzwanzig Uhr bis ein Uhr fährt kein Bus.",
+      "translationVi": "Từ 23 giờ đến 1 giờ không có xe buýt chạy."
+    },
+    {
+      "filename": "a12-tag20-159-das-kulturprogramm.mp3",
+      "script": "das Kulturprogramm",
+      "translationVi": "chương trình văn hóa"
+    },
+    {
+      "filename": "a12-tag20-160-bitte-schicken-sie-mir-informationen-ueber-filme-theater-und.mp3",
+      "script": "Bitte schicken Sie mir Informationen über Filme, Theater und Museen.",
+      "translationVi": "Xin vui lòng gửi cho tôi thông tin về phim, sân khấu và bảo tàng."
+    },
+    {
+      "filename": "a12-tag20-161-koennen-sie-mir-auch-hoteladressen-schicken.mp3",
+      "script": "Können Sie mir auch Hoteladressen schicken?",
+      "translationVi": "Quý vị có thể gửi cho tôi cả địa chỉ khách sạn được không?"
+    }
+  ]
 }
