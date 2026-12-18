@@ -1,3 +1,179 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a12-tag19-01-sehr-geehrte-frau-mueller.mp3",
+      "script": "Sehr geehrte Frau Müller,",
+      "translationVi": "Kính gửi cô Müller,"
+    },
+    {
+      "filename": "a12-tag19-02-sehr-geehrter-herr-mueller.mp3",
+      "script": "Sehr geehrter Herr Müller,",
+      "translationVi": "Kính gửi ông Müller,"
+    },
+    {
+      "filename": "a12-tag19-03-ich-heisse-nguyen.mp3",
+      "script": "Ich heiße Nguyen.",
+      "translationVi": "Tôi tên là Nguyen."
+    },
+    {
+      "filename": "a12-tag19-04-mein-name-ist-sofia-nguyen.mp3",
+      "script": "Mein Name ist Sofia Nguyen.",
+      "translationVi": "Tên tôi là Sofia Nguyen."
+    },
+    {
+      "filename": "a12-tag19-06-ich-besuche-den-deutschkurs-um-neun-uhr.mp3",
+      "script": "Ich besuche den Deutschkurs um neun Uhr.",
+      "translationVi": "Tôi theo học lớp tiếng Đức lúc 9 giờ."
+    },
+    {
+      "filename": "a12-tag19-07-deshalb.mp3",
+      "script": "deshalb",
+      "translationVi": "vì thế"
+    },
+    {
+      "filename": "a12-tag19-08-daher.mp3",
+      "script": "daher",
+      "translationVi": "do đó"
+    },
+    {
+      "filename": "a12-tag19-09-heute-bin-ich-krank-und-deswegen-kann-ich-nicht-zum-deutschkurs.mp3",
+      "script": "Heute bin ich krank und deswegen kann ich nicht zum Deutschkurs gehen.",
+      "translationVi": "Hôm nay em bị ốm nên không thể đến lớp tiếng Đức."
+    },
+    {
+      "filename": "a12-tag19-10-die-lektion.mp3",
+      "script": "die Lektion",
+      "translationVi": "bài học"
+    },
+    {
+      "filename": "a12-tag19-11-ich-weiss-die-lektion-ist-sehr-wichtig-und-ich-moechte-sie-nicht.mp3",
+      "script": "Ich weiß, die Lektion ist sehr wichtig und ich möchte sie nicht verpassen.",
+      "translationVi": "Em biết bài học rất quan trọng và em không muốn bỏ lỡ."
+    },
+    {
+      "filename": "a12-tag19-12-fuer-mich.mp3",
+      "script": "für mich",
+      "translationVi": "cho tôi"
+    },
+    {
+      "filename": "a12-tag19-13-ich-moechte-sie-fragen-koennen-sie-mir-die-hausaufgaben-per-e.mp3",
+      "script": "Ich möchte Sie fragen: Können Sie mir die Hausaufgaben per E-Mail schicken?",
+      "translationVi": "Em muốn hỏi cô có thể gửi bài tập về nhà cho em qua email được không ạ?"
+    },
+    {
+      "filename": "a12-tag19-14-vielen-dank-im-voraus.mp3",
+      "script": "Vielen Dank im Voraus.",
+      "translationVi": "Em xin chân thành cảm ơn cô trước."
+    },
+    {
+      "filename": "a12-tag19-15-danke-im-voraus.mp3",
+      "script": "Danke im Voraus.",
+      "translationVi": "Xin cảm ơn trước."
+    },
+    {
+      "filename": "a12-tag19-16-vielen-dank-fuer-die-einladung.mp3",
+      "script": "Vielen Dank für die Einladung.",
+      "translationVi": "Xin chân thành cảm ơn về lời mời."
+    },
+    {
+      "filename": "a12-tag19-17-die-tuete.mp3",
+      "script": "die Tüte",
+      "translationVi": "túi đựng"
+    },
+    {
+      "filename": "a12-tag19-18-die-plastiktuete.mp3",
+      "script": "die Plastiktüte",
+      "translationVi": "túi ni lông"
+    },
+    {
+      "filename": "a12-tag19-19-die-dose.mp3",
+      "script": "die Dose",
+      "translationVi": "lon, hộp"
+    },
+    {
+      "filename": "a12-tag19-20-die-tasse.mp3",
+      "script": "die Tasse",
+      "translationVi": "tách"
+    },
+    {
+      "filename": "a12-tag19-21-die-flasche.mp3",
+      "script": "die Flasche",
+      "translationVi": "chai"
+    },
+    {
+      "filename": "a12-tag19-22-die-rechnung.mp3",
+      "script": "die Rechnung",
+      "translationVi": "hóa đơn"
+    },
+    {
+      "filename": "a12-tag19-23-der-topf.mp3",
+      "script": "der Topf",
+      "translationVi": "nồi"
+    },
+    {
+      "filename": "a12-tag19-24-die-sonnenbrille.mp3",
+      "script": "die Sonnenbrille",
+      "translationVi": "kính râm"
+    },
+    {
+      "filename": "a12-tag19-25-der-schirm.mp3",
+      "script": "der Schirm",
+      "translationVi": "ô, dù"
+    },
+    {
+      "filename": "a12-tag19-26-die-torte.mp3",
+      "script": "die Torte",
+      "translationVi": "bánh kem"
+    },
+    {
+      "filename": "a12-tag19-27-das-flugzeug.mp3",
+      "script": "das Flugzeug",
+      "translationVi": "máy bay"
+    },
+    {
+      "filename": "a12-tag19-28-der-polizist.mp3",
+      "script": "der Polizist",
+      "translationVi": "cảnh sát nam"
+    },
+    {
+      "filename": "a12-tag19-29-die-hausfrau.mp3",
+      "script": "die Hausfrau",
+      "translationVi": "người phụ nữ nội trợ"
+    },
+    {
+      "filename": "a12-tag19-30-die-suppe.mp3",
+      "script": "die Suppe",
+      "translationVi": "súp"
+    },
+    {
+      "filename": "a12-tag19-31-die-bruehe.mp3",
+      "script": "die Brühe",
+      "translationVi": "nước dùng"
+    },
+    {
+      "filename": "a12-tag19-32-das-gebaeude.mp3",
+      "script": "das Gebäude",
+      "translationVi": "tòa nhà"
+    },
+    {
+      "filename": "a12-tag19-33-die-note.mp3",
+      "script": "die Note",
+      "translationVi": "điểm số"
+    },
+    {
+      "filename": "a12-tag19-34-der-test.mp3",
+      "script": "der Test",
+      "translationVi": "bài kiểm tra"
+    },
+    {
+      "filename": "a12-tag19-35-der-stern.mp3",
+      "script": "der Stern",
+      "translationVi": "ngôi sao"
+    },
+    {
+      "filename": "a12-tag19-36-die-verspaetung.mp3",
+      "script": "die Verspätung",
+      "translationVi": "sự chậm trễ"
+    }
+  ]
 }
