@@ -1,3 +1,238 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a21-tag14-01-uebung-macht-den-meister.mp3",
+      "script": "Übung macht den Meister!",
+      "translationVi": "Luyện tập tạo nên bậc thầy!"
+    },
+    {
+      "filename": "a21-tag14-02-wie-viele-leute-sind-hier-auf-dem-foto-sechs.mp3",
+      "script": "Wie viele Leute sind hier auf dem Foto sechs?",
+      "translationVi": "Có bao nhiêu người ở đây trong bức ảnh số sáu?"
+    },
+    {
+      "filename": "a21-tag14-04-derzeit.mp3",
+      "script": "derzeit",
+      "translationVi": "hiện tại; dạo này"
+    },
+    {
+      "filename": "a21-tag14-05-ich-bewege-mich-zurzeit-nicht-genug.mp3",
+      "script": "Ich bewege mich zurzeit nicht genug.",
+      "translationVi": "Dạo này tôi vận động chưa đủ."
+    },
+    {
+      "filename": "a21-tag14-06-der-club.mp3",
+      "script": "der Club",
+      "translationVi": "câu lạc bộ"
+    },
+    {
+      "filename": "a21-tag14-07-ich-bin-in-einem-latin-dance-club.mp3",
+      "script": "Ich bin in einem Latin-Dance-Club.",
+      "translationVi": "Tôi tham gia một câu lạc bộ khiêu vũ Latin."
+    },
+    {
+      "filename": "a21-tag14-08-ich-interessiere-mich-sehr-fuer-den-tanzsport.mp3",
+      "script": "Ich interessiere mich sehr für den Tanzsport.",
+      "translationVi": "Tôi rất quan tâm đến môn khiêu vũ thể thao."
+    },
+    {
+      "filename": "a21-tag14-09-stattfinden.mp3",
+      "script": "stattfinden",
+      "translationVi": "diễn ra"
+    },
+    {
+      "filename": "a21-tag14-10-wann-findet-denn-das-basketballtraining-statt.mp3",
+      "script": "Wann findet denn das Basketballtraining statt?",
+      "translationVi": "Vậy buổi tập bóng rổ diễn ra khi nào?"
+    },
+    {
+      "filename": "a21-tag14-11-jemandem-etwas-zeigen.mp3",
+      "script": "jemandem etwas zeigen",
+      "translationVi": "chỉ cho ai điều gì (Dativ và Akkusativ)"
+    },
+    {
+      "filename": "a21-tag14-12-komm-ich-zeige-dir-jetzt-mal-den-samba-schritt.mp3",
+      "script": "Komm, ich zeige dir jetzt mal den Samba-Schritt.",
+      "translationVi": "Nào, bây giờ tôi chỉ cho bạn bước nhảy Samba nhé."
+    },
+    {
+      "filename": "a21-tag14-13-tim-fuehlt-sich-nicht-so-gut-weil-er-zu-wenig-sport-macht.mp3",
+      "script": "Tim fühlt sich nicht so gut, weil er zu wenig Sport macht.",
+      "translationVi": "Tim cảm thấy không khỏe lắm vì anh ấy tập thể thao quá ít."
+    },
+    {
+      "filename": "a21-tag14-14-sandra-laedt-tim-in-ihren-latin-dance-club-ein-aber-tim-findet-tanzen-ist-kein-sport.mp3",
+      "script": "Sandra lädt Tim in ihren Latin-Dance-Club ein, aber Tim findet: Tanzen ist kein Sport.",
+      "translationVi": "Sandra mời Tim đến câu lạc bộ khiêu vũ Latin của cô ấy, nhưng Tim cho rằng khiêu vũ không phải là thể thao."
+    },
+    {
+      "filename": "a21-tag14-15-das-sieht-seine-kollegin-anders.mp3",
+      "script": "Das sieht seine Kollegin anders.",
+      "translationVi": "Đồng nghiệp của anh ấy nghĩ khác."
+    },
+    {
+      "filename": "a21-tag14-16-sie-schickt-tim-ein-trainingsvideo.mp3",
+      "script": "Sie schickt Tim ein Trainingsvideo.",
+      "translationVi": "Cô ấy gửi cho Tim một video luyện tập."
+    },
+    {
+      "filename": "a21-tag14-17-tim-probiert-den-tanz-sogar-aus.mp3",
+      "script": "Tim probiert den Tanz sogar aus.",
+      "translationVi": "Tim thậm chí còn thử điệu nhảy đó."
+    },
+    {
+      "filename": "a21-tag14-18-hinfallen.mp3",
+      "script": "hinfallen",
+      "translationVi": "ngã; té",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "falle hin",
+          "filename": "a21-tag14-18-ich-falle-hin.mp3"
+        },
+        {
+          "person": "du",
+          "form": "fällst hin",
+          "filename": "a21-tag14-18-du-faellst-hin.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "fällt hin",
+          "filename": "a21-tag14-18-er-faellt-hin.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "fallen hin",
+          "filename": "a21-tag14-18-wir-fallen-hin.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "fallt hin",
+          "filename": "a21-tag14-18-ihr-fallt-hin.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "fallen hin",
+          "filename": "a21-tag14-18-sie-fallen-hin.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag14-20-auf-tanzen-hat-tim-keine-lust.mp3",
+      "script": "Auf Tanzen hat Tim keine Lust.",
+      "translationVi": "Tim không có hứng thú với khiêu vũ."
+    },
+    {
+      "filename": "a21-tag14-21-er-moechte-lieber-basketball-spielen-und-ruft-bei-einem-sportverein-an.mp3",
+      "script": "Er möchte lieber Basketball spielen und ruft bei einem Sportverein an.",
+      "translationVi": "Anh ấy thích chơi bóng rổ hơn và gọi điện cho một câu lạc bộ thể thao."
+    },
+    {
+      "filename": "a21-tag14-22-gleich-am-abend-kann-er-zum-probetraining-kommen.mp3",
+      "script": "Gleich am Abend kann er zum Probetraining kommen.",
+      "translationVi": "Ngay tối hôm đó anh ấy có thể đến buổi tập thử."
+    },
+    {
+      "filename": "a21-tag14-23-am-naechsten-tag-erzaehlt-tim-sandra-von-dem-training-und-seinen-tanzversuchen-und-lernt-den-samba-schritt-von-sandra.mp3",
+      "script": "Am nächsten Tag erzählt Tim Sandra von dem Training und seinen Tanzversuchen und lernt den Samba-Schritt von Sandra.",
+      "translationVi": "Ngày hôm sau Tim kể cho Sandra về buổi tập và những lần thử nhảy của mình, rồi học bước nhảy Samba từ Sandra."
+    },
+    {
+      "filename": "a21-tag14-24-anziehen.mp3",
+      "script": "anziehen",
+      "translationVi": "mặc quần áo cho ai"
+    },
+    {
+      "filename": "a21-tag14-25-ich-ziehe-die-kinder-an.mp3",
+      "script": "Ich ziehe die Kinder an.",
+      "translationVi": "Tôi đang mặc quần áo cho mấy đứa trẻ."
+    },
+    {
+      "filename": "a21-tag14-26-zurzeit-fuehle-ich-mich-nicht-so-gut.mp3",
+      "script": "Zurzeit fühle ich mich nicht so gut.",
+      "translationVi": "Dạo này tôi cảm thấy không khỏe lắm."
+    },
+    {
+      "filename": "a21-tag14-27-bewegst-du-dich-vielleicht-zu-wenig.mp3",
+      "script": "Bewegst du dich vielleicht zu wenig?",
+      "translationVi": "Có phải bạn vận động quá ít không?"
+    },
+    {
+      "filename": "a21-tag14-28-ich-ernaehre-mich-zurzeit-ziemlich-gesund.mp3",
+      "script": "Ich ernähre mich zurzeit ziemlich gesund.",
+      "translationVi": "Dạo này tôi ăn uống tương đối lành mạnh."
+    },
+    {
+      "filename": "a21-tag14-29-sich-beeilen.mp3",
+      "script": "sich beeilen",
+      "translationVi": "vội; khẩn trương"
+    },
+    {
+      "filename": "a21-tag14-30-wir-muessen-uns-beeilen.mp3",
+      "script": "Wir müssen uns beeilen.",
+      "translationVi": "Chúng ta phải khẩn trương lên."
+    },
+    {
+      "filename": "a21-tag14-31-das-zentrum-macht-bald-zu.mp3",
+      "script": "Das Zentrum macht bald zu.",
+      "translationVi": "Trung tâm sắp đóng cửa."
+    },
+    {
+      "filename": "a21-tag14-32-hingefallen.mp3",
+      "script": "hingefallen",
+      "translationVi": "đã ngã (Partizip II của hinfallen – đi với sein)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "bin hingefallen",
+          "filename": "a21-tag14-32-ich-bin-hingefallen.mp3"
+        },
+        {
+          "person": "du",
+          "form": "bist hingefallen",
+          "filename": "a21-tag14-32-du-bist-hingefallen.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "ist hingefallen",
+          "filename": "a21-tag14-32-er-ist-hingefallen.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "sind hingefallen",
+          "filename": "a21-tag14-32-wir-sind-hingefallen.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "seid hingefallen",
+          "filename": "a21-tag14-32-ihr-seid-hingefallen.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "sind hingefallen",
+          "filename": "a21-tag14-32-sie-sind-hingefallen.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag14-33-ich-bin-hingefallen.mp3",
+      "script": "Ich bin hingefallen.",
+      "translationVi": "Tôi bị ngã."
+    },
+    {
+      "filename": "a21-tag14-34-der-boden-ist-rutschig.mp3",
+      "script": "Der Boden ist rutschig.",
+      "translationVi": "Sàn nhà trơn."
+    },
+    {
+      "filename": "a21-tag14-35-sich-verabreden-mit.mp3",
+      "script": "sich verabreden mit",
+      "translationVi": "hẹn gặp ai (Dativ)"
+    },
+    {
+      "filename": "a21-tag14-36-moechtest-du-dich-mit-martin-verabreden.mp3",
+      "script": "Möchtest du dich mit Martin verabreden?",
+      "translationVi": "Con muốn hẹn gặp Martin không?"
+    }
+  ]
 }
