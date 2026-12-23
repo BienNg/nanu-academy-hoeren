@@ -1,3 +1,430 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a21-tag12-01-die-abfahrt.mp3",
+      "script": "die Abfahrt",
+      "translationVi": "sự khởi hành"
+    },
+    {
+      "filename": "a21-tag12-02-der-umstieg.mp3",
+      "script": "der Umstieg",
+      "translationVi": "việc chuyển tàu"
+    },
+    {
+      "filename": "a21-tag12-03-sie-muessen-von-stuttgart-nach-muenchen-fahren-und-am-bahnhof-frankfurt-umsteigen.mp3",
+      "script": "Sie müssen von Stuttgart nach München fahren und am Bahnhof Frankfurt umsteigen.",
+      "translationVi": "Ngài phải đi từ Stuttgart đến München và chuyển tàu ở ga Frankfurt."
+    },
+    {
+      "filename": "a21-tag12-04-der-anschluss.mp3",
+      "script": "der Anschluss",
+      "translationVi": "chuyến nối"
+    },
+    {
+      "filename": "a21-tag12-05-der-anschlusszug.mp3",
+      "script": "der Anschlusszug",
+      "translationVi": "chuyến tàu nối tiếp"
+    },
+    {
+      "filename": "a21-tag12-06-verpasst.mp3",
+      "script": "verpasst",
+      "translationVi": "đã bỏ lỡ (Partizip II của verpassen – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe verpasst",
+          "filename": "a21-tag12-06-ich-habe-verpasst.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast verpasst",
+          "filename": "a21-tag12-06-du-hast-verpasst.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat verpasst",
+          "filename": "a21-tag12-06-er-hat-verpasst.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben verpasst",
+          "filename": "a21-tag12-06-wir-haben-verpasst.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt verpasst",
+          "filename": "a21-tag12-06-ihr-habt-verpasst.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben verpasst",
+          "filename": "a21-tag12-06-sie-haben-verpasst.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag12-07-aber-ihr-zug-von-stuttgart-nach-frankfurt-hatte-verspaetung-deshalb-haben-sie-den-anschlusszug-nach-muenchen-verpasst.mp3",
+      "script": "Aber Ihr Zug von Stuttgart nach Frankfurt hatte Verspätung, deshalb haben Sie den Anschlusszug nach München verpasst.",
+      "translationVi": "Nhưng chuyến tàu từ Stuttgart đến Frankfurt của ngài bị trễ nên ngài đã lỡ chuyến tàu nối đến München."
+    },
+    {
+      "filename": "a21-tag12-08-die-abfahrtszeit.mp3",
+      "script": "die Abfahrtszeit",
+      "translationVi": "giờ khởi hành"
+    },
+    {
+      "filename": "a21-tag12-09-zusaetzlich.mp3",
+      "script": "zusätzlich",
+      "translationVi": "thêm; bổ sung"
+    },
+    {
+      "filename": "a21-tag12-10-sie-fragen-nach-der-abfahrtszeit-fuer-den-naechsten-zug-und-den-zusaetzlichen-kosten.mp3",
+      "script": "Sie fragen nach der Abfahrtszeit für den nächsten Zug und den zusätzlichen Kosten.",
+      "translationVi": "Ngài hỏi giờ khởi hành của chuyến tàu tiếp theo và chi phí phát sinh."
+    },
+    {
+      "filename": "a21-tag12-11-verspaetet.mp3",
+      "script": "verspätet",
+      "translationVi": "đã bị trễ (Partizip II của verspäten (phản thân) – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe mich verspätet",
+          "filename": "a21-tag12-11-ich-habe-mich-verspaetet.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast dich verspätet",
+          "filename": "a21-tag12-11-du-hast-dich-verspaetet.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat sich verspätet",
+          "filename": "a21-tag12-11-er-hat-sich-verspaetet.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben uns verspätet",
+          "filename": "a21-tag12-11-wir-haben-uns-verspaetet.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt euch verspätet",
+          "filename": "a21-tag12-11-ihr-habt-euch-verspaetet.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben sich verspätet",
+          "filename": "a21-tag12-11-sie-haben-sich-verspaetet.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag12-12-entschuldigen-sie-aber-mein-zug-hat-sich-verspaetet-und-ich-habe-meinen-anschlusszug-verpasst.mp3",
+      "script": "Entschuldigen Sie, aber mein Zug hat sich verspätet, und ich habe meinen Anschlusszug verpasst.",
+      "translationVi": "Xin lỗi, nhưng chuyến tàu của tôi bị trễ và tôi đã lỡ chuyến tàu nối tiếp."
+    },
+    {
+      "filename": "a21-tag12-13-es-tut-mir-sehr-leid.mp3",
+      "script": "Es tut mir sehr leid.",
+      "translationVi": "Tôi rất lấy làm tiếc."
+    },
+    {
+      "filename": "a21-tag12-14-welchen-anschlusszug-haben-sie-verpasst.mp3",
+      "script": "Welchen Anschlusszug haben Sie verpasst?",
+      "translationVi": "Ngài đã lỡ chuyến tàu nối nào?"
+    },
+    {
+      "filename": "a21-tag12-15-rechtzeitig.mp3",
+      "script": "rechtzeitig",
+      "translationVi": "kịp lúc"
+    },
+    {
+      "filename": "a21-tag12-16-ich-muss-den-zug-nach-muenchen-nehmen-aber-ich-denke-ich-werde-ihn-nicht-mehr-rechtzeitig-erreichen-weil-der-zug-aus-stuttgart-spaet-angekommen-ist.mp3",
+      "script": "Ich muss den Zug nach München nehmen, aber ich denke, ich werde ihn nicht mehr rechtzeitig erreichen, weil der Zug aus Stuttgart spät angekommen ist.",
+      "translationVi": "Tôi phải bắt chuyến tàu đến München, nhưng tôi nghĩ mình sẽ không kịp nữa vì tàu từ Stuttgart đã đến trễ."
+    },
+    {
+      "filename": "a21-tag12-17-das-ist-aergerlich.mp3",
+      "script": "Das ist ärgerlich.",
+      "translationVi": "Thật bực mình."
+    },
+    {
+      "filename": "a21-tag12-18-alternativ.mp3",
+      "script": "alternativ",
+      "translationVi": "thay thế"
+    },
+    {
+      "filename": "a21-tag12-19-die-verbindung.mp3",
+      "script": "die Verbindung",
+      "translationVi": "tuyến kết nối"
+    },
+    {
+      "filename": "a21-tag12-20-pruefen.mp3",
+      "script": "prüfen",
+      "translationVi": "kiểm tra"
+    },
+    {
+      "filename": "a21-tag12-21-lassen-sie-mich-pruefen-ob-es-alternative-verbindungen-gibt.mp3",
+      "script": "Lassen Sie mich prüfen, ob es alternative Verbindungen gibt.",
+      "translationVi": "Hãy để tôi kiểm tra xem có tuyến kết nối thay thế nào không."
+    },
+    {
+      "filename": "a21-tag12-23-die-moeglichkeit.mp3",
+      "script": "die Möglichkeit",
+      "translationVi": "khả năng; cơ hội"
+    },
+    {
+      "filename": "a21-tag12-24-unbedingt.mp3",
+      "script": "unbedingt",
+      "translationVi": "nhất định"
+    },
+    {
+      "filename": "a21-tag12-25-ich-hoffe-es-gibt-noch-eine-moeglichkeit-weil-ich-unbedingt-um-sechzehn-uhr-in-muenchen-ankommen-muss.mp3",
+      "script": "Ich hoffe, es gibt noch eine Möglichkeit, weil ich unbedingt um sechzehn Uhr in München ankommen muss.",
+      "translationVi": "Tôi hy vọng vẫn còn một khả năng khác, vì tôi nhất định phải đến München lúc mười sáu giờ."
+    },
+    {
+      "filename": "a21-tag12-26-der-naechste-zug-nach-muenchen-faehrt-in-zwei-stunden-ab.mp3",
+      "script": "Der nächste Zug nach München fährt in zwei Stunden ab.",
+      "translationVi": "Chuyến tàu tiếp theo đến München sẽ khởi hành trong hai giờ."
+    },
+    {
+      "filename": "a21-tag12-27-warten-auf-etwas.mp3",
+      "script": "warten auf etwas",
+      "translationVi": "chờ đợi điều gì"
+    },
+    {
+      "filename": "a21-tag12-28-moechten-sie-auf-diesen-zug-warten.mp3",
+      "script": "Möchten Sie auf diesen Zug warten?",
+      "translationVi": "Ngài có muốn chờ chuyến tàu này không?"
+    },
+    {
+      "filename": "a21-tag12-29-ja-das-waere-gut.mp3",
+      "script": "Ja, das wäre gut.",
+      "translationVi": "Vâng, như vậy thì tốt."
+    },
+    {
+      "filename": "a21-tag12-30-bereits.mp3",
+      "script": "bereits",
+      "translationVi": "đã; rồi"
+    },
+    {
+      "filename": "a21-tag12-31-bezahlt.mp3",
+      "script": "bezahlt",
+      "translationVi": "đã thanh toán (Partizip II của bezahlen – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe bezahlt",
+          "filename": "a21-tag12-31-ich-habe-bezahlt.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast bezahlt",
+          "filename": "a21-tag12-31-du-hast-bezahlt.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat bezahlt",
+          "filename": "a21-tag12-31-er-hat-bezahlt.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben bezahlt",
+          "filename": "a21-tag12-31-wir-haben-bezahlt.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt bezahlt",
+          "filename": "a21-tag12-31-ihr-habt-bezahlt.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben bezahlt",
+          "filename": "a21-tag12-31-sie-haben-bezahlt.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag12-32-aber-ich-habe-bereits-fuer-den-letzten-zug-bezahlt.mp3",
+      "script": "Aber ich habe bereits für den letzten Zug bezahlt.",
+      "translationVi": "Nhưng tôi đã trả tiền cho chuyến tàu trước đó rồi."
+    },
+    {
+      "filename": "a21-tag12-33-die-rueckerstattung.mp3",
+      "script": "die Rückerstattung",
+      "translationVi": "tiền hoàn trả; việc hoàn tiền"
+    },
+    {
+      "filename": "a21-tag12-34-kann-ich-eine-rueckerstattung-bekommen.mp3",
+      "script": "Kann ich eine Rückerstattung bekommen?",
+      "translationVi": "Tôi có thể được hoàn tiền không?"
+    },
+    {
+      "filename": "a21-tag12-35-checken.mp3",
+      "script": "checken",
+      "translationVi": "kiểm tra"
+    },
+    {
+      "filename": "a21-tag12-36-nachschauen.mp3",
+      "script": "nachschauen",
+      "translationVi": "xem lại; kiểm tra"
+    },
+    {
+      "filename": "a21-tag12-37-ich-werde-das-fuer-sie-ueberpruefen.mp3",
+      "script": "Ich werde das für Sie überprüfen.",
+      "translationVi": "Tôi sẽ kiểm tra việc đó cho ngài."
+    },
+    {
+      "filename": "a21-tag12-38-haben-sie-ihre-fahrkarte-dabei.mp3",
+      "script": "Haben Sie Ihre Fahrkarte dabei?",
+      "translationVi": "Ngài có mang vé tàu theo không?"
+    },
+    {
+      "filename": "a21-tag12-39-ja-hier-ist-meine-fahrkarte.mp3",
+      "script": "Ja, hier ist meine Fahrkarte.",
+      "translationVi": "Vâng, đây là vé tàu của tôi."
+    },
+    {
+      "filename": "a21-tag12-40-moeglich.mp3",
+      "script": "möglich",
+      "translationVi": "có thể; khả thi"
+    },
+    {
+      "filename": "a21-tag12-42-ich-werde-pruefen-ob-eine-rueckerstattung-moeglich-ist.mp3",
+      "script": "Ich werde prüfen, ob eine Rückerstattung möglich ist.",
+      "translationVi": "Tôi sẽ kiểm tra xem có thể hoàn tiền không."
+    },
+    {
+      "filename": "a21-tag12-43-einen-moment-bitte.mp3",
+      "script": "Einen Moment, bitte!",
+      "translationVi": "Xin chờ một chút!"
+    },
+    {
+      "filename": "a21-tag12-44-warten-sie-einen-moment.mp3",
+      "script": "Warten Sie einen Moment!",
+      "translationVi": "Ngài vui lòng chờ một chút!"
+    },
+    {
+      "filename": "a21-tag12-45-warten-sie-kurz.mp3",
+      "script": "Warten Sie kurz!",
+      "translationVi": "Ngài chờ một lát nhé!"
+    },
+    {
+      "filename": "a21-tag12-46-bitte-haben-sie-einen-moment-geduld.mp3",
+      "script": "Bitte haben Sie einen Moment Geduld.",
+      "translationVi": "Xin ngài kiên nhẫn chờ một lát."
+    },
+    {
+      "filename": "a21-tag12-47-ich-hoffe-wirklich-dass-ich-mein-geld-zurueckbekommen-kann.mp3",
+      "script": "Ich hoffe wirklich, dass ich mein Geld zurückbekommen kann.",
+      "translationVi": "Tôi thực sự hy vọng có thể nhận lại tiền."
+    },
+    {
+      "filename": "a21-tag12-48-entschuldigen-sie-die-unannehmlichkeiten.mp3",
+      "script": "Entschuldigen Sie die Unannehmlichkeiten.",
+      "translationVi": "Xin lỗi vì những bất tiện này."
+    },
+    {
+      "filename": "a21-tag12-49-scheinen.mp3",
+      "script": "scheinen",
+      "translationVi": "có vẻ như"
+    },
+    {
+      "filename": "a21-tag12-50-es-scheint-dass-eine-rueckerstattung-nicht-moeglich-ist.mp3",
+      "script": "Es scheint, dass eine Rückerstattung nicht möglich ist.",
+      "translationVi": "Có vẻ như không thể hoàn tiền."
+    },
+    {
+      "filename": "a21-tag12-51-aber-sie-duerfen-mit-dem-naechsten-zug-nach-muenchen-kostenlos-fahren.mp3",
+      "script": "Aber Sie dürfen mit dem nächsten Zug nach München kostenlos fahren.",
+      "translationVi": "Nhưng ngài được phép đi chuyến tàu tiếp theo đến München miễn phí."
+    },
+    {
+      "filename": "a21-tag12-52-der-zugbegleiter.mp3",
+      "script": "der Zugbegleiter",
+      "translationVi": "nhân viên soát vé tàu"
+    },
+    {
+      "filename": "a21-tag12-53-das-ist-in-ordnung-vielen-dank.mp3",
+      "script": "Das ist in Ordnung, vielen Dank.",
+      "translationVi": "Được rồi, xin cảm ơn rất nhiều."
+    },
+    {
+      "filename": "a21-tag12-54-was-sollte-ich-dem-zugbegleiter-sagen-damit-er-weiss-dass-ich-kostenlos-fahren-darf.mp3",
+      "script": "Was sollte ich dem Zugbegleiter sagen, damit er weiß, dass ich kostenlos fahren darf?",
+      "translationVi": "Tôi nên nói gì với nhân viên soát vé để anh ấy biết tôi được đi miễn phí?"
+    },
+    {
+      "filename": "a21-tag12-55-sie-muessen-nur-erklaeren-dass-sie-den-letzten-anschlusszug-verpasst-haben.mp3",
+      "script": "Sie müssen nur erklären, dass Sie den letzten Anschlusszug verpasst haben.",
+      "translationVi": "Ngài chỉ cần giải thích rằng ngài đã lỡ chuyến tàu nối trước đó."
+    },
+    {
+      "filename": "a21-tag12-56-koennen-sie-mir-einfach-eine-neue-karte-ausdrucken.mp3",
+      "script": "Können Sie mir einfach eine neue Karte ausdrucken?",
+      "translationVi": "Ngài có thể in cho tôi một vé mới không?"
+    },
+    {
+      "filename": "a21-tag12-57-damit-ich-es-nicht-erklaeren-muss-weil-mein-deutsch-nicht-so-gut-ist.mp3",
+      "script": "Damit ich es nicht erklären muss, weil mein Deutsch nicht so gut ist.",
+      "translationVi": "Để tôi không phải giải thích, vì tiếng Đức của tôi không tốt lắm."
+    },
+    {
+      "filename": "a21-tag12-58-ich-habe-angst-dass-der-zugbegleiter-mich-nicht-verstehen-wird.mp3",
+      "script": "Ich habe Angst, dass der Zugbegleiter mich nicht verstehen wird.",
+      "translationVi": "Tôi sợ nhân viên soát vé sẽ không hiểu tôi."
+    },
+    {
+      "filename": "a21-tag12-59-es-geht-leider-nicht-das-duerfen-wir-nicht-machen.mp3",
+      "script": "Es geht leider nicht, das dürfen wir nicht machen.",
+      "translationVi": "Rất tiếc là không thể, chúng tôi không được phép làm việc đó."
+    },
+    {
+      "filename": "a21-tag12-60-aber-sie-sollten-keine-angst-haben.mp3",
+      "script": "Aber Sie sollten keine Angst haben.",
+      "translationVi": "Nhưng ngài không nên lo sợ."
+    },
+    {
+      "filename": "a21-tag12-61-das-wissen-die-zugbegleiter-bereits.mp3",
+      "script": "Das wissen die Zugbegleiter bereits.",
+      "translationVi": "Các nhân viên soát vé đã biết điều đó rồi."
+    },
+    {
+      "filename": "a21-tag12-62-alles-klar.mp3",
+      "script": "Alles klar.",
+      "translationVi": "Tôi hiểu rồi."
+    },
+    {
+      "filename": "a21-tag12-63-nochmals-vielen-dank-fuer-ihre-hilfe.mp3",
+      "script": "Nochmals vielen Dank für Ihre Hilfe.",
+      "translationVi": "Một lần nữa cảm ơn ngài rất nhiều vì đã giúp đỡ."
+    },
+    {
+      "filename": "a21-tag12-64-ich-hoffe-der-naechste-zug-hat-keine-verspaetung.mp3",
+      "script": "Ich hoffe, der nächste Zug hat keine Verspätung.",
+      "translationVi": "Tôi hy vọng chuyến tàu tiếp theo không bị trễ."
+    },
+    {
+      "filename": "a21-tag12-65-das-hoffen-wir-auch.mp3",
+      "script": "Das hoffen wir auch.",
+      "translationVi": "Chúng tôi cũng hy vọng vậy."
+    },
+    {
+      "filename": "a21-tag12-66-reibungslos.mp3",
+      "script": "reibungslos",
+      "translationVi": "suôn sẻ"
+    },
+    {
+      "filename": "a21-tag12-67-ich-hoffe-es-verlaeuft-ab-jetzt-reibungslos.mp3",
+      "script": "Ich hoffe, es verläuft ab jetzt reibungslos.",
+      "translationVi": "Tôi hy vọng từ giờ trở đi mọi việc sẽ diễn ra suôn sẻ."
+    },
+    {
+      "filename": "a21-tag12-68-wir-wuenschen-ihnen-eine-angenehme-reise.mp3",
+      "script": "Wir wünschen Ihnen eine angenehme Reise.",
+      "translationVi": "Chúc ngài một chuyến đi vui vẻ."
+    }
+  ]
 }

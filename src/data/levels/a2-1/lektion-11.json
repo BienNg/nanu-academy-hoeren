@@ -1,3 +1,510 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a21-tag11-01-die-arbeitswelt.mp3",
+      "script": "die Arbeitswelt",
+      "translationVi": "thế giới nghề nghiệp"
+    },
+    {
+      "filename": "a21-tag11-02-die-berufswelt.mp3",
+      "script": "die Berufswelt",
+      "translationVi": "thế giới nghề nghiệp"
+    },
+    {
+      "filename": "a21-tag11-03-glueck-muss-der-mensch-haben.mp3",
+      "script": "Glück muss der Mensch haben!",
+      "translationVi": "Con người phải có may mắn!"
+    },
+    {
+      "filename": "a21-tag11-04-wo-arbeitet-tim.mp3",
+      "script": "Wo arbeitet Tim?",
+      "translationVi": "Tim làm việc ở đâu?"
+    },
+    {
+      "filename": "a21-tag11-05-ich-denke-er-arbeitet-in-einem-hotel.mp3",
+      "script": "Ich denke, er arbeitet in einem Hotel.",
+      "translationVi": "Tôi nghĩ anh ấy làm việc ở một khách sạn."
+    },
+    {
+      "filename": "a21-tag11-06-die-reservierung.mp3",
+      "script": "die Reservierung",
+      "translationVi": "sự đặt trước"
+    },
+    {
+      "filename": "a21-tag11-07-die-ankunft.mp3",
+      "script": "die Ankunft",
+      "translationVi": "sự đến nơi"
+    },
+    {
+      "filename": "a21-tag11-08-die-bestaetigung.mp3",
+      "script": "die Bestätigung",
+      "translationVi": "sự xác nhận; giấy xác nhận"
+    },
+    {
+      "filename": "a21-tag11-09-ueberwiesen.mp3",
+      "script": "überwiesen",
+      "translationVi": "đã chuyển khoản (Partizip II của überweisen – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe überwiesen",
+          "filename": "a21-tag11-09-ich-habe-ueberwiesen.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast überwiesen",
+          "filename": "a21-tag11-09-du-hast-ueberwiesen.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat überwiesen",
+          "filename": "a21-tag11-09-er-hat-ueberwiesen.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben überwiesen",
+          "filename": "a21-tag11-09-wir-haben-ueberwiesen.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt überwiesen",
+          "filename": "a21-tag11-09-ihr-habt-ueberwiesen.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben überwiesen",
+          "filename": "a21-tag11-09-sie-haben-ueberwiesen.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag11-10-nachdem-ihr-geld-ueberwiesen-habt-moechtet-ihr-eine-bestaetigung-bekommen.mp3",
+      "script": "Nachdem ihr Geld überwiesen habt, möchtet ihr eine Bestätigung bekommen.",
+      "translationVi": "Sau khi chuyển tiền, các bạn muốn nhận được giấy xác nhận."
+    },
+    {
+      "filename": "a21-tag11-11-bestaetigen.mp3",
+      "script": "bestätigen",
+      "translationVi": "xác nhận"
+    },
+    {
+      "filename": "a21-tag11-12-an-der-rezeption.mp3",
+      "script": "an der Rezeption",
+      "translationVi": "ở quầy lễ tân"
+    },
+    {
+      "filename": "a21-tag11-13-abreisen.mp3",
+      "script": "abreisen",
+      "translationVi": "rời đi; khởi hành"
+    },
+    {
+      "filename": "a21-tag11-14-die-abreise.mp3",
+      "script": "die Abreise",
+      "translationVi": "việc rời đi; khởi hành"
+    },
+    {
+      "filename": "a21-tag11-15-abgeben.mp3",
+      "script": "abgeben",
+      "translationVi": "giao nộp",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "gebe ab",
+          "filename": "a21-tag11-15-ich-gebe-ab.mp3"
+        },
+        {
+          "person": "du",
+          "form": "gibst ab",
+          "filename": "a21-tag11-15-du-gibst-ab.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "gibt ab",
+          "filename": "a21-tag11-15-er-gibt-ab.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "geben ab",
+          "filename": "a21-tag11-15-wir-geben-ab.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "gebt ab",
+          "filename": "a21-tag11-15-ihr-gebt-ab.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "geben ab",
+          "filename": "a21-tag11-15-sie-geben-ab.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag11-16-notieren.mp3",
+      "script": "notieren",
+      "translationVi": "ghi lại"
+    },
+    {
+      "filename": "a21-tag11-17-aufschreiben.mp3",
+      "script": "aufschreiben",
+      "translationVi": "ghi lại"
+    },
+    {
+      "filename": "a21-tag11-18-per.mp3",
+      "script": "per",
+      "translationVi": "qua; bằng"
+    },
+    {
+      "filename": "a21-tag11-19-per-telefon.mp3",
+      "script": "per Telefon",
+      "translationVi": "qua điện thoại"
+    },
+    {
+      "filename": "a21-tag11-20-per-e-mail.mp3",
+      "script": "per E-Mail",
+      "translationVi": "qua email"
+    },
+    {
+      "filename": "a21-tag11-21-die-zimmerreservierung.mp3",
+      "script": "die Zimmerreservierung",
+      "translationVi": "việc đặt phòng"
+    },
+    {
+      "filename": "a21-tag11-22-zuerst-reserviert-man-per-telefon-e-mail-oder-online-ein-zimmer.mp3",
+      "script": "Zuerst reserviert man per Telefon, E-Mail oder online ein Zimmer.",
+      "translationVi": "Trước tiên, người ta đặt phòng qua điện thoại, email hoặc trực tuyến."
+    },
+    {
+      "filename": "a21-tag11-23-die-reservierungsbestaetigung.mp3",
+      "script": "die Reservierungsbestätigung",
+      "translationVi": "giấy xác nhận đặt phòng"
+    },
+    {
+      "filename": "a21-tag11-24-das-hotel-notiert-die-reservierung-und-schickt-eine-reservierungsbestaetigung.mp3",
+      "script": "Das Hotel notiert die Reservierung und schickt eine Reservierungsbestätigung.",
+      "translationVi": "Khách sạn ghi lại thông tin đặt phòng và gửi giấy xác nhận đặt phòng."
+    },
+    {
+      "filename": "a21-tag11-25-bei-der-ankunft-zeigt-man-die-reservierungsbestaetigung-an-der-rezeption.mp3",
+      "script": "Bei der Ankunft zeigt man die Reservierungsbestätigung an der Rezeption.",
+      "translationVi": "Khi đến, người ta trình giấy xác nhận đặt phòng tại quầy lễ tân."
+    },
+    {
+      "filename": "a21-tag11-26-der-zimmerschluessel.mp3",
+      "script": "der Zimmerschlüssel",
+      "translationVi": "chìa khóa phòng"
+    },
+    {
+      "filename": "a21-tag11-27-bei-der-abreise-gibt-man-den-zimmerschluessel-an-der-rezeption-ab-und-bezahlt-die-rechnung.mp3",
+      "script": "Bei der Abreise gibt man den Zimmerschlüssel an der Rezeption ab und bezahlt die Rechnung.",
+      "translationVi": "Khi rời đi, người ta nộp chìa khóa phòng ở quầy lễ tân và thanh toán hóa đơn."
+    },
+    {
+      "filename": "a21-tag11-28-karla-ist-die-chefin-von-tim.mp3",
+      "script": "Karla ist die Chefin von Tim.",
+      "translationVi": "Karla là sếp của Tim."
+    },
+    {
+      "filename": "a21-tag11-29-sandra-ist-eine-kollegin-von-tim.mp3",
+      "script": "Sandra ist eine Kollegin von Tim.",
+      "translationVi": "Sandra là đồng nghiệp của Tim."
+    },
+    {
+      "filename": "a21-tag11-30-reisen.mp3",
+      "script": "reisen",
+      "translationVi": "đi du lịch"
+    },
+    {
+      "filename": "a21-tag11-31-frau-bronkhorst-muss-frueher-abreisen-und-kann-nicht-bleiben.mp3",
+      "script": "Frau Bronkhorst muss früher abreisen und kann nicht bleiben.",
+      "translationVi": "Bà Bronkhorst phải rời đi sớm hơn và không thể ở lại."
+    },
+    {
+      "filename": "a21-tag11-32-ein-schwieriger-gast.mp3",
+      "script": "ein schwieriger Gast",
+      "translationVi": "một vị khách khó tính"
+    },
+    {
+      "filename": "a21-tag11-33-herr-krassnick-ist-ein-schwieriger-gast-und-braucht-ein-hotelzimmer.mp3",
+      "script": "Herr Krassnick ist ein schwieriger Gast und braucht ein Hotelzimmer.",
+      "translationVi": "Ông Krassnick là một vị khách khó tính và cần một phòng khách sạn."
+    },
+    {
+      "filename": "a21-tag11-34-die-besprechung.mp3",
+      "script": "die Besprechung",
+      "translationVi": "cuộc họp"
+    },
+    {
+      "filename": "a21-tag11-35-das-meeting.mp3",
+      "script": "das Meeting",
+      "translationVi": "cuộc họp"
+    },
+    {
+      "filename": "a21-tag11-36-karla-hat-eine-besprechung.mp3",
+      "script": "Karla hat eine Besprechung.",
+      "translationVi": "Karla có một cuộc họp."
+    },
+    {
+      "filename": "a21-tag11-37-besprechen.mp3",
+      "script": "besprechen",
+      "translationVi": "bàn bạc",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "bespreche",
+          "filename": "a21-tag11-37-ich-bespreche.mp3"
+        },
+        {
+          "person": "du",
+          "form": "besprichst",
+          "filename": "a21-tag11-37-du-besprichst.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "bespricht",
+          "filename": "a21-tag11-37-er-bespricht.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "besprechen",
+          "filename": "a21-tag11-37-wir-besprechen.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "besprecht",
+          "filename": "a21-tag11-37-ihr-besprecht.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "besprechen",
+          "filename": "a21-tag11-37-sie-besprechen.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag11-38-der-notfall.mp3",
+      "script": "der Notfall",
+      "translationVi": "trường hợp khẩn cấp"
+    },
+    {
+      "filename": "a21-tag11-39-sandra-und-tim-sollen-sie-nur-im-notfall-anrufen.mp3",
+      "script": "Sandra und Tim sollen sie nur im Notfall anrufen.",
+      "translationVi": "Sandra và Tim chỉ nên gọi cho cô ấy trong trường hợp khẩn cấp."
+    },
+    {
+      "filename": "a21-tag11-40-herr-krassnick-moechte-die-chefin-sprechen-weil-er-kein-zimmer-bekommen-kann.mp3",
+      "script": "Herr Krassnick möchte die Chefin sprechen, weil er kein Zimmer bekommen kann.",
+      "translationVi": "Ông Krassnick muốn nói chuyện với sếp nữ vì ông ấy không thể có được phòng."
+    },
+    {
+      "filename": "a21-tag11-41-aber-tim-merkt-das-ist-ein-test.mp3",
+      "script": "Aber Tim merkt: Das ist ein Test.",
+      "translationVi": "Nhưng Tim nhận ra: Đây là một bài kiểm tra."
+    },
+    {
+      "filename": "a21-tag11-42-herr-krassnick-ist-kein-gast.mp3",
+      "script": "Herr Krassnick ist kein Gast.",
+      "translationVi": "Ông Krassnick không phải là khách."
+    },
+    {
+      "filename": "a21-tag11-43-testen.mp3",
+      "script": "testen",
+      "translationVi": "thử; kiểm tra"
+    },
+    {
+      "filename": "a21-tag11-44-naemlich.mp3",
+      "script": "nämlich",
+      "translationVi": "bởi vì; cụ thể là"
+    },
+    {
+      "filename": "a21-tag11-45-das-gepaeck.mp3",
+      "script": "das Gepäck",
+      "translationVi": "hành lý"
+    },
+    {
+      "filename": "a21-tag11-46-dabei.mp3",
+      "script": "dabei",
+      "translationVi": "mang theo; bên mình"
+    },
+    {
+      "filename": "a21-tag11-47-er-hat-naemlich-kein-gepaeck-dabei.mp3",
+      "script": "Er hat nämlich kein Gepäck dabei.",
+      "translationVi": "Bởi vì ông ấy không mang theo hành lý."
+    },
+    {
+      "filename": "a21-tag11-50-freundlich-und-klug.mp3",
+      "script": "freundlich und klug",
+      "translationVi": "thân thiện và thông minh"
+    },
+    {
+      "filename": "a21-tag11-52-er-hat-alles-richtig-gemacht.mp3",
+      "script": "Er hat alles richtig gemacht.",
+      "translationVi": "Anh ấy đã làm mọi thứ đúng."
+    },
+    {
+      "filename": "a21-tag11-53-er-soll-im-naechsten-jahr-der-chef-von-der-rezeption-werden.mp3",
+      "script": "Er soll im nächsten Jahr der Chef von der Rezeption werden.",
+      "translationVi": "Năm sau anh ấy sẽ trở thành trưởng bộ phận lễ tân."
+    },
+    {
+      "filename": "a21-tag11-54-war-jemand-von-euch-in-paris.mp3",
+      "script": "War jemand von euch in Paris?",
+      "translationVi": "Có ai trong các bạn từng đến Paris chưa?"
+    },
+    {
+      "filename": "a21-tag11-55-wie-war-das.mp3",
+      "script": "Wie war das?",
+      "translationVi": "Chuyến đi thế nào?"
+    },
+    {
+      "filename": "a21-tag11-56-das-wetter.mp3",
+      "script": "das Wetter",
+      "translationVi": "thời tiết"
+    },
+    {
+      "filename": "a21-tag11-57-die-sehenswuerdigkeit.mp3",
+      "script": "die Sehenswürdigkeit",
+      "translationVi": "địa điểm tham quan"
+    },
+    {
+      "filename": "a21-tag11-58-ich-moechte-einen-urlaub-in-paris-machen.mp3",
+      "script": "Ich möchte einen Urlaub in Paris machen.",
+      "translationVi": "Tôi muốn đi nghỉ ở Paris."
+    },
+    {
+      "filename": "a21-tag11-59-was-muss-ich-zuerst-buchen.mp3",
+      "script": "Was muss ich zuerst buchen?",
+      "translationVi": "Tôi phải đặt gì trước?"
+    },
+    {
+      "filename": "a21-tag11-60-das-visum.mp3",
+      "script": "das Visum",
+      "translationVi": "thị thực"
+    },
+    {
+      "filename": "a21-tag11-61-die-gute-laune.mp3",
+      "script": "die gute Laune",
+      "translationVi": "tâm trạng vui vẻ"
+    },
+    {
+      "filename": "a21-tag11-62-das-geld.mp3",
+      "script": "das Geld",
+      "translationVi": "tiền"
+    },
+    {
+      "filename": "a21-tag11-63-der-koffer.mp3",
+      "script": "der Koffer",
+      "translationVi": "va li"
+    },
+    {
+      "filename": "a21-tag11-64-die-kleidung.mp3",
+      "script": "die Kleidung",
+      "translationVi": "quần áo"
+    },
+    {
+      "filename": "a21-tag11-65-wie-planst-du-normalerweise-deine-reisen-und-was-ist-dir-dabei-wichtig.mp3",
+      "script": "Wie planst du normalerweise deine Reisen und was ist dir dabei wichtig?",
+      "translationVi": "Bạn thường lên kế hoạch cho chuyến đi thế nào và điều gì quan trọng với bạn?"
+    },
+    {
+      "filename": "a21-tag11-66-genau.mp3",
+      "script": "genau",
+      "translationVi": "chính xác; kỹ"
+    },
+    {
+      "filename": "a21-tag11-67-sorgfaeltig.mp3",
+      "script": "sorgfältig",
+      "translationVi": "cẩn thận"
+    },
+    {
+      "filename": "a21-tag11-68-gruendlich.mp3",
+      "script": "gründlich",
+      "translationVi": "kỹ lưỡng"
+    },
+    {
+      "filename": "a21-tag11-69-fruehzeitig.mp3",
+      "script": "frühzeitig",
+      "translationVi": "từ sớm"
+    },
+    {
+      "filename": "a21-tag11-70-ich-plane-meine-reisen-sorgfaeltig.mp3",
+      "script": "Ich plane meine Reisen sorgfältig.",
+      "translationVi": "Tôi lên kế hoạch cho các chuyến đi một cách cẩn thận."
+    },
+    {
+      "filename": "a21-tag11-71-gutes-essen-probieren.mp3",
+      "script": "gutes Essen probieren",
+      "translationVi": "thử đồ ăn ngon"
+    },
+    {
+      "filename": "a21-tag11-72-etwas-neues-entdecken.mp3",
+      "script": "etwas Neues entdecken",
+      "translationVi": "khám phá điều mới"
+    },
+    {
+      "filename": "a21-tag11-73-mir-ist-wichtig-gutes-essen-zu-probieren.mp3",
+      "script": "Mir ist wichtig, gutes Essen zu probieren.",
+      "translationVi": "Đối với tôi, thử đồ ăn ngon là điều quan trọng."
+    },
+    {
+      "filename": "a21-tag11-74-mir-ist-wichtig-etwas-neues-zu-entdecken.mp3",
+      "script": "Mir ist wichtig, etwas Neues zu entdecken.",
+      "translationVi": "Đối với tôi, khám phá điều mới là quan trọng."
+    },
+    {
+      "filename": "a21-tag11-75-wie-sind-deine-kollegen-bei-der-arbeit.mp3",
+      "script": "Wie sind deine Kollegen bei der Arbeit?",
+      "translationVi": "Đồng nghiệp của bạn ở nơi làm việc thế nào?"
+    },
+    {
+      "filename": "a21-tag11-76-bist-du-zufrieden-mit-deiner-arbeit.mp3",
+      "script": "Bist du zufrieden mit deiner Arbeit?",
+      "translationVi": "Bạn có hài lòng với công việc của mình không?"
+    },
+    {
+      "filename": "a21-tag11-77-freundlich.mp3",
+      "script": "freundlich",
+      "translationVi": "thân thiện"
+    },
+    {
+      "filename": "a21-tag11-78-professionell.mp3",
+      "script": "professionell",
+      "translationVi": "chuyên nghiệp"
+    },
+    {
+      "filename": "a21-tag11-79-faul.mp3",
+      "script": "faul",
+      "translationVi": "lười biếng"
+    },
+    {
+      "filename": "a21-tag11-80-arrogant.mp3",
+      "script": "arrogant",
+      "translationVi": "kiêu ngạo"
+    },
+    {
+      "filename": "a21-tag11-81-ist-es-einfach-einen-job-in-deutschland-zu-suchen.mp3",
+      "script": "Ist es einfach, einen Job in Deutschland zu suchen?",
+      "translationVi": "Tìm việc ở Đức có dễ không?"
+    },
+    {
+      "filename": "a21-tag11-82-was-muss-man-vorbereiten.mp3",
+      "script": "Was muss man vorbereiten?",
+      "translationVi": "Người ta phải chuẩn bị gì?"
+    },
+    {
+      "filename": "a21-tag11-83-habt-ihr-tipps.mp3",
+      "script": "Habt ihr Tipps?",
+      "translationVi": "Các bạn có lời khuyên nào không?"
+    },
+    {
+      "filename": "a21-tag11-84-die-sprache-lernen.mp3",
+      "script": "die Sprache lernen",
+      "translationVi": "học ngôn ngữ"
+    },
+    {
+      "filename": "a21-tag11-85-sich-an-die-kultur-gewoehnen.mp3",
+      "script": "sich an die Kultur gewöhnen",
+      "translationVi": "làm quen với văn hóa"
+    }
+  ]
 }

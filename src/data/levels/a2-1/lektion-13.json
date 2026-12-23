@@ -1,3 +1,534 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a21-tag13-01-ich-frage-ihn.mp3",
+      "script": "Ich frage ihn.",
+      "translationVi": "Tôi hỏi anh ấy."
+    },
+    {
+      "filename": "a21-tag13-03-sich-waschen.mp3",
+      "script": "sich waschen",
+      "translationVi": "tự tắm rửa",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "wasche mich",
+          "filename": "a21-tag13-03-ich-wasche-mich.mp3"
+        },
+        {
+          "person": "du",
+          "form": "wäschst dich",
+          "filename": "a21-tag13-03-du-waeschst-dich.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "wäscht sich",
+          "filename": "a21-tag13-03-er-waescht-sich.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "waschen uns",
+          "filename": "a21-tag13-03-wir-waschen-uns.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "wascht euch",
+          "filename": "a21-tag13-03-ihr-wascht-euch.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "waschen sich",
+          "filename": "a21-tag13-03-sie-waschen-sich.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag13-04-ich-wasche-mich.mp3",
+      "script": "Ich wasche mich.",
+      "translationVi": "Tôi tự tắm rửa."
+    },
+    {
+      "filename": "a21-tag13-05-sich-anziehen.mp3",
+      "script": "sich anziehen",
+      "translationVi": "tự mặc quần áo"
+    },
+    {
+      "filename": "a21-tag13-06-der-junge-zieht-sich-an.mp3",
+      "script": "Der Junge zieht sich an.",
+      "translationVi": "Cậu bé tự mặc quần áo."
+    },
+    {
+      "filename": "a21-tag13-07-sich-ausziehen.mp3",
+      "script": "sich ausziehen",
+      "translationVi": "tự cởi quần áo"
+    },
+    {
+      "filename": "a21-tag13-08-der-junge-zieht-sich-aus.mp3",
+      "script": "Der Junge zieht sich aus.",
+      "translationVi": "Cậu bé tự cởi quần áo."
+    },
+    {
+      "filename": "a21-tag13-09-sich-umziehen.mp3",
+      "script": "sich umziehen",
+      "translationVi": "thay quần áo"
+    },
+    {
+      "filename": "a21-tag13-10-der-junge-zieht-sich-um.mp3",
+      "script": "Der Junge zieht sich um.",
+      "translationVi": "Cậu bé thay quần áo."
+    },
+    {
+      "filename": "a21-tag13-11-sich-fuehlen.mp3",
+      "script": "sich fühlen",
+      "translationVi": "cảm thấy"
+    },
+    {
+      "filename": "a21-tag13-12-ich-fuehle-mich-heute-nicht-gut.mp3",
+      "script": "Ich fühle mich heute nicht gut.",
+      "translationVi": "Hôm nay tôi cảm thấy không khỏe."
+    },
+    {
+      "filename": "a21-tag13-13-heute-fuehle-ich-mich-nicht-gut.mp3",
+      "script": "Heute fühle ich mich nicht gut.",
+      "translationVi": "Hôm nay tôi cảm thấy không khỏe."
+    },
+    {
+      "filename": "a21-tag13-14-sich-ernaehren.mp3",
+      "script": "sich ernähren",
+      "translationVi": "ăn uống; nuôi dưỡng bản thân"
+    },
+    {
+      "filename": "a21-tag13-15-ernaehrst-du-dich-gesund.mp3",
+      "script": "Ernährst du dich gesund?",
+      "translationVi": "Bạn có ăn uống lành mạnh không?"
+    },
+    {
+      "filename": "a21-tag13-16-sich-bewegen.mp3",
+      "script": "sich bewegen",
+      "translationVi": "vận động"
+    },
+    {
+      "filename": "a21-tag13-17-sie-sollten-sich-mehr-bewegen.mp3",
+      "script": "Sie sollten sich mehr bewegen!",
+      "translationVi": "Ngài nên vận động nhiều hơn!"
+    },
+    {
+      "filename": "a21-tag13-18-sie-wartet-auf-den-bus.mp3",
+      "script": "Sie wartet auf den Bus.",
+      "translationVi": "Cô ấy đang đợi xe buýt."
+    },
+    {
+      "filename": "a21-tag13-19-sich-freuen-auf.mp3",
+      "script": "sich freuen auf",
+      "translationVi": "mong chờ điều gì (Akkusativ)"
+    },
+    {
+      "filename": "a21-tag13-20-sie-freut-sich-auf-den-urlaub.mp3",
+      "script": "Sie freut sich auf den Urlaub.",
+      "translationVi": "Cô ấy mong chờ kỳ nghỉ."
+    },
+    {
+      "filename": "a21-tag13-21-sich-erinnern.mp3",
+      "script": "sich erinnern",
+      "translationVi": "nhớ lại",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "erinnere mich",
+          "filename": "a21-tag13-21-ich-erinnere-mich.mp3"
+        },
+        {
+          "person": "du",
+          "form": "erinnerst dich",
+          "filename": "a21-tag13-21-du-erinnerst-dich.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "erinnert sich",
+          "filename": "a21-tag13-21-er-erinnert-sich.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "erinnern uns",
+          "filename": "a21-tag13-21-wir-erinnern-uns.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "erinnert euch",
+          "filename": "a21-tag13-21-ihr-erinnert-euch.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "erinnern sich",
+          "filename": "a21-tag13-21-sie-erinnern-sich.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag13-22-sich-erinnern-an.mp3",
+      "script": "sich erinnern an",
+      "translationVi": "nhớ về điều gì (Akkusativ)"
+    },
+    {
+      "filename": "a21-tag13-23-ich-erinnere-mich-an-viele-schoene-momente.mp3",
+      "script": "Ich erinnere mich an viele schöne Momente.",
+      "translationVi": "Tôi nhớ về nhiều khoảnh khắc đẹp."
+    },
+    {
+      "filename": "a21-tag13-24-denken-an.mp3",
+      "script": "denken an",
+      "translationVi": "nghĩ đến điều gì (Akkusativ)"
+    },
+    {
+      "filename": "a21-tag13-25-sich-interessieren-fuer.mp3",
+      "script": "sich interessieren für",
+      "translationVi": "quan tâm; hứng thú với điều gì (Akkusativ)"
+    },
+    {
+      "filename": "a21-tag13-26-sich-kuemmern.mp3",
+      "script": "sich kümmern",
+      "translationVi": "lo liệu; chăm sóc",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "kümmere mich",
+          "filename": "a21-tag13-26-ich-kuemmere-mich.mp3"
+        },
+        {
+          "person": "du",
+          "form": "kümmerst dich",
+          "filename": "a21-tag13-26-du-kuemmerst-dich.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "kümmert sich",
+          "filename": "a21-tag13-26-er-kuemmert-sich.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "kümmern uns",
+          "filename": "a21-tag13-26-wir-kuemmern-uns.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "kümmert euch",
+          "filename": "a21-tag13-26-ihr-kuemmert-euch.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "kümmern sich",
+          "filename": "a21-tag13-26-sie-kuemmern-sich.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag13-27-sich-kuemmern-um.mp3",
+      "script": "sich kümmern um",
+      "translationVi": "lo liệu; chăm sóc ai hoặc điều gì (Akkusativ)"
+    },
+    {
+      "filename": "a21-tag13-28-lust-haben-auf.mp3",
+      "script": "Lust haben auf",
+      "translationVi": "có hứng; thèm điều gì (Akkusativ)"
+    },
+    {
+      "filename": "a21-tag13-29-sprechen-mit.mp3",
+      "script": "sprechen mit",
+      "translationVi": "nói chuyện với ai (Dativ)"
+    },
+    {
+      "filename": "a21-tag13-30-hast-du-gerade-zeit.mp3",
+      "script": "Hast du gerade Zeit?",
+      "translationVi": "Bạn đang có thời gian không?"
+    },
+    {
+      "filename": "a21-tag13-31-ich-moechte-mit-dir-sprechen.mp3",
+      "script": "Ich möchte mit dir sprechen.",
+      "translationVi": "Tôi muốn nói chuyện với bạn."
+    },
+    {
+      "filename": "a21-tag13-32-traeumen-von.mp3",
+      "script": "träumen von",
+      "translationVi": "mơ về điều gì (Dativ)"
+    },
+    {
+      "filename": "a21-tag13-33-traeumst-du-oft-von-der-kindheit.mp3",
+      "script": "Träumst du oft von der Kindheit?",
+      "translationVi": "Bạn có thường mơ về tuổi thơ không?"
+    },
+    {
+      "filename": "a21-tag13-34-sich-treffen-mit.mp3",
+      "script": "sich treffen mit",
+      "translationVi": "gặp gỡ ai (Dativ)"
+    },
+    {
+      "filename": "a21-tag13-35-am-samstag-moechte-er-sich-mit-ihr-treffen.mp3",
+      "script": "Am Samstag möchte er sich mit ihr treffen.",
+      "translationVi": "Vào thứ Bảy anh ấy muốn gặp cô ấy."
+    },
+    {
+      "filename": "a21-tag13-36-telefonieren-mit.mp3",
+      "script": "telefonieren mit",
+      "translationVi": "nói chuyện điện thoại với ai (Dativ)"
+    },
+    {
+      "filename": "a21-tag13-37-zufrieden-sein-mit.mp3",
+      "script": "zufrieden sein mit",
+      "translationVi": "hài lòng với ai hoặc điều gì (Dativ)"
+    },
+    {
+      "filename": "a21-tag13-38-angst-haben-vor.mp3",
+      "script": "Angst haben vor",
+      "translationVi": "sợ ai hoặc điều gì (Dativ)"
+    },
+    {
+      "filename": "a21-tag13-39-ich-warte-auf-den-bus.mp3",
+      "script": "Ich warte auf den Bus.",
+      "translationVi": "Tôi đang đợi xe buýt."
+    },
+    {
+      "filename": "a21-tag13-40-auf-was-wartest-du.mp3",
+      "script": "Auf was wartest du?",
+      "translationVi": "Bạn đang đợi cái gì?"
+    },
+    {
+      "filename": "a21-tag13-41-worauf.mp3",
+      "script": "worauf",
+      "translationVi": "vào điều gì; về điều gì (auf was)"
+    },
+    {
+      "filename": "a21-tag13-42-worauf-wartest-du.mp3",
+      "script": "Worauf wartest du?",
+      "translationVi": "Bạn đang chờ điều gì?"
+    },
+    {
+      "filename": "a21-tag13-43-ich-warte-auf-das-gehalt.mp3",
+      "script": "Ich warte auf das Gehalt.",
+      "translationVi": "Tôi đang đợi lương."
+    },
+    {
+      "filename": "a21-tag13-44-auf-das-warte-ich-nicht.mp3",
+      "script": "Auf das warte ich nicht.",
+      "translationVi": "Tôi không chờ điều đó."
+    },
+    {
+      "filename": "a21-tag13-45-darauf.mp3",
+      "script": "darauf",
+      "translationVi": "vào đó; điều đó (auf das)"
+    },
+    {
+      "filename": "a21-tag13-46-darauf-warte-ich-nicht.mp3",
+      "script": "Darauf warte ich nicht.",
+      "translationVi": "Tôi không chờ điều đó."
+    },
+    {
+      "filename": "a21-tag13-47-ich-fahre-mit-der-u-bahn-hierher.mp3",
+      "script": "Ich fahre mit der U-Bahn hierher.",
+      "translationVi": "Tôi đi tàu điện ngầm đến đây."
+    },
+    {
+      "filename": "a21-tag13-48-mit-was-faehrst-du-hierher.mp3",
+      "script": "Mit was fährst du hierher?",
+      "translationVi": "Bạn đi bằng phương tiện gì đến đây?"
+    },
+    {
+      "filename": "a21-tag13-49-womit.mp3",
+      "script": "womit",
+      "translationVi": "bằng cái gì; với cái gì"
+    },
+    {
+      "filename": "a21-tag13-50-womit-faehrst-du-hierher.mp3",
+      "script": "Womit fährst du hierher?",
+      "translationVi": "Bạn đi bằng phương tiện gì đến đây?"
+    },
+    {
+      "filename": "a21-tag13-51-damit-fahre-ich-nie.mp3",
+      "script": "Damit fahre ich nie.",
+      "translationVi": "Tôi không bao giờ đi bằng phương tiện đó."
+    },
+    {
+      "filename": "a21-tag13-52-wovon.mp3",
+      "script": "wovon",
+      "translationVi": "về điều gì; từ cái gì"
+    },
+    {
+      "filename": "a21-tag13-53-wovor.mp3",
+      "script": "wovor",
+      "translationVi": "trước điều gì; sợ điều gì"
+    },
+    {
+      "filename": "a21-tag13-54-worueber.mp3",
+      "script": "worüber",
+      "translationVi": "về điều gì"
+    },
+    {
+      "filename": "a21-tag13-55-woran.mp3",
+      "script": "woran",
+      "translationVi": "đến điều gì; về điều gì"
+    },
+    {
+      "filename": "a21-tag13-56-dafuer.mp3",
+      "script": "dafür",
+      "translationVi": "cho điều đó; vì điều đó"
+    },
+    {
+      "filename": "a21-tag13-57-davon.mp3",
+      "script": "davon",
+      "translationVi": "về điều đó; từ cái đó"
+    },
+    {
+      "filename": "a21-tag13-58-davor.mp3",
+      "script": "davor",
+      "translationVi": "trước điều đó; sợ điều đó"
+    },
+    {
+      "filename": "a21-tag13-59-daran.mp3",
+      "script": "daran",
+      "translationVi": "đến điều đó; về điều đó"
+    },
+    {
+      "filename": "a21-tag13-61-hier-ist-alles-toll.mp3",
+      "script": "Hier ist alles toll!",
+      "translationVi": "Mọi thứ ở đây đều tuyệt vời!"
+    },
+    {
+      "filename": "a21-tag13-63-sich-beschweren-ueber.mp3",
+      "script": "sich beschweren über",
+      "translationVi": "phàn nàn về điều gì (Akkusativ)"
+    },
+    {
+      "filename": "a21-tag13-64-aber-ueber-meine-nachbarn-kann-ich-mich-wirklich-nicht-beschweren.mp3",
+      "script": "Aber über meine Nachbarn kann ich mich wirklich nicht beschweren.",
+      "translationVi": "Nhưng tôi thực sự không thể phàn nàn gì về hàng xóm của mình."
+    },
+    {
+      "filename": "a21-tag13-65-die-sind-alle-sehr-nett.mp3",
+      "script": "Die sind alle sehr nett.",
+      "translationVi": "Họ đều rất tốt bụng."
+    },
+    {
+      "filename": "a21-tag13-66-und-mit-meinem-job-im-hotel-bin-ich-auch-sehr-zufrieden.mp3",
+      "script": "Und mit meinem Job im Hotel bin ich auch sehr zufrieden.",
+      "translationVi": "Và tôi cũng rất hài lòng với công việc ở khách sạn."
+    },
+    {
+      "filename": "a21-tag13-67-sich-aergern.mp3",
+      "script": "sich ärgern",
+      "translationVi": "bực mình",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "ärgere mich",
+          "filename": "a21-tag13-67-ich-aergere-mich.mp3"
+        },
+        {
+          "person": "du",
+          "form": "ärgerst dich",
+          "filename": "a21-tag13-67-du-aergerst-dich.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "ärgert sich",
+          "filename": "a21-tag13-67-er-aergert-sich.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "ärgern uns",
+          "filename": "a21-tag13-67-wir-aergern-uns.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "ärgert euch",
+          "filename": "a21-tag13-67-ihr-aergert-euch.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "ärgern sich",
+          "filename": "a21-tag13-67-sie-aergern-sich.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag13-68-sich-aergern-ueber.mp3",
+      "script": "sich ärgern über",
+      "translationVi": "bực mình về điều gì (Akkusativ)"
+    },
+    {
+      "filename": "a21-tag13-69-manchmal-aergere-ich-mich-ueber-unhoefliche-gaeste-aber-meistens-macht-die-arbeit-grossen-spass.mp3",
+      "script": "Manchmal ärgere ich mich über unhöfliche Gäste, aber meistens macht die Arbeit großen Spaß.",
+      "translationVi": "Đôi khi tôi bực mình vì những vị khách bất lịch sự, nhưng phần lớn thời gian công việc rất vui."
+    },
+    {
+      "filename": "a21-tag13-70-erzaehlen-von.mp3",
+      "script": "erzählen von",
+      "translationVi": "kể về điều gì (Dativ)"
+    },
+    {
+      "filename": "a21-tag13-71-erzaehlt.mp3",
+      "script": "erzählt",
+      "translationVi": "đã kể (Partizip II của erzählen – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe erzählt",
+          "filename": "a21-tag13-71-ich-habe-erzaehlt.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast erzählt",
+          "filename": "a21-tag13-71-du-hast-erzaehlt.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat erzählt",
+          "filename": "a21-tag13-71-er-hat-erzaehlt.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben erzählt",
+          "filename": "a21-tag13-71-wir-haben-erzaehlt.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt erzählt",
+          "filename": "a21-tag13-71-ihr-habt-erzaehlt.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben erzählt",
+          "filename": "a21-tag13-71-sie-haben-erzaehlt.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag13-72-ich-habe-dir-noch-gar-nicht-von-meinem-neuen-hobby-erzaehlt-ich-spiele-jetzt-basketball-im-sportverein.mp3",
+      "script": "Ich habe Dir noch gar nicht von meinem neuen Hobby erzählt: Ich spiele jetzt Basketball im Sportverein.",
+      "translationVi": "Tôi vẫn chưa kể cho bạn về sở thích mới của mình: Bây giờ tôi chơi bóng rổ ở câu lạc bộ thể thao."
+    },
+    {
+      "filename": "a21-tag13-73-morgen-treffe-ich-mich-mit-ein-paar-mannschaftskollegen.mp3",
+      "script": "Morgen treffe ich mich mit ein paar Mannschaftskollegen.",
+      "translationVi": "Ngày mai tôi gặp vài đồng đội."
+    },
+    {
+      "filename": "a21-tag13-74-wir-sehen-uns-zusammen-das-basketball-finale-an.mp3",
+      "script": "Wir sehen uns zusammen das Basketball-Finale an.",
+      "translationVi": "Chúng tôi sẽ cùng xem trận chung kết bóng rổ."
+    },
+    {
+      "filename": "a21-tag13-75-und-du.mp3",
+      "script": "Und Du?",
+      "translationVi": "Còn bạn thì sao?"
+    },
+    {
+      "filename": "a21-tag13-76-was-machst-du-so.mp3",
+      "script": "Was machst Du so?",
+      "translationVi": "Dạo này bạn làm gì?"
+    },
+    {
+      "filename": "a21-tag13-77-ich-freue-mich-schon-sehr-auf-deinen-besuch.mp3",
+      "script": "Ich freue mich schon sehr auf Deinen Besuch!",
+      "translationVi": "Tôi rất mong bạn đến thăm!"
+    }
+  ]
 }
