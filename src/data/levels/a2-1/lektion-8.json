@@ -1,3 +1,129 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a21-tag8-01-die-redewendung.mp3",
+      "script": "die Redewendung",
+      "translationVi": "thành ngữ"
+    },
+    {
+      "filename": "a21-tag8-02-eine-hand-waescht-die-andere.mp3",
+      "script": "Eine Hand wäscht die andere.",
+      "translationVi": "Có qua có lại; người này giúp người kia."
+    },
+    {
+      "filename": "a21-tag8-03-die-nachbarsfamilie.mp3",
+      "script": "die Nachbarsfamilie",
+      "translationVi": "gia đình hàng xóm"
+    },
+    {
+      "filename": "a21-tag8-04-tim-lernt-die-nachbarsfamilie-kennen.mp3",
+      "script": "Tim lernt die Nachbarsfamilie kennen.",
+      "translationVi": "Tim làm quen với gia đình hàng xóm."
+    },
+    {
+      "filename": "a21-tag8-05-tims-nachbarn-laden-ihn-zum-essen-ein.mp3",
+      "script": "Tims Nachbarn laden ihn zum Essen ein.",
+      "translationVi": "Hàng xóm của Tim mời anh ấy đến ăn."
+    },
+    {
+      "filename": "a21-tag8-06-was-gibt-es-zu-essen.mp3",
+      "script": "Was gibt es zu essen?",
+      "translationVi": "Có món gì để ăn?"
+    },
+    {
+      "filename": "a21-tag8-07-griechenland.mp3",
+      "script": "Griechenland",
+      "translationVi": "nước Hy Lạp"
+    },
+    {
+      "filename": "a21-tag8-08-griechisch.mp3",
+      "script": "griechisch",
+      "translationVi": "thuộc Hy Lạp; kiểu Hy Lạp"
+    },
+    {
+      "filename": "a21-tag8-09-der-auflauf.mp3",
+      "script": "der Auflauf",
+      "translationVi": "món đút lò trong khay"
+    },
+    {
+      "filename": "a21-tag8-10-zuerst-gibt-es-moussaka-einen-griechischen-auflauf-mit-und-ohne-fleisch.mp3",
+      "script": "Zuerst gibt es Moussaka, einen griechischen Auflauf, mit und ohne Fleisch.",
+      "translationVi": "Đầu tiên có món Moussaka, một món đút lò của Hy Lạp, gồm loại có thịt và không có thịt."
+    },
+    {
+      "filename": "a21-tag8-11-die-nuss.mp3",
+      "script": "die Nuss",
+      "translationVi": "hạt có vỏ cứng"
+    },
+    {
+      "filename": "a21-tag8-12-als-nachspeise-gibt-es-joghurt-mit-honig-und-nuessen.mp3",
+      "script": "Als Nachspeise gibt es Joghurt mit Honig und Nüssen.",
+      "translationVi": "Món tráng miệng là sữa chua với mật ong và các loại hạt."
+    },
+    {
+      "filename": "a21-tag8-13-zum-schluss-trinken-dimi-eva-und-tim-noch-einen-espresso.mp3",
+      "script": "Zum Schluss trinken Dimi, Eva und Tim noch einen Espresso.",
+      "translationVi": "Cuối cùng, Dimi, Eva và Tim uống thêm một ly espresso."
+    },
+    {
+      "filename": "a21-tag8-18-wer-hat-das-abendessen-gekocht.mp3",
+      "script": "Wer hat das Abendessen gekocht?",
+      "translationVi": "Ai đã nấu bữa tối?"
+    },
+    {
+      "filename": "a21-tag8-19-dimi-hat-das-abendessen-gekocht.mp3",
+      "script": "Dimi hat das Abendessen gekocht.",
+      "translationVi": "Dimi đã nấu bữa tối."
+    },
+    {
+      "filename": "a21-tag8-20-wer-isst-kein-fleisch.mp3",
+      "script": "Wer isst kein Fleisch?",
+      "translationVi": "Ai không ăn thịt?"
+    },
+    {
+      "filename": "a21-tag8-21-eva-isst-kein-fleisch.mp3",
+      "script": "Eva isst kein Fleisch.",
+      "translationVi": "Eva không ăn thịt."
+    },
+    {
+      "filename": "a21-tag8-22-wer-darf-keine-nachspeise-essen.mp3",
+      "script": "Wer darf keine Nachspeise essen?",
+      "translationVi": "Ai không được ăn món tráng miệng?"
+    },
+    {
+      "filename": "a21-tag8-23-niki-darf-keine-nachspeise-essen.mp3",
+      "script": "Niki darf keine Nachspeise essen.",
+      "translationVi": "Niki không được ăn món tráng miệng."
+    },
+    {
+      "filename": "a21-tag8-24-wer-hat-probleme-in-der-schule.mp3",
+      "script": "Wer hat Probleme in der Schule?",
+      "translationVi": "Ai gặp khó khăn ở trường?"
+    },
+    {
+      "filename": "a21-tag8-25-niki-hat-probleme-in-der-schule.mp3",
+      "script": "Niki hat Probleme in der Schule.",
+      "translationVi": "Niki gặp khó khăn ở trường."
+    },
+    {
+      "filename": "a21-tag8-26-was-moechte-tim-lernen.mp3",
+      "script": "Was möchte Tim lernen?",
+      "translationVi": "Tim muốn học gì?"
+    },
+    {
+      "filename": "a21-tag8-27-tim-moechte-kochen-lernen.mp3",
+      "script": "Tim möchte kochen lernen.",
+      "translationVi": "Tim muốn học nấu ăn."
+    },
+    {
+      "filename": "a21-tag8-28-was-soll-niki-von-tim-lernen.mp3",
+      "script": "Was soll Niki von Tim lernen?",
+      "translationVi": "Niki nên học gì từ Tim?"
+    },
+    {
+      "filename": "a21-tag8-29-niki-soll-englisch-von-tim-lernen.mp3",
+      "script": "Niki soll Englisch von Tim lernen.",
+      "translationVi": "Niki nên học tiếng Anh từ Tim."
+    }
+  ]
 }

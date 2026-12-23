@@ -1,3 +1,695 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a21-tag7-01-ich-hab-hunger.mp3",
+      "script": "Ich hab’ Hunger.",
+      "translationVi": "Tôi đói rồi."
+    },
+    {
+      "filename": "a21-tag7-02-ich-bestell-eine-pizza.mp3",
+      "script": "Ich bestell’ eine Pizza.",
+      "translationVi": "Tôi gọi một chiếc pizza."
+    },
+    {
+      "filename": "a21-tag7-03-moechtest-du-auch-eine-pizza.mp3",
+      "script": "Möchtest du auch eine Pizza?",
+      "translationVi": "Bạn cũng muốn một chiếc pizza không?"
+    },
+    {
+      "filename": "a21-tag7-04-moechtest-du-auch-eine.mp3",
+      "script": "Möchtest du auch eine?",
+      "translationVi": "Bạn cũng muốn một chiếc không?"
+    },
+    {
+      "filename": "a21-tag7-05-ja-ich-moechte-eine-pizza.mp3",
+      "script": "Ja, ich möchte eine Pizza.",
+      "translationVi": "Có, tôi muốn một chiếc pizza."
+    },
+    {
+      "filename": "a21-tag7-06-ja-ich-moechte-eine.mp3",
+      "script": "Ja, ich möchte eine.",
+      "translationVi": "Có, tôi muốn một chiếc."
+    },
+    {
+      "filename": "a21-tag7-07-keine.mp3",
+      "script": "keine",
+      "translationVi": "không cái nào (giống cái hoặc số nhiều)"
+    },
+    {
+      "filename": "a21-tag7-08-nein-ich-moechte-keine-pizza.mp3",
+      "script": "Nein, ich möchte keine Pizza.",
+      "translationVi": "Không, tôi không muốn ăn pizza."
+    },
+    {
+      "filename": "a21-tag7-09-nein-ich-moechte-keine.mp3",
+      "script": "Nein, ich möchte keine.",
+      "translationVi": "Không, tôi không muốn chiếc nào."
+    },
+    {
+      "filename": "a21-tag7-10-einen.mp3",
+      "script": "einen",
+      "translationVi": "một cái (đại từ giống đực, Akkusativ)"
+    },
+    {
+      "filename": "a21-tag7-11-ich-mache-einen-kaffee.mp3",
+      "script": "Ich mache einen Kaffee.",
+      "translationVi": "Tôi pha một tách cà phê."
+    },
+    {
+      "filename": "a21-tag7-12-willst-du-auch-einen-kaffee.mp3",
+      "script": "Willst du auch einen Kaffee?",
+      "translationVi": "Bạn cũng muốn một tách cà phê không?"
+    },
+    {
+      "filename": "a21-tag7-13-willst-du-auch-einen.mp3",
+      "script": "Willst du auch einen?",
+      "translationVi": "Bạn cũng muốn một tách không?"
+    },
+    {
+      "filename": "a21-tag7-14-ja-danke.mp3",
+      "script": "Ja, danke.",
+      "translationVi": "Có, cảm ơn."
+    },
+    {
+      "filename": "a21-tag7-15-ich-brauche-einen-kaffee.mp3",
+      "script": "Ich brauche einen Kaffee.",
+      "translationVi": "Tôi cần một tách cà phê."
+    },
+    {
+      "filename": "a21-tag7-16-ich-brauche-einen.mp3",
+      "script": "Ich brauche einen.",
+      "translationVi": "Tôi cần một tách."
+    },
+    {
+      "filename": "a21-tag7-17-keinen.mp3",
+      "script": "keinen",
+      "translationVi": "không cái nào (giống đực, Akkusativ)"
+    },
+    {
+      "filename": "a21-tag7-18-ich-brauche-keinen-kaffee.mp3",
+      "script": "Ich brauche keinen Kaffee.",
+      "translationVi": "Tôi không cần cà phê."
+    },
+    {
+      "filename": "a21-tag7-19-ich-brauche-keinen.mp3",
+      "script": "Ich brauche keinen.",
+      "translationVi": "Tôi không cần tách nào."
+    },
+    {
+      "filename": "a21-tag7-20-du-ich-kaufe-ein-eis.mp3",
+      "script": "Du, ich kaufe ein Eis.",
+      "translationVi": "Này, tôi đi mua một cây kem."
+    },
+    {
+      "filename": "a21-tag7-21-willst-du-auch-ein-eis.mp3",
+      "script": "Willst du auch ein Eis?",
+      "translationVi": "Bạn cũng muốn một cây kem không?"
+    },
+    {
+      "filename": "a21-tag7-22-willst-du-auch-eins.mp3",
+      "script": "Willst du auch eins?",
+      "translationVi": "Bạn cũng muốn một cây không?"
+    },
+    {
+      "filename": "a21-tag7-23-ja-ich-will-eins.mp3",
+      "script": "Ja, ich will eins.",
+      "translationVi": "Có, tôi muốn một cây."
+    },
+    {
+      "filename": "a21-tag7-24-keins.mp3",
+      "script": "keins",
+      "translationVi": "không cái nào (giống trung)"
+    },
+    {
+      "filename": "a21-tag7-25-nein-ich-will-keins.mp3",
+      "script": "Nein, ich will keins.",
+      "translationVi": "Không, tôi không muốn cây nào."
+    },
+    {
+      "filename": "a21-tag7-26-wir-brauchen-unbedingt-kartoffeln.mp3",
+      "script": "Wir brauchen unbedingt Kartoffeln!",
+      "translationVi": "Chúng ta nhất định phải có khoai tây!"
+    },
+    {
+      "filename": "a21-tag7-27-haben-wir-noch-die-kartoffeln.mp3",
+      "script": "Haben wir noch die Kartoffeln?",
+      "translationVi": "Chúng ta còn mấy củ khoai tây đó không?"
+    },
+    {
+      "filename": "a21-tag7-28-haben-wir-noch-welche.mp3",
+      "script": "Haben wir noch welche?",
+      "translationVi": "Chúng ta còn củ nào không?"
+    },
+    {
+      "filename": "a21-tag7-29-oh-nein-leider-haben-wir-keine-mehr.mp3",
+      "script": "Oh nein, leider haben wir keine mehr.",
+      "translationVi": "Ôi không, tiếc là chúng ta hết rồi."
+    },
+    {
+      "filename": "a21-tag7-30-einer.mp3",
+      "script": "einer",
+      "translationVi": "một cái (đại từ giống đực, Nominativ)"
+    },
+    {
+      "filename": "a21-tag7-31-keiner.mp3",
+      "script": "keiner",
+      "translationVi": "không cái nào (giống đực, Nominativ)"
+    },
+    {
+      "filename": "a21-tag7-32-hast-du-ein-auto.mp3",
+      "script": "Hast du ein Auto?",
+      "translationVi": "Bạn có ô tô không?"
+    },
+    {
+      "filename": "a21-tag7-33-ja-ich-habe-eins.mp3",
+      "script": "Ja, ich habe eins.",
+      "translationVi": "Có, tôi có một chiếc."
+    },
+    {
+      "filename": "a21-tag7-34-nein-ich-habe-keins.mp3",
+      "script": "Nein, ich habe keins.",
+      "translationVi": "Không, tôi không có chiếc nào."
+    },
+    {
+      "filename": "a21-tag7-35-der-traum.mp3",
+      "script": "der Traum",
+      "translationVi": "ước mơ"
+    },
+    {
+      "filename": "a21-tag7-36-hast-du-einen-traum.mp3",
+      "script": "Hast du einen Traum?",
+      "translationVi": "Bạn có ước mơ không?"
+    },
+    {
+      "filename": "a21-tag7-37-ja-ich-habe-einen.mp3",
+      "script": "Ja, ich habe einen.",
+      "translationVi": "Có, tôi có một ước mơ."
+    },
+    {
+      "filename": "a21-tag7-38-nein-ich-habe-keinen.mp3",
+      "script": "Nein, ich habe keinen.",
+      "translationVi": "Không, tôi không có ước mơ nào."
+    },
+    {
+      "filename": "a21-tag7-39-der-espresso.mp3",
+      "script": "der Espresso",
+      "translationVi": "cà phê espresso"
+    },
+    {
+      "filename": "a21-tag7-40-ich-mache-uns-noch-schnell-einen-espresso.mp3",
+      "script": "Ich mache uns noch schnell einen Espresso.",
+      "translationVi": "Tôi pha nhanh cà phê espresso cho chúng ta nhé."
+    },
+    {
+      "filename": "a21-tag7-41-du-moechtest-doch-auch-einen-oder.mp3",
+      "script": "Du möchtest doch auch einen, oder?",
+      "translationVi": "Bạn cũng muốn một tách, đúng không?"
+    },
+    {
+      "filename": "a21-tag7-44-der-loeffel.mp3",
+      "script": "der Löffel",
+      "translationVi": "cái thìa"
+    },
+    {
+      "filename": "a21-tag7-45-du-dimi-wo-sind-denn-die-loeffel.mp3",
+      "script": "Du, Dimi, wo sind denn die Löffel?",
+      "translationVi": "Dimi này, mấy cái thìa đâu rồi?"
+    },
+    {
+      "filename": "a21-tag7-46-ich-finde-keine.mp3",
+      "script": "Ich finde keine.",
+      "translationVi": "Tôi chẳng tìm thấy cái nào."
+    },
+    {
+      "filename": "a21-tag7-48-die-spuelmaschine.mp3",
+      "script": "die Spülmaschine",
+      "translationVi": "máy rửa bát"
+    },
+    {
+      "filename": "a21-tag7-49-in-der-spuelmaschine-sind-welche.mp3",
+      "script": "In der Spülmaschine sind welche.",
+      "translationVi": "Trong máy rửa bát có mấy cái đấy."
+    },
+    {
+      "filename": "a21-tag7-50-das-messer.mp3",
+      "script": "das Messer",
+      "translationVi": "con dao"
+    },
+    {
+      "filename": "a21-tag7-51-runtergefallen.mp3",
+      "script": "runtergefallen",
+      "translationVi": "đã rơi xuống (Partizip II của runterfallen – đi với sein)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "bin runtergefallen",
+          "filename": "a21-tag7-51-ich-bin-runtergefallen.mp3"
+        },
+        {
+          "person": "du",
+          "form": "bist runtergefallen",
+          "filename": "a21-tag7-51-du-bist-runtergefallen.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "ist runtergefallen",
+          "filename": "a21-tag7-51-er-ist-runtergefallen.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "sind runtergefallen",
+          "filename": "a21-tag7-51-wir-sind-runtergefallen.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "seid runtergefallen",
+          "filename": "a21-tag7-51-ihr-seid-runtergefallen.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "sind runtergefallen",
+          "filename": "a21-tag7-51-sie-sind-runtergefallen.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag7-52-oh-mein-messer-ist-runtergefallen.mp3",
+      "script": "Oh, mein Messer ist runtergefallen.",
+      "translationVi": "Ôi, dao của tôi rơi xuống rồi."
+    },
+    {
+      "filename": "a21-tag7-53-tut-mir-leid.mp3",
+      "script": "Tut mir leid.",
+      "translationVi": "Tôi xin lỗi."
+    },
+    {
+      "filename": "a21-tag7-54-holen.mp3",
+      "script": "holen",
+      "translationVi": "đi lấy, mang về"
+    },
+    {
+      "filename": "a21-tag7-55-ich-hole-gleich-noch-eins.mp3",
+      "script": "Ich hole gleich noch eins.",
+      "translationVi": "Tôi đi lấy ngay một con dao khác."
+    },
+    {
+      "filename": "a21-tag7-56-die-portion.mp3",
+      "script": "die Portion",
+      "translationVi": "suất ăn, phần ăn"
+    },
+    {
+      "filename": "a21-tag7-57-wer-moechte-noch-eine-portion.mp3",
+      "script": "Wer möchte noch eine Portion?",
+      "translationVi": "Ai muốn ăn thêm một phần nữa?"
+    },
+    {
+      "filename": "a21-tag7-58-ich-nehme-gern-noch-eine.mp3",
+      "script": "Ich nehme gern noch eine.",
+      "translationVi": "Cho tôi thêm một phần nhé."
+    },
+    {
+      "filename": "a21-tag7-60-gibst-du-mir-deinen-teller-tim.mp3",
+      "script": "Gibst du mir deinen Teller, Tim?",
+      "translationVi": "Tim, đưa đĩa của bạn cho tôi nhé?"
+    },
+    {
+      "filename": "a21-tag7-61-meiner.mp3",
+      "script": "meiner",
+      "translationVi": "của tôi (đại từ sở hữu giống đực, Nominativ)"
+    },
+    {
+      "filename": "a21-tag7-62-meins.mp3",
+      "script": "meins",
+      "translationVi": "của tôi (đại từ sở hữu giống trung)"
+    },
+    {
+      "filename": "a21-tag7-63-deins.mp3",
+      "script": "deins",
+      "translationVi": "của bạn (đại từ sở hữu giống trung)"
+    },
+    {
+      "filename": "a21-tag7-64-man-sagt.mp3",
+      "script": "man sagt",
+      "translationVi": "người ta nói"
+    },
+    {
+      "filename": "a21-tag7-65-man-sagt-die-deutschen-essen-gern-fleisch-und-kartoffeln.mp3",
+      "script": "Man sagt: Die Deutschen essen gern Fleisch und Kartoffeln.",
+      "translationVi": "Người ta nói người Đức thích ăn thịt và khoai tây."
+    },
+    {
+      "filename": "a21-tag7-66-und-sie-trinken-oft-bier.mp3",
+      "script": "Und sie trinken oft Bier.",
+      "translationVi": "Và họ thường uống bia."
+    },
+    {
+      "filename": "a21-tag7-67-aber-das-stimmt-doch-nicht-oder.mp3",
+      "script": "Aber das stimmt doch nicht, oder?",
+      "translationVi": "Nhưng điều đó đâu có đúng, phải không?"
+    },
+    {
+      "filename": "a21-tag7-69-auf-reisen.mp3",
+      "script": "auf Reisen",
+      "translationVi": "trong những chuyến đi"
+    },
+    {
+      "filename": "a21-tag7-70-die-mahlzeit.mp3",
+      "script": "die Mahlzeit",
+      "translationVi": "bữa ăn"
+    },
+    {
+      "filename": "a21-tag7-71-ich-bin-viel-unterwegs-und-habe-oft-keine-zeit.mp3",
+      "script": "Ich bin viel unterwegs und habe oft keine Zeit für eine richtige Mahlzeit.",
+      "translationVi": "Tôi đi lại nhiều nên thường không có thời gian ăn một bữa đàng hoàng."
+    },
+    {
+      "filename": "a21-tag7-72-mahlzeit.mp3",
+      "script": "Mahlzeit!",
+      "translationVi": "Chúc ngon miệng!"
+    },
+    {
+      "filename": "a21-tag7-73-dann-hole-ich-mir-mittags-oft-nur-schnell-eine.mp3",
+      "script": "Dann hole ich mir mittags oft nur schnell eine Wurst.",
+      "translationVi": "Những hôm như thế, buổi trưa tôi thường chỉ mua vội một cây xúc xích."
+    },
+    {
+      "filename": "a21-tag7-74-und-ich-liebe-kaffee.mp3",
+      "script": "Und ich liebe Kaffee.",
+      "translationVi": "Và tôi rất thích cà phê."
+    },
+    {
+      "filename": "a21-tag7-77-pro-tag.mp3",
+      "script": "pro Tag",
+      "translationVi": "mỗi ngày"
+    },
+    {
+      "filename": "a21-tag7-79-gesundes-essen.mp3",
+      "script": "gesundes Essen",
+      "translationVi": "đồ ăn lành mạnh"
+    },
+    {
+      "filename": "a21-tag7-80-ich-finde-gesundes-essen-wichtig.mp3",
+      "script": "Ich finde gesundes Essen wichtig.",
+      "translationVi": "Tôi thấy việc ăn uống lành mạnh rất quan trọng."
+    },
+    {
+      "filename": "a21-tag7-81-meistens.mp3",
+      "script": "meistens",
+      "translationVi": "thường, phần lớn thời gian"
+    },
+    {
+      "filename": "a21-tag7-82-zum-fruehstueck-gibt-es-meistens-obst-oder-joghurt.mp3",
+      "script": "Zum Frühstück gibt es meistens Obst oder Joghurt.",
+      "translationVi": "Bữa sáng thường có trái cây hoặc sữa chua."
+    },
+    {
+      "filename": "a21-tag7-83-zum-mittagessen.mp3",
+      "script": "zum Mittagessen",
+      "translationVi": "vào bữa trưa"
+    },
+    {
+      "filename": "a21-tag7-84-zum-mittagessen-gehe-ich-in-die-kantine.mp3",
+      "script": "Zum Mittagessen gehe ich in die Kantine.",
+      "translationVi": "Tôi đến căng tin ăn trưa."
+    },
+    {
+      "filename": "a21-tag7-85-fast-nie.mp3",
+      "script": "fast nie",
+      "translationVi": "hầu như không bao giờ"
+    },
+    {
+      "filename": "a21-tag7-86-fast-immer.mp3",
+      "script": "fast immer",
+      "translationVi": "hầu như lúc nào cũng"
+    },
+    {
+      "filename": "a21-tag7-87-ich-nehme-fast-immer-das-vegetarische-gericht.mp3",
+      "script": "Ich nehme fast immer das vegetarische Gericht.",
+      "translationVi": "Tôi hầu như lúc nào cũng chọn món chay."
+    },
+    {
+      "filename": "a21-tag7-88-ab-und-zu.mp3",
+      "script": "ab und zu",
+      "translationVi": "thỉnh thoảng"
+    },
+    {
+      "filename": "a21-tag7-89-zum-abendessen.mp3",
+      "script": "zum Abendessen",
+      "translationVi": "vào bữa tối"
+    },
+    {
+      "filename": "a21-tag7-90-am-abend-esse-ich-oft-einen-salat-manchmal-fisch.mp3",
+      "script": "Am Abend esse ich oft einen Salat, manchmal Fisch mit Kartoffeln.",
+      "translationVi": "Buổi tối tôi thường ăn salad, đôi khi ăn cá với khoai tây."
+    },
+    {
+      "filename": "a21-tag7-91-die-gewohnheit.mp3",
+      "script": "die Gewohnheit",
+      "translationVi": "thói quen"
+    },
+    {
+      "filename": "a21-tag7-92-uebernehmen.mp3",
+      "script": "übernehmen",
+      "translationVi": "tiếp nhận, học theo, đảm nhận",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "übernehme",
+          "filename": "a21-tag7-92-ich-uebernehme.mp3"
+        },
+        {
+          "person": "du",
+          "form": "übernimmst",
+          "filename": "a21-tag7-92-du-uebernimmst.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "übernimmt",
+          "filename": "a21-tag7-92-er-uebernimmt.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "übernehmen",
+          "filename": "a21-tag7-92-wir-uebernehmen.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "übernehmt",
+          "filename": "a21-tag7-92-ihr-uebernehmt.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "übernehmen",
+          "filename": "a21-tag7-92-sie-uebernehmen.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag7-93-uebernommen.mp3",
+      "script": "übernommen",
+      "translationVi": "đã tiếp nhận, đã học theo (Partizip II của übernehmen – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe übernommen",
+          "filename": "a21-tag7-93-ich-habe-uebernommen.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast übernommen",
+          "filename": "a21-tag7-93-du-hast-uebernommen.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat übernommen",
+          "filename": "a21-tag7-93-er-hat-uebernommen.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben übernommen",
+          "filename": "a21-tag7-93-wir-haben-uebernommen.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt übernommen",
+          "filename": "a21-tag7-93-ihr-habt-uebernommen.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben übernommen",
+          "filename": "a21-tag7-93-sie-haben-uebernommen.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag7-94-ich-lebe-seit-dreissig-jahren-in-deutschland-und-habe.mp3",
+      "script": "Ich lebe seit dreißig Jahren in Deutschland und habe viele Gewohnheiten übernommen.",
+      "translationVi": "Tôi đã sống ở Đức được ba mươi năm và đã học theo nhiều thói quen ở đây."
+    },
+    {
+      "filename": "a21-tag7-95-zum-fruehstueck-esse-ich-fast-immer-ein-marmeladenbrot.mp3",
+      "script": "Zum Frühstück esse ich fast immer ein Marmeladenbrot.",
+      "translationVi": "Bữa sáng tôi hầu như lúc nào cũng ăn bánh mì phết mứt."
+    },
+    {
+      "filename": "a21-tag7-96-deutsche-fleischgerichte-esse-ich-auch-manchmal-aber-kein-schweinefleisch.mp3",
+      "script": "Deutsche Fleischgerichte esse ich auch manchmal, aber kein Schweinefleisch.",
+      "translationVi": "Thỉnh thoảng tôi cũng ăn các món thịt của Đức, nhưng tôi không ăn thịt lợn."
+    },
+    {
+      "filename": "a21-tag7-97-zum-fruehstueck-esse-ich-muesli.mp3",
+      "script": "Zum Frühstück esse ich Müsli.",
+      "translationVi": "Bữa sáng tôi ăn ngũ cốc."
+    },
+    {
+      "filename": "a21-tag7-98-die-deutschen-essen-gern-fleisch-und-kartoffeln.mp3",
+      "script": "Die Deutschen essen gern Fleisch und Kartoffeln.",
+      "translationVi": "Người Đức thích ăn thịt và khoai tây."
+    },
+    {
+      "filename": "a21-tag7-99-sie-trinken-oft-bier.mp3",
+      "script": "Sie trinken oft Bier.",
+      "translationVi": "Họ thường uống bia."
+    },
+    {
+      "filename": "a21-tag7-100-ich-bin-ein-taxifahrer-deswegen-bin-ich-oft-unterwegs.mp3",
+      "script": "Ich bin ein Taxifahrer, deswegen bin ich oft unterwegs.",
+      "translationVi": "Tôi là tài xế taxi nên tôi thường ở trên đường."
+    },
+    {
+      "filename": "a21-tag7-101-ich-habe-oft-keine-zeit.mp3",
+      "script": "Ich habe oft keine Zeit.",
+      "translationVi": "Tôi thường không có thời gian."
+    },
+    {
+      "filename": "a21-tag7-102-mittags-hole-ich-mir-normalerweise-ein-belegtes-broetchen.mp3",
+      "script": "Mittags hole ich mir normalerweise ein belegtes Brötchen.",
+      "translationVi": "Buổi trưa tôi thường đi mua một chiếc bánh mì kẹp."
+    },
+    {
+      "filename": "a21-tag7-103-ich-kann-morgens-mittags-abends-kaffee-trinken.mp3",
+      "script": "Ich kann morgens, mittags, abends Kaffee trinken.",
+      "translationVi": "Tôi có thể uống cà phê cả sáng, trưa lẫn tối."
+    },
+    {
+      "filename": "a21-tag7-104-ich-kann-sogar-acht-tassen-pro-tag-trinken.mp3",
+      "script": "Ich kann sogar acht Tassen pro Tag trinken.",
+      "translationVi": "Tôi thậm chí có thể uống tám tách mỗi ngày."
+    },
+    {
+      "filename": "a21-tag7-105-ich-finde-gesundes-essen-sehr-wichtig.mp3",
+      "script": "Ich finde gesundes Essen sehr wichtig.",
+      "translationVi": "Tôi thấy việc ăn uống lành mạnh rất quan trọng."
+    },
+    {
+      "filename": "a21-tag7-106-am-abend-esse-ich-oft-salat-damit-es-nicht.mp3",
+      "script": "Am Abend esse ich oft Salat, damit es nicht schwer auf dem Magen liegt.",
+      "translationVi": "Buổi tối tôi thường ăn salad để không bị nặng bụng."
+    },
+    {
+      "filename": "a21-tag7-107-ich-lebe-seit-dreissig-jahren-in-deutschland.mp3",
+      "script": "Ich lebe seit dreißig Jahren in Deutschland.",
+      "translationVi": "Tôi đã sống ở Đức được ba mươi năm."
+    },
+    {
+      "filename": "a21-tag7-108-ich-habe-viele-gewohnheiten-uebernommen.mp3",
+      "script": "Ich habe viele Gewohnheiten übernommen.",
+      "translationVi": "Tôi đã học theo nhiều thói quen."
+    },
+    {
+      "filename": "a21-tag7-109-am-sonntag-moechte-ich-deutsch-lernen.mp3",
+      "script": "Am Sonntag möchte ich Deutsch lernen.",
+      "translationVi": "Chủ nhật tôi muốn học tiếng Đức."
+    },
+    {
+      "filename": "a21-tag7-110-hast-du-da-zeit.mp3",
+      "script": "Hast du da Zeit?",
+      "translationVi": "Lúc đó bạn có rảnh không?"
+    },
+    {
+      "filename": "a21-tag7-111-hmm-an-dem-tag-muss-ich-bis-sechzehn-uhr.mp3",
+      "script": "Hmm, an dem Tag muss ich bis sechzehn Uhr arbeiten.",
+      "translationVi": "Ừm, hôm đó tôi phải làm việc đến bốn giờ chiều."
+    },
+    {
+      "filename": "a21-tag7-112-geht-es-am-samstag.mp3",
+      "script": "Geht es am Samstag?",
+      "translationVi": "Thứ Bảy có được không?"
+    },
+    {
+      "filename": "a21-tag7-113-es-geht.mp3",
+      "script": "Es geht.",
+      "translationVi": "Được."
+    },
+    {
+      "filename": "a21-tag7-114-was-muss-ich-mitbringen.mp3",
+      "script": "Was muss ich mitbringen?",
+      "translationVi": "Tôi phải mang theo gì?"
+    },
+    {
+      "filename": "a21-tag7-115-ich-denke-wir-sollten-die-buecher-mitbringen-weil-wir.mp3",
+      "script": "Ich denke, wir sollten die Bücher mitbringen, weil wir Deutsch lernen möchten.",
+      "translationVi": "Tôi nghĩ chúng ta nên mang sách theo vì chúng ta muốn học tiếng Đức."
+    },
+    {
+      "filename": "a21-tag7-116-an-dem-tag-muss-ich-nach-hause-fahren-weil.mp3",
+      "script": "An dem Tag muss ich nach Hause fahren, weil meine Mutter krank ist.",
+      "translationVi": "Hôm đó tôi phải về nhà vì mẹ tôi bị ốm."
+    },
+    {
+      "filename": "a21-tag7-117-da-muss-ich-leider-arbeiten.mp3",
+      "script": "Da muss ich leider arbeiten.",
+      "translationVi": "Tiếc là lúc đó tôi phải làm việc."
+    },
+    {
+      "filename": "a21-tag7-118-ich-moechte-einen-ausflug-in-ba-vi-machen.mp3",
+      "script": "Ich möchte einen Ausflug in Ba Vì machen.",
+      "translationVi": "Tôi muốn đi dã ngoại ở Ba Vì."
+    },
+    {
+      "filename": "a21-tag7-119-moechtest-du-mitgehen.mp3",
+      "script": "Möchtest du mitgehen?",
+      "translationVi": "Bạn có muốn đi cùng không?"
+    },
+    {
+      "filename": "a21-tag7-120-sollen-wir-linh-fragen.mp3",
+      "script": "Sollen wir Linh fragen?",
+      "translationVi": "Chúng ta có nên hỏi Linh không?"
+    },
+    {
+      "filename": "a21-tag7-121-die-natur.mp3",
+      "script": "die Natur",
+      "translationVi": "thiên nhiên"
+    },
+    {
+      "filename": "a21-tag7-122-ja-wir-koennen-linh-fragen-denn-sie-mag-die.mp3",
+      "script": "Ja, wir können Linh fragen, denn sie mag die Natur auch.",
+      "translationVi": "Ừ, chúng ta có thể hỏi Linh vì cô ấy cũng thích thiên nhiên."
+    },
+    {
+      "filename": "a21-tag7-123-mit-dem-moped-fahren.mp3",
+      "script": "mit dem Moped fahren",
+      "translationVi": "đi bằng xe máy"
+    },
+    {
+      "filename": "a21-tag7-124-praktisch.mp3",
+      "script": "praktisch",
+      "translationVi": "tiện lợi"
+    },
+    {
+      "filename": "a21-tag7-125-ich-denke-wir-sollen-mit-dem-moped-fahren-weil.mp3",
+      "script": "Ich denke, wir sollen mit dem Moped fahren, weil es praktisch und billig ist.",
+      "translationVi": "Tôi nghĩ chúng ta nên đi bằng xe máy vì vừa tiện vừa rẻ."
+    },
+    {
+      "filename": "a21-tag7-126-mit-dem-bus-fahren.mp3",
+      "script": "mit dem Bus fahren",
+      "translationVi": "đi bằng xe buýt"
+    },
+    {
+      "filename": "a21-tag7-127-wir-koennen-mit-dem-bus-fahren.mp3",
+      "script": "Wir können mit dem Bus fahren.",
+      "translationVi": "Chúng ta có thể đi bằng xe buýt."
+    }
+  ]
 }
