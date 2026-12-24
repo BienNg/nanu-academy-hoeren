@@ -1,3 +1,264 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a21-tag19-01-ich-esse-kein-fleisch-weil-ich-vegetarier-bin.mp3",
+      "script": "Ich esse kein Fleisch, weil ich Vegetarier bin.",
+      "translationVi": "Tôi không ăn thịt vì tôi ăn chay."
+    },
+    {
+      "filename": "a21-tag19-02-wir-gehen-ins-kino-und-wir-schauen-uns-einen-neuen-film-an.mp3",
+      "script": "Wir gehen ins Kino, und wir schauen uns einen neuen Film an.",
+      "translationVi": "Chúng tôi đến rạp phim và xem một bộ phim mới."
+    },
+    {
+      "filename": "a21-tag19-03-anna-lernt-sehr-fleissig-weil-sie-bald-die-b-zwei-pruefung-hat.mp3",
+      "script": "Anna lernt sehr fleißig, weil sie bald die B2-Prüfung hat.",
+      "translationVi": "Anna học rất chăm chỉ vì cô ấy sắp thi B2."
+    },
+    {
+      "filename": "a21-tag19-04-ich-weiss-nicht-ob-sie-heute-zur-arbeit-kommt.mp3",
+      "script": "Ich weiß nicht, ob sie heute zur Arbeit kommt.",
+      "translationVi": "Tôi không biết hôm nay cô ấy có đi làm không."
+    },
+    {
+      "filename": "a21-tag19-05-ob-du-willst-oder-nicht-du-musst-zur-schule-gehen.mp3",
+      "script": "Ob du willst oder nicht, du musst zur Schule gehen.",
+      "translationVi": "Dù muốn hay không, bạn vẫn phải đi học."
+    },
+    {
+      "filename": "a21-tag19-06-diese-kundin-ist-heute-spaet-gekommen-aber-trotzdem-habe-ich-ihre-naegel-gemacht.mp3",
+      "script": "Diese Kundin ist heute spät gekommen, aber trotzdem habe ich ihre Nägel gemacht.",
+      "translationVi": "Hôm nay khách nữ này đến muộn, nhưng tôi vẫn làm móng cho cô ấy."
+    },
+    {
+      "filename": "a21-tag19-07-der-dolmetscher.mp3",
+      "script": "der Dolmetscher",
+      "translationVi": "phiên dịch viên"
+    },
+    {
+      "filename": "a21-tag19-08-engagieren.mp3",
+      "script": "engagieren",
+      "translationVi": "thuê người"
+    },
+    {
+      "filename": "a21-tag19-09-wenn-ich-gut-deutsch-spreche-muss-ich-keinen-dolmetscher-engagieren.mp3",
+      "script": "Wenn ich gut Deutsch spreche, muss ich keinen Dolmetscher engagieren.",
+      "translationVi": "Nếu tôi nói tiếng Đức tốt, tôi không cần thuê phiên dịch."
+    },
+    {
+      "filename": "a21-tag19-10-wenn-du-muede-bist-dann-nimm-dir-heute-frei.mp3",
+      "script": "Wenn du müde bist, dann nimm dir heute frei.",
+      "translationVi": "Nếu bạn mệt thì hôm nay hãy xin nghỉ."
+    },
+    {
+      "filename": "a21-tag19-11-die-bankkarte.mp3",
+      "script": "die Bankkarte",
+      "translationVi": "thẻ ngân hàng"
+    },
+    {
+      "filename": "a21-tag19-12-ich-moechte-fragen-ob-jemand-meine-bankkarte-gefunden-hat.mp3",
+      "script": "Ich möchte fragen, ob jemand meine Bankkarte gefunden hat.",
+      "translationVi": "Tôi muốn hỏi liệu có ai tìm thấy thẻ ngân hàng của tôi không."
+    },
+    {
+      "filename": "a21-tag19-13-eng.mp3",
+      "script": "eng",
+      "translationVi": "chật chội"
+    },
+    {
+      "filename": "a21-tag19-14-obwohl-es-eng-ist-muss-ich-hier-wohnen.mp3",
+      "script": "Obwohl es eng ist, muss ich hier wohnen.",
+      "translationVi": "Mặc dù chật chội nhưng tôi vẫn phải sống ở đây."
+    },
+    {
+      "filename": "a21-tag19-15-ich-kann-heute-nicht-ins-kino-gehen-weil-ich-um-zwanzig-uhr-dreissig-deutsch-lernen-muss.mp3",
+      "script": "Ich kann heute nicht ins Kino gehen, weil ich um zwanzig Uhr dreißig Deutsch lernen muss.",
+      "translationVi": "Hôm nay tôi không thể đi xem phim vì tôi phải học tiếng Đức lúc 20 giờ 30."
+    },
+    {
+      "filename": "a21-tag19-16-waehrend-ich-deutsch-lerne-muss-ich-musik-hoeren.mp3",
+      "script": "Während ich Deutsch lerne, muss ich Musik hören.",
+      "translationVi": "Trong khi học tiếng Đức, tôi phải nghe nhạc."
+    },
+    {
+      "filename": "a21-tag19-17-ich-denke-dass-er-nicht-allein-nach-draussen-gehen-sollte-weil-er-noch-zu-jung-ist.mp3",
+      "script": "Ich denke, dass er nicht allein nach draußen gehen sollte, weil er noch zu jung ist.",
+      "translationVi": "Tôi nghĩ anh ấy không nên ra ngoài một mình vì còn quá trẻ."
+    },
+    {
+      "filename": "a21-tag19-18-obwohl-sie-naechstes-jahr-in-deutschland-arbeiten-wird-kann-sie-noch-kein-deutsch.mp3",
+      "script": "Obwohl sie nächstes Jahr in Deutschland arbeiten wird, kann sie noch kein Deutsch.",
+      "translationVi": "Mặc dù năm sau cô ấy sẽ làm việc ở Đức, cô ấy vẫn chưa biết tiếng Đức."
+    },
+    {
+      "filename": "a21-tag19-19-einen-wichtigen-termin.mp3",
+      "script": "einen wichtigen Termin",
+      "translationVi": "một cuộc hẹn quan trọng (Akkusativ)"
+    },
+    {
+      "filename": "a21-tag19-20-wir-muessen-morgen-frueh-aufstehen-weil-wir-einen-wichtigen-termin-haben.mp3",
+      "script": "Wir müssen morgen früh aufstehen, weil wir einen wichtigen Termin haben.",
+      "translationVi": "Chúng tôi phải dậy sớm sáng mai vì có một cuộc hẹn quan trọng."
+    },
+    {
+      "filename": "a21-tag19-21-laut.mp3",
+      "script": "laut",
+      "translationVi": "to; lớn tiếng"
+    },
+    {
+      "filename": "a21-tag19-22-du-darfst-nicht-laut-sprechen-weil-es-jetzt-schon-sehr-spaet-ist.mp3",
+      "script": "Du darfst nicht laut sprechen, weil es jetzt schon sehr spät ist.",
+      "translationVi": "Bạn không được nói to vì bây giờ đã rất muộn rồi."
+    },
+    {
+      "filename": "a21-tag19-23-ich-moechte-fragen-ob-wir-fuenfzehn-minuten-frueher-kommen-koennen.mp3",
+      "script": "Ich möchte fragen, ob wir fünfzehn Minuten früher kommen können.",
+      "translationVi": "Tôi muốn hỏi liệu chúng tôi có thể đến sớm mười lăm phút không."
+    },
+    {
+      "filename": "a21-tag19-24-fit-bleiben.mp3",
+      "script": "fit bleiben",
+      "translationVi": "giữ cơ thể khỏe mạnh"
+    },
+    {
+      "filename": "a21-tag19-25-gesund-bleiben.mp3",
+      "script": "gesund bleiben",
+      "translationVi": "giữ gìn sức khỏe"
+    },
+    {
+      "filename": "a21-tag19-26-du-solltest-regelmaessig-sport-treiben-damit-du-fit-bleibst.mp3",
+      "script": "Du solltest regelmäßig Sport treiben, damit du fit bleibst.",
+      "translationVi": "Bạn nên tập thể thao đều đặn để giữ cơ thể khỏe mạnh."
+    },
+    {
+      "filename": "a21-tag19-27-du-solltest-oefter-sport-treiben-um-fit-und-gesund-zu-bleiben.mp3",
+      "script": "Du solltest öfter Sport treiben, um fit und gesund zu bleiben.",
+      "translationVi": "Bạn nên tập thể thao thường xuyên hơn để giữ gìn sức khỏe."
+    },
+    {
+      "filename": "a21-tag19-28-die-ueberstunde.mp3",
+      "script": "die Überstunde",
+      "translationVi": "giờ làm thêm"
+    },
+    {
+      "filename": "a21-tag19-29-er-muss-heute-ueberstunden-machen-obwohl-er-sehr-muede-ist.mp3",
+      "script": "Er muss heute Überstunden machen, obwohl er sehr müde ist.",
+      "translationVi": "Hôm nay anh ấy phải làm thêm giờ mặc dù rất mệt."
+    },
+    {
+      "filename": "a21-tag19-30-sie-moechte-spaeter-als-aerztin-arbeiten-weil-sie-vielen-menschen-helfen-moechte.mp3",
+      "script": "Sie möchte später als Ärztin arbeiten, weil sie vielen Menschen helfen möchte.",
+      "translationVi": "Sau này cô ấy muốn làm bác sĩ vì muốn giúp nhiều người."
+    },
+    {
+      "filename": "a21-tag19-31-verreisen.mp3",
+      "script": "verreisen",
+      "translationVi": "đi du lịch"
+    },
+    {
+      "filename": "a21-tag19-32-die-hochsaison.mp3",
+      "script": "die Hochsaison",
+      "translationVi": "mùa cao điểm"
+    },
+    {
+      "filename": "a21-tag19-33-der-tourismus.mp3",
+      "script": "der Tourismus",
+      "translationVi": "ngành du lịch"
+    },
+    {
+      "filename": "a21-tag19-34-wir-moechten-im-august-verreisen-weil-dies-nicht-die-hochsaison-fuer-den-tourismus-ist.mp3",
+      "script": "Wir möchten im August verreisen, weil dies nicht die Hochsaison für den Tourismus ist.",
+      "translationVi": "Chúng tôi muốn đi du lịch tháng tám vì đó không phải mùa du lịch cao điểm."
+    },
+    {
+      "filename": "a21-tag19-35-du-solltest-frueher-nach-hause-gehen-weil-die-u-bahn-abends-nicht-mehr-faehrt.mp3",
+      "script": "Du solltest früher nach Hause gehen, weil die U-Bahn abends nicht mehr fährt.",
+      "translationVi": "Bạn nên về nhà sớm hơn vì tàu điện ngầm không còn chạy vào buổi tối."
+    },
+    {
+      "filename": "a21-tag19-36-loesen.mp3",
+      "script": "lösen",
+      "translationVi": "giải quyết"
+    },
+    {
+      "filename": "a21-tag19-37-ich-kann-dir-helfen-dein-problem-zu-loesen-wenn-du-moechtest.mp3",
+      "script": "Ich kann dir helfen, dein Problem zu lösen, wenn du möchtest.",
+      "translationVi": "Tôi có thể giúp bạn giải quyết vấn đề nếu bạn muốn."
+    },
+    {
+      "filename": "a21-tag19-38-die-miete.mp3",
+      "script": "die Miete",
+      "translationVi": "tiền thuê nhà"
+    },
+    {
+      "filename": "a21-tag19-39-der-vermieter.mp3",
+      "script": "der Vermieter",
+      "translationVi": "chủ nhà cho thuê"
+    },
+    {
+      "filename": "a21-tag19-40-streng.mp3",
+      "script": "streng",
+      "translationVi": "nghiêm khắc"
+    },
+    {
+      "filename": "a21-tag19-41-du-solltest-nicht-vergessen-die-miete-zu-bezahlen-weil-der-vermieter-sehr-streng-ist.mp3",
+      "script": "Du solltest nicht vergessen, die Miete zu bezahlen, weil der Vermieter sehr streng ist.",
+      "translationVi": "Bạn không nên quên trả tiền thuê nhà vì chủ nhà rất nghiêm khắc."
+    },
+    {
+      "filename": "a21-tag19-42-er-moechte-mehr-deutsch-lernen-obwohl-er-die-ganze-woche-arbeiten-muss.mp3",
+      "script": "Er möchte mehr Deutsch lernen, obwohl er die ganze Woche arbeiten muss.",
+      "translationVi": "Anh ấy muốn học tiếng Đức nhiều hơn mặc dù phải làm việc cả tuần."
+    },
+    {
+      "filename": "a21-tag19-43-die-staatsbuergerschaft.mp3",
+      "script": "die Staatsbürgerschaft",
+      "translationVi": "quốc tịch"
+    },
+    {
+      "filename": "a21-tag19-44-beantragen.mp3",
+      "script": "beantragen",
+      "translationVi": "nộp đơn xin"
+    },
+    {
+      "filename": "a21-tag19-45-die-staatsbuergerschaft-beantragen.mp3",
+      "script": "die Staatsbürgerschaft beantragen",
+      "translationVi": "nộp đơn xin nhập quốc tịch"
+    },
+    {
+      "filename": "a21-tag19-46-ich-moechte-fragen-ob-ich-die-staatsbuergerschaft-ohne-b-eins-beantragen-kann.mp3",
+      "script": "Ich möchte fragen, ob ich die Staatsbürgerschaft ohne B1 beantragen kann.",
+      "translationVi": "Tôi muốn hỏi liệu có thể xin nhập quốc tịch mà không cần B1 không."
+    },
+    {
+      "filename": "a21-tag19-47-ich-moechte-einen-audi-fuer-meine-frau-kaufen-obwohl-ich-keinen-cent-mehr-habe.mp3",
+      "script": "Ich möchte einen Audi für meine Frau kaufen, obwohl ich keinen Cent mehr habe.",
+      "translationVi": "Tôi muốn mua một chiếc Audi cho vợ mặc dù không còn một xu."
+    },
+    {
+      "filename": "a21-tag19-48-verbringen.mp3",
+      "script": "verbringen",
+      "translationVi": "dành; trải qua thời gian"
+    },
+    {
+      "filename": "a21-tag19-49-sie-verdient-es-nicht.mp3",
+      "script": "Sie verdient es nicht.",
+      "translationVi": "Cô ấy không xứng đáng."
+    },
+    {
+      "filename": "a21-tag19-50-du-solltest-nicht-zu-viel-zeit-mit-ihr-verbringen-weil-sie-es-nicht-verdient.mp3",
+      "script": "Du solltest nicht zu viel Zeit mit ihr verbringen, weil sie es nicht verdient.",
+      "translationVi": "Bạn không nên dành quá nhiều thời gian cho cô ấy vì cô ấy không xứng đáng."
+    },
+    {
+      "filename": "a21-tag19-51-er-muss-eine-praesentation-fuer-morgen-vorbereiten-weil-sie-sehr-wichtig-fuer-seine.mp3",
+      "script": "Er muss eine Präsentation für morgen vorbereiten, weil sie sehr wichtig für seine zukünftige Arbeit ist.",
+      "translationVi": "Anh ấy phải chuẩn bị bài thuyết trình cho ngày mai vì nó rất quan trọng với công việc sau này của anh ấy."
+    },
+    {
+      "filename": "a21-tag19-52-ich-denke-dass-sie-mehr-zeit-mit-mathematik-verbringen-sollte-weil-sie-gerade-schlecht-in.mp3",
+      "script": "Ich denke, dass sie mehr Zeit mit Mathematik verbringen sollte, weil sie gerade schlecht in Mathe ist.",
+      "translationVi": "Tôi nghĩ cô ấy nên dành nhiều thời gian cho môn toán hơn vì hiện cô ấy học toán kém."
+    }
+  ]
 }
