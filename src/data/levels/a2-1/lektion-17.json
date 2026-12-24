@@ -1,3 +1,446 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a21-tag17-01-ich-kaufe-fuer-meinen-bruder-ein-fahrrad.mp3",
+      "script": "Ich kaufe für meinen Bruder ein Fahrrad.",
+      "translationVi": "Tôi mua một chiếc xe đạp cho em trai tôi."
+    },
+    {
+      "filename": "a21-tag17-02-ich-kaufe-fuer-ihn-ein-fahrrad.mp3",
+      "script": "Ich kaufe für ihn ein Fahrrad.",
+      "translationVi": "Tôi mua cho anh ấy một chiếc xe đạp."
+    },
+    {
+      "filename": "a21-tag17-03-ich-kaufe-ihm-ein-fahrrad.mp3",
+      "script": "Ich kaufe ihm ein Fahrrad.",
+      "translationVi": "Tôi mua cho anh ấy một chiếc xe đạp."
+    },
+    {
+      "filename": "a21-tag17-05-ich-backe-meinem-freund-einen-kuchen.mp3",
+      "script": "Ich backe meinem Freund einen Kuchen.",
+      "translationVi": "Tôi nướng cho bạn trai tôi một chiếc bánh."
+    },
+    {
+      "filename": "a21-tag17-06-gebacken.mp3",
+      "script": "gebacken",
+      "translationVi": "đã nướng bánh (Partizip II của backen – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe gebacken",
+          "filename": "a21-tag17-06-ich-habe-gebacken.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast gebacken",
+          "filename": "a21-tag17-06-du-hast-gebacken.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat gebacken",
+          "filename": "a21-tag17-06-er-hat-gebacken.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben gebacken",
+          "filename": "a21-tag17-06-wir-haben-gebacken.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt gebacken",
+          "filename": "a21-tag17-06-ihr-habt-gebacken.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben gebacken",
+          "filename": "a21-tag17-06-sie-haben-gebacken.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag17-07-hast-du-ihn-ihm-gebacken.mp3",
+      "script": "Hast du ihn ihm gebacken?",
+      "translationVi": "Bạn đã nướng chiếc bánh đó cho anh ấy chưa?"
+    },
+    {
+      "filename": "a21-tag17-08-ich-denke-ich-kaufe-meinem-bruder-ein-fahrrad.mp3",
+      "script": "Ich denke, ich kaufe meinem Bruder ein Fahrrad.",
+      "translationVi": "Tôi nghĩ tôi sẽ mua cho em trai tôi một chiếc xe đạp."
+    },
+    {
+      "filename": "a21-tag17-10-hast-du-es-ihm-gekauft.mp3",
+      "script": "Hast du es ihm gekauft?",
+      "translationVi": "Bạn đã mua nó cho anh ấy chưa?"
+    },
+    {
+      "filename": "a21-tag17-11-gesendet.mp3",
+      "script": "gesendet",
+      "translationVi": "đã gửi (Partizip II của senden – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe gesendet",
+          "filename": "a21-tag17-11-ich-habe-gesendet.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast gesendet",
+          "filename": "a21-tag17-11-du-hast-gesendet.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat gesendet",
+          "filename": "a21-tag17-11-er-hat-gesendet.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben gesendet",
+          "filename": "a21-tag17-11-wir-haben-gesendet.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt gesendet",
+          "filename": "a21-tag17-11-ihr-habt-gesendet.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben gesendet",
+          "filename": "a21-tag17-11-sie-haben-gesendet.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag17-12-hast-du-es-ihr-gesendet.mp3",
+      "script": "Hast du es ihr gesendet?",
+      "translationVi": "Bạn đã gửi nó cho cô ấy chưa?"
+    },
+    {
+      "filename": "a21-tag17-13-geschenkt.mp3",
+      "script": "geschenkt",
+      "translationVi": "đã tặng (Partizip II của schenken – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe geschenkt",
+          "filename": "a21-tag17-13-ich-habe-geschenkt.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast geschenkt",
+          "filename": "a21-tag17-13-du-hast-geschenkt.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat geschenkt",
+          "filename": "a21-tag17-13-er-hat-geschenkt.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben geschenkt",
+          "filename": "a21-tag17-13-wir-haben-geschenkt.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt geschenkt",
+          "filename": "a21-tag17-13-ihr-habt-geschenkt.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben geschenkt",
+          "filename": "a21-tag17-13-sie-haben-geschenkt.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag17-14-hast-du-es-ihm-geschenkt.mp3",
+      "script": "Hast du es ihm geschenkt?",
+      "translationVi": "Bạn đã tặng nó cho anh ấy chưa?"
+    },
+    {
+      "filename": "a21-tag17-15-hast-du-es-mir-gesendet.mp3",
+      "script": "Hast du es mir gesendet?",
+      "translationVi": "Bạn đã gửi nó cho tôi chưa?"
+    },
+    {
+      "filename": "a21-tag17-16-hast-du-es-uns-gekauft.mp3",
+      "script": "Hast du es uns gekauft?",
+      "translationVi": "Bạn đã mua nó cho chúng tôi chưa?"
+    },
+    {
+      "filename": "a21-tag17-18-ich-backe-meinem-vater-einen-kuchen.mp3",
+      "script": "Ich backe meinem Vater einen Kuchen.",
+      "translationVi": "Tôi nướng cho bố tôi một chiếc bánh."
+    },
+    {
+      "filename": "a21-tag17-19-ich-backe-meinem-vater-einen.mp3",
+      "script": "Ich backe meinem Vater einen.",
+      "translationVi": "Tôi nướng cho bố tôi một chiếc bánh."
+    },
+    {
+      "filename": "a21-tag17-20-ich-backe-ihm-einen.mp3",
+      "script": "Ich backe ihm einen.",
+      "translationVi": "Tôi nướng cho ông ấy một chiếc bánh."
+    },
+    {
+      "filename": "a21-tag17-21-ich-backe-ihn-ihm.mp3",
+      "script": "Ich backe ihn ihm.",
+      "translationVi": "Tôi sẽ nướng nó (chiếc bánh) cho anh ấy."
+    },
+    {
+      "filename": "a21-tag17-22-ich-schicke-dir-das-buch.mp3",
+      "script": "Ich schicke dir das Buch.",
+      "translationVi": "Tôi gửi cho bạn quyển sách."
+    },
+    {
+      "filename": "a21-tag17-24-er-schickt-ihr-einen-brief.mp3",
+      "script": "Er schickt ihr einen Brief.",
+      "translationVi": "Anh ấy gửi cho cô ấy một bức thư."
+    },
+    {
+      "filename": "a21-tag17-25-sie-hat-ihrem-mann-eine-uhr-gekauft.mp3",
+      "script": "Sie hat ihrem Mann eine Uhr gekauft.",
+      "translationVi": "Cô ấy đã mua cho chồng một chiếc đồng hồ."
+    },
+    {
+      "filename": "a21-tag17-26-hat-sie-sie-ihm-geschenkt.mp3",
+      "script": "Hat sie sie ihm geschenkt?",
+      "translationVi": "Cô ấy đã tặng chiếc đồng hồ đó cho anh ấy chưa?"
+    },
+    {
+      "filename": "a21-tag17-27-koennen-sie-meinem-mann-die-rechnung-per-e-mail-schicken.mp3",
+      "script": "Können Sie meinem Mann die Rechnung per E-Mail schicken?",
+      "translationVi": "Ngài có thể gửi hóa đơn qua email cho chồng tôi được không?"
+    },
+    {
+      "filename": "a21-tag17-28-ich-backe-meiner-tochter-einen-kuchen-weil-morgen-ihr-geburtstag-ist.mp3",
+      "script": "Ich backe meiner Tochter einen Kuchen, weil morgen ihr Geburtstag ist.",
+      "translationVi": "Tôi nướng cho con gái một chiếc bánh vì ngày mai là sinh nhật của con."
+    },
+    {
+      "filename": "a21-tag17-29-losgehen.mp3",
+      "script": "losgehen",
+      "translationVi": "bắt đầu"
+    },
+    {
+      "filename": "a21-tag17-30-es-geht-los.mp3",
+      "script": "Es geht los!",
+      "translationVi": "Bắt đầu rồi!"
+    },
+    {
+      "filename": "a21-tag17-31-die-kirche.mp3",
+      "script": "die Kirche",
+      "translationVi": "nhà thờ"
+    },
+    {
+      "filename": "a21-tag17-32-die-trauung.mp3",
+      "script": "die Trauung",
+      "translationVi": "lễ thành hôn"
+    },
+    {
+      "filename": "a21-tag17-33-die-hochzeit.mp3",
+      "script": "die Hochzeit",
+      "translationVi": "đám cưới"
+    },
+    {
+      "filename": "a21-tag17-34-wahnsinnig.mp3",
+      "script": "wahnsinnig",
+      "translationVi": "điên; cực kỳ"
+    },
+    {
+      "filename": "a21-tag17-35-die-stimmung.mp3",
+      "script": "die Stimmung",
+      "translationVi": "tâm trạng; bầu không khí"
+    },
+    {
+      "filename": "a21-tag17-36-feierlich.mp3",
+      "script": "feierlich",
+      "translationVi": "trang nghiêm"
+    },
+    {
+      "filename": "a21-tag17-37-sich-etwas-vorstellen.mp3",
+      "script": "sich etwas vorstellen",
+      "translationVi": "tưởng tượng điều gì đó"
+    },
+    {
+      "filename": "a21-tag17-38-weinen.mp3",
+      "script": "weinen",
+      "translationVi": "khóc"
+    },
+    {
+      "filename": "a21-tag17-39-die-braut.mp3",
+      "script": "die Braut",
+      "translationVi": "cô dâu"
+    },
+    {
+      "filename": "a21-tag17-40-der-braeutigam.mp3",
+      "script": "der Bräutigam",
+      "translationVi": "chú rể"
+    },
+    {
+      "filename": "a21-tag17-41-die-feier.mp3",
+      "script": "die Feier",
+      "translationVi": "buổi tiệc"
+    },
+    {
+      "filename": "a21-tag17-42-die-hochzeitstorte.mp3",
+      "script": "die Hochzeitstorte",
+      "translationVi": "bánh cưới"
+    },
+    {
+      "filename": "a21-tag17-43-die-panne.mp3",
+      "script": "die Panne",
+      "translationVi": "sự cố"
+    },
+    {
+      "filename": "a21-tag17-44-anschneiden.mp3",
+      "script": "anschneiden",
+      "translationVi": "cắt miếng đầu tiên"
+    },
+    {
+      "filename": "a21-tag17-45-die-sahne.mp3",
+      "script": "die Sahne",
+      "translationVi": "kem sữa"
+    },
+    {
+      "filename": "a21-tag17-46-uebrigens.mp3",
+      "script": "übrigens",
+      "translationVi": "nhân tiện"
+    },
+    {
+      "filename": "a21-tag17-48-treten.mp3",
+      "script": "treten",
+      "translationVi": "đạp; đá",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "trete",
+          "filename": "a21-tag17-48-ich-trete.mp3"
+        },
+        {
+          "person": "du",
+          "form": "trittst",
+          "filename": "a21-tag17-48-du-trittst.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "tritt",
+          "filename": "a21-tag17-48-er-tritt.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "treten",
+          "filename": "a21-tag17-48-wir-treten.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "tretet",
+          "filename": "a21-tag17-48-ihr-tretet.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "treten",
+          "filename": "a21-tag17-48-sie-treten.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag17-49-treten-auf.mp3",
+      "script": "treten auf",
+      "translationVi": "giẫm lên"
+    },
+    {
+      "filename": "a21-tag17-50-fallen.mp3",
+      "script": "fallen",
+      "translationVi": "rơi; ngã",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "falle",
+          "filename": "a21-tag17-50-ich-falle.mp3"
+        },
+        {
+          "person": "du",
+          "form": "fällst",
+          "filename": "a21-tag17-50-du-faellst.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "fällt",
+          "filename": "a21-tag17-50-er-faellt.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "fallen",
+          "filename": "a21-tag17-50-wir-fallen.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "fallt",
+          "filename": "a21-tag17-50-ihr-fallt.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "fallen",
+          "filename": "a21-tag17-50-sie-fallen.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag17-51-herunterfallen.mp3",
+      "script": "herunterfallen",
+      "translationVi": "rơi xuống",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "falle herunter",
+          "filename": "a21-tag17-51-ich-falle-herunter.mp3"
+        },
+        {
+          "person": "du",
+          "form": "fällst herunter",
+          "filename": "a21-tag17-51-du-faellst-herunter.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "fällt herunter",
+          "filename": "a21-tag17-51-er-faellt-herunter.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "fallen herunter",
+          "filename": "a21-tag17-51-wir-fallen-herunter.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "fallt herunter",
+          "filename": "a21-tag17-51-ihr-fallt-herunter.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "fallen herunter",
+          "filename": "a21-tag17-51-sie-fallen-herunter.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag17-52-nervoes.mp3",
+      "script": "nervös",
+      "translationVi": "hồi hộp"
+    },
+    {
+      "filename": "a21-tag17-53-der-tanz.mp3",
+      "script": "der Tanz",
+      "translationVi": "điệu nhảy"
+    },
+    {
+      "filename": "a21-tag17-54-es-geht-mir-schlecht.mp3",
+      "script": "Es geht mir schlecht.",
+      "translationVi": "Tôi không khỏe."
+    },
+    {
+      "filename": "a21-tag17-55-wild.mp3",
+      "script": "wild",
+      "translationVi": "hoang dã; dữ dội"
+    }
+  ]
 }
