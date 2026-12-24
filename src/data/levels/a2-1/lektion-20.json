@@ -1,3 +1,266 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a21-tag20-01-wenn-es-regnet-werde-ich-meinen-regenschirm-mitnehmen.mp3",
+      "script": "Wenn es regnet, werde ich meinen Regenschirm mitnehmen.",
+      "translationVi": "Nếu trời mưa, tôi sẽ mang theo ô."
+    },
+    {
+      "filename": "a21-tag20-02-ich-gehe-schwimmen-obwohl-das-wasser-kalt-ist.mp3",
+      "script": "Ich gehe schwimmen, obwohl das Wasser kalt ist.",
+      "translationVi": "Tôi đi bơi mặc dù nước lạnh."
+    },
+    {
+      "filename": "a21-tag20-03-er-sagt-dass-er-spaeter-kommt.mp3",
+      "script": "Er sagt, dass er später kommt.",
+      "translationVi": "Anh ấy nói rằng lát nữa anh ấy đến."
+    },
+    {
+      "filename": "a21-tag20-04-ich-frage-mich-ob-er-den-zug-verpasst-hat.mp3",
+      "script": "Ich frage mich, ob er den Zug verpasst hat.",
+      "translationVi": "Tôi tự hỏi liệu anh ấy đã lỡ tàu không."
+    },
+    {
+      "filename": "a21-tag20-05-ich-lese-ein-buch-waehrend-ich-auf-den-bus-warte.mp3",
+      "script": "Ich lese ein Buch, während ich auf den Bus warte.",
+      "translationVi": "Tôi đọc sách trong khi chờ xe buýt."
+    },
+    {
+      "filename": "a21-tag20-06-nachdem.mp3",
+      "script": "nachdem",
+      "translationVi": "sau khi"
+    },
+    {
+      "filename": "a21-tag20-07-nachdem-ich-gegessen-hatte-bin-ich-spazieren-gegangen.mp3",
+      "script": "Nachdem ich gegessen hatte, bin ich spazieren gegangen.",
+      "translationVi": "Sau khi ăn xong, tôi đã đi dạo."
+    },
+    {
+      "filename": "a21-tag20-08-bevor.mp3",
+      "script": "bevor",
+      "translationVi": "trước khi"
+    },
+    {
+      "filename": "a21-tag20-09-bitte-warte-bevor-du-zu-abend-isst.mp3",
+      "script": "Bitte warte, bevor du zu Abend isst.",
+      "translationVi": "Vui lòng đợi trước khi bạn ăn tối."
+    },
+    {
+      "filename": "a21-tag20-10-ich-lerne-deutsch-damit-ich-im-urlaub-mit-deutschen-sprechen-kann.mp3",
+      "script": "Ich lerne Deutsch, damit ich im Urlaub mit Deutschen sprechen kann.",
+      "translationVi": "Tôi học tiếng Đức để có thể nói chuyện với người Đức trong kỳ nghỉ."
+    },
+    {
+      "filename": "a21-tag20-11-er-war-traurig-als-er-die-nachricht-hoerte.mp3",
+      "script": "Er war traurig, als er die Nachricht hörte.",
+      "translationVi": "Anh ấy buồn khi nghe tin đó."
+    },
+    {
+      "filename": "a21-tag20-12-warten-auf.mp3",
+      "script": "warten auf",
+      "translationVi": "chờ đợi (Akkusativ)"
+    },
+    {
+      "filename": "a21-tag20-13-ich-kaufe-meinem-bruder-ein-fahrrad.mp3",
+      "script": "Ich kaufe meinem Bruder ein Fahrrad.",
+      "translationVi": "Tôi mua cho em trai tôi một chiếc xe đạp."
+    },
+    {
+      "filename": "a21-tag20-14-hey-am-samstag-findet-ein-rock-konzert-in-der-naehe-von-deinem-wohnort-statt.mp3",
+      "script": "Hey, am Samstag findet ein Rock-Konzert in der Nähe von deinem Wohnort statt.",
+      "translationVi": "Này, thứ Bảy có một buổi hòa nhạc rock gần nơi bạn sống."
+    },
+    {
+      "filename": "a21-tag20-15-ich-moechte-sehr-gerne-dort-hingehen.mp3",
+      "script": "Ich möchte sehr gerne dort hingehen.",
+      "translationVi": "Mình rất muốn đến đó."
+    },
+    {
+      "filename": "a21-tag20-16-hast-du-lust-mitzukommen.mp3",
+      "script": "Hast du Lust, mitzukommen?",
+      "translationVi": "Bạn có muốn đi cùng không?"
+    },
+    {
+      "filename": "a21-tag20-17-oh-das-hoert-sich-gut-an.mp3",
+      "script": "Oh, das hört sich gut an.",
+      "translationVi": "Ồ, nghe hay đấy."
+    },
+    {
+      "filename": "a21-tag20-18-das-klingt-super.mp3",
+      "script": "Das klingt super!",
+      "translationVi": "Nghe tuyệt đó!"
+    },
+    {
+      "filename": "a21-tag20-19-das-ist-eine-gute-idee.mp3",
+      "script": "Das ist eine gute Idee.",
+      "translationVi": "Đó là một ý hay."
+    },
+    {
+      "filename": "a21-tag20-20-ich-bin-auch-dabei.mp3",
+      "script": "Ich bin auch dabei.",
+      "translationVi": "Mình cũng tham gia."
+    },
+    {
+      "filename": "a21-tag20-21-wie-waere-es-wenn-wir-uns-um-achtzehn-uhr-vor-van-hanh-mall-treffen.mp3",
+      "script": "Wie wäre es, wenn wir uns um achtzehn Uhr vor Van Hanh Mall treffen?",
+      "translationVi": "Chúng ta gặp nhau lúc mười tám giờ trước Van Hanh Mall nhé?"
+    },
+    {
+      "filename": "a21-tag20-22-klingt-gut.mp3",
+      "script": "Klingt gut!",
+      "translationVi": "Nghe hay đó!"
+    },
+    {
+      "filename": "a21-tag20-23-ich-denke-auf-jeden-fall-bringen-wir-die-tickets-mit.mp3",
+      "script": "Ich denke, auf jeden Fall bringen wir die Tickets mit!",
+      "translationVi": "Mình nghĩ chắc chắn chúng ta mang vé theo!"
+    },
+    {
+      "filename": "a21-tag20-24-ich-denke-wir-muessen-auf-jeden-fall-die-tickets-mitbringen.mp3",
+      "script": "Ich denke, wir müssen auf jeden Fall die Tickets mitbringen!",
+      "translationVi": "Mình nghĩ chúng ta nhất định phải mang vé theo!"
+    },
+    {
+      "filename": "a21-tag20-25-es-waere-auch-klug-wenn-wir-eine-leichte-jacke-mitnehmen-weil-es-abends-kuehl-wird.mp3",
+      "script": "Es wäre auch klug, wenn wir eine leichte Jacke mitnehmen, weil es abends kühl wird.",
+      "translationVi": "Mang theo áo khoác mỏng cũng sẽ hợp lý vì tối trời sẽ lạnh."
+    },
+    {
+      "filename": "a21-tag20-26-was-sagst-du-dazu.mp3",
+      "script": "Was sagst du dazu?",
+      "translationVi": "Bạn thấy thế nào?"
+    },
+    {
+      "filename": "a21-tag20-27-stimmt-das-sind-gute-ideen.mp3",
+      "script": "Stimmt, das sind gute Ideen.",
+      "translationVi": "Đúng, đó là những ý hay."
+    },
+    {
+      "filename": "a21-tag20-28-hast-du-schon-karten-gekauft.mp3",
+      "script": "Hast du schon Karten gekauft?",
+      "translationVi": "Bạn đã mua vé chưa?"
+    },
+    {
+      "filename": "a21-tag20-29-besorgen.mp3",
+      "script": "besorgen",
+      "translationVi": "mua; kiếm được"
+    },
+    {
+      "filename": "a21-tag20-30-besorgt.mp3",
+      "script": "besorgt",
+      "translationVi": "đã mua; đã kiếm được (Partizip II của besorgen – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe besorgt",
+          "filename": "a21-tag20-30-ich-habe-besorgt.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast besorgt",
+          "filename": "a21-tag20-30-du-hast-besorgt.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat besorgt",
+          "filename": "a21-tag20-30-er-hat-besorgt.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben besorgt",
+          "filename": "a21-tag20-30-wir-haben-besorgt.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt besorgt",
+          "filename": "a21-tag20-30-ihr-habt-besorgt.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben besorgt",
+          "filename": "a21-tag20-30-sie-haben-besorgt.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag20-31-ja-ich-habe-meine-bereits-online-besorgt.mp3",
+      "script": "Ja, ich habe meine bereits online besorgt.",
+      "translationVi": "Rồi, mình đã mua vé của mình trên mạng rồi."
+    },
+    {
+      "filename": "a21-tag20-32-ich-kann-sie-dir-auch-kaufen.mp3",
+      "script": "Ich kann sie dir auch kaufen.",
+      "translationVi": "Mình cũng có thể mua vé cho bạn."
+    },
+    {
+      "filename": "a21-tag20-33-danke-schoen-das-ist-sehr-nett-von-dir.mp3",
+      "script": "Danke schön, das ist sehr nett von dir.",
+      "translationVi": "Cảm ơn nhiều, bạn tốt quá."
+    },
+    {
+      "filename": "a21-tag20-34-du-bist-nett.mp3",
+      "script": "Du bist nett!",
+      "translationVi": "Bạn thật tốt!"
+    },
+    {
+      "filename": "a21-tag20-35-sag-mir-bescheid-wie-viel-ich-dir-zahlen-soll.mp3",
+      "script": "Sag mir Bescheid, wie viel ich dir zahlen soll.",
+      "translationVi": "Cho mình biết mình phải trả bạn bao nhiêu nhé."
+    },
+    {
+      "filename": "a21-tag20-36-etwas-bequemes.mp3",
+      "script": "etwas Bequemes",
+      "translationVi": "thứ gì đó thoải mái"
+    },
+    {
+      "filename": "a21-tag20-37-etwas-schickeres.mp3",
+      "script": "etwas Schickeres",
+      "translationVi": "thứ gì đó lịch sự hơn"
+    },
+    {
+      "filename": "a21-tag20-39-ich-glaube-ich-werde-mein-lieblingsshirt-anziehen.mp3",
+      "script": "Ich glaube, ich werde mein Lieblingsshirt anziehen.",
+      "translationVi": "Mình nghĩ mình sẽ mặc chiếc áo yêu thích."
+    },
+    {
+      "filename": "a21-tag20-40-du-kannst-tragen-was-du-angenehm-findest.mp3",
+      "script": "Du kannst tragen, was du angenehm findest.",
+      "translationVi": "Bạn cứ mặc gì mà bạn thấy thoải mái."
+    },
+    {
+      "filename": "a21-tag20-41-super-idee.mp3",
+      "script": "Super Idee!",
+      "translationVi": "Ý tuyệt vời!"
+    },
+    {
+      "filename": "a21-tag20-42-ich-freue-mich-schon-darauf.mp3",
+      "script": "Ich freue mich schon darauf.",
+      "translationVi": "Mình đang rất mong chờ."
+    },
+    {
+      "filename": "a21-tag20-43-ich-freue-mich-schon-richtig-darauf.mp3",
+      "script": "Ich freue mich schon richtig darauf.",
+      "translationVi": "Mình thực sự rất mong chờ."
+    },
+    {
+      "filename": "a21-tag20-44-ich-freue-mich-schon-sehr-darauf.mp3",
+      "script": "Ich freue mich schon sehr darauf.",
+      "translationVi": "Mình rất mong chờ."
+    },
+    {
+      "filename": "a21-tag20-45-ich-auch.mp3",
+      "script": "Ich auch!",
+      "translationVi": "Mình cũng vậy!"
+    },
+    {
+      "filename": "a21-tag20-46-dann-bis-samstag.mp3",
+      "script": "Dann bis Samstag!",
+      "translationVi": "Vậy hẹn gặp thứ Bảy!"
+    },
+    {
+      "filename": "a21-tag20-47-dann-bis-dahin.mp3",
+      "script": "Dann bis dahin!",
+      "translationVi": "Vậy hẹn gặp lúc đó nhé!"
+    }
+  ]
 }
