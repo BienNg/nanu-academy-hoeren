@@ -1,3 +1,226 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a21-tag16-01-von-nichts-kommt-nichts.mp3",
+      "script": "Von nichts kommt nichts.",
+      "translationVi": "Không có gì tự nhiên mà có."
+    },
+    {
+      "filename": "a21-tag16-02-das-zeugnis.mp3",
+      "script": "das Zeugnis",
+      "translationVi": "học bạ; bảng điểm"
+    },
+    {
+      "filename": "a21-tag16-03-das-fach.mp3",
+      "script": "das Fach",
+      "translationVi": "môn học"
+    },
+    {
+      "filename": "a21-tag16-04-die-erdkunde.mp3",
+      "script": "die Erdkunde",
+      "translationVi": "môn địa lý"
+    },
+    {
+      "filename": "a21-tag16-05-die-erde.mp3",
+      "script": "die Erde",
+      "translationVi": "Trái Đất; địa cầu"
+    },
+    {
+      "filename": "a21-tag16-06-die-gute-note.mp3",
+      "script": "die gute Note",
+      "translationVi": "điểm tốt"
+    },
+    {
+      "filename": "a21-tag16-07-die-schlechte-note.mp3",
+      "script": "die schlechte Note",
+      "translationVi": "điểm kém"
+    },
+    {
+      "filename": "a21-tag16-08-eine-klasse-wiederholen.mp3",
+      "script": "eine Klasse wiederholen",
+      "translationVi": "học lại một lớp"
+    },
+    {
+      "filename": "a21-tag16-09-das-schuljahr.mp3",
+      "script": "das Schuljahr",
+      "translationVi": "năm học"
+    },
+    {
+      "filename": "a21-tag16-10-sitzen-bleiben.mp3",
+      "script": "sitzen bleiben",
+      "translationVi": "lưu ban"
+    },
+    {
+      "filename": "a21-tag16-11-das-gymnasium.mp3",
+      "script": "das Gymnasium",
+      "translationVi": "trường trung học định hướng vào đại học"
+    },
+    {
+      "filename": "a21-tag16-12-ein-schuljahr-schaffen.mp3",
+      "script": "ein Schuljahr schaffen",
+      "translationVi": "hoàn thành một năm học"
+    },
+    {
+      "filename": "a21-tag16-13-man-muss-eine-klasse-nicht-wiederholen.mp3",
+      "script": "Man muss eine Klasse nicht wiederholen.",
+      "translationVi": "Không phải học lại một lớp."
+    },
+    {
+      "filename": "a21-tag16-14-wer-diese-schule-besucht-kann-spaeter-an-der-universitaet-studieren.mp3",
+      "script": "Wer diese Schule besucht, kann später an der Universität studieren.",
+      "translationVi": "Ai học trường này sau này có thể học đại học."
+    },
+    {
+      "filename": "a21-tag16-15-halten.mp3",
+      "script": "halten",
+      "translationVi": "giữ; cầm; thuyết trình",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "halte",
+          "filename": "a21-tag16-15-ich-halte.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hältst",
+          "filename": "a21-tag16-15-du-haeltst.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hält",
+          "filename": "a21-tag16-15-er-haelt.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "halten",
+          "filename": "a21-tag16-15-wir-halten.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "haltet",
+          "filename": "a21-tag16-15-ihr-haltet.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "halten",
+          "filename": "a21-tag16-15-sie-halten.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag16-16-ein-referat-halten.mp3",
+      "script": "ein Referat halten",
+      "translationVi": "thuyết trình"
+    },
+    {
+      "filename": "a21-tag16-17-eine-praesentation-machen.mp3",
+      "script": "eine Präsentation machen",
+      "translationVi": "làm bài thuyết trình"
+    },
+    {
+      "filename": "a21-tag16-18-das-thema.mp3",
+      "script": "das Thema",
+      "translationVi": "chủ đề"
+    },
+    {
+      "filename": "a21-tag16-19-man-spricht-vor-der-klasse-ueber-ein-thema.mp3",
+      "script": "Man spricht vor der Klasse über ein Thema.",
+      "translationVi": "Người ta nói về một chủ đề trước lớp."
+    },
+    {
+      "filename": "a21-tag16-20-das-abitur.mp3",
+      "script": "das Abitur",
+      "translationVi": "bằng tốt nghiệp trung học đủ điều kiện vào đại học"
+    },
+    {
+      "filename": "a21-tag16-21-die-abschlusspruefung.mp3",
+      "script": "die Abschlussprüfung",
+      "translationVi": "bài thi tốt nghiệp"
+    },
+    {
+      "filename": "a21-tag16-22-das-ist-die-abschlusspruefung-an-einem-gymnasium.mp3",
+      "script": "Das ist die Abschlussprüfung an einem Gymnasium.",
+      "translationVi": "Đó là kỳ thi tốt nghiệp ở trường Gymnasium."
+    },
+    {
+      "filename": "a21-tag16-23-das-gegenteil.mp3",
+      "script": "das Gegenteil",
+      "translationVi": "điều ngược lại"
+    },
+    {
+      "filename": "a21-tag16-24-du-bist-faul.mp3",
+      "script": "Du bist faul.",
+      "translationVi": "Bạn lười biếng."
+    },
+    {
+      "filename": "a21-tag16-25-intelligent.mp3",
+      "script": "intelligent",
+      "translationVi": "thông minh"
+    },
+    {
+      "filename": "a21-tag16-26-schrecklich.mp3",
+      "script": "schrecklich",
+      "translationVi": "kinh khủng"
+    },
+    {
+      "filename": "a21-tag16-27-sich-streiten.mp3",
+      "script": "sich streiten",
+      "translationVi": "cãi nhau"
+    },
+    {
+      "filename": "a21-tag16-28-warum-streiten-eva-und-niki.mp3",
+      "script": "Warum streiten Eva und Niki?",
+      "translationVi": "Tại sao Eva và Niki cãi nhau?"
+    },
+    {
+      "filename": "a21-tag16-29-ich-glaube-sie-streiten-sich-weil-niki-schlecht-in-der-schule-ist.mp3",
+      "script": "Ich glaube, sie streiten sich, weil Niki schlecht in der Schule ist.",
+      "translationVi": "Tôi nghĩ họ cãi nhau vì Niki học kém."
+    },
+    {
+      "filename": "a21-tag16-30-ich-glaube-sie-streiten-sich-weil-niki-viel-spielt.mp3",
+      "script": "Ich glaube, sie streiten sich, weil Niki viel spielt.",
+      "translationVi": "Tôi nghĩ họ cãi nhau vì Niki chơi nhiều."
+    },
+    {
+      "filename": "a21-tag16-33-was-feiern-tim-und-die-familie.mp3",
+      "script": "Was feiern Tim und die Familie?",
+      "translationVi": "Tim và gia đình ăn mừng chuyện gì?"
+    },
+    {
+      "filename": "a21-tag16-34-feiern.mp3",
+      "script": "feiern",
+      "translationVi": "ăn mừng"
+    },
+    {
+      "filename": "a21-tag16-35-sie-feiern-den-geburtstag.mp3",
+      "script": "Sie feiern den Geburtstag.",
+      "translationVi": "Họ tổ chức sinh nhật."
+    },
+    {
+      "filename": "a21-tag16-37-eva-aergert-sich-weil-niki-schon-wieder-eine-fuenf-in-erdkunde-bekommen-hat.mp3",
+      "script": "Eva ärgert sich, weil Niki schon wieder eine Fünf in Erdkunde bekommen hat.",
+      "translationVi": "Eva bực mình vì Niki lại nhận điểm năm môn địa lý."
+    },
+    {
+      "filename": "a21-tag16-38-niki-wollte-auf-das-gymnasium-gehen.mp3",
+      "script": "Niki wollte auf das Gymnasium gehen.",
+      "translationVi": "Niki muốn học trường Gymnasium."
+    },
+    {
+      "filename": "a21-tag16-39-tim-meint-dass-niki-zu-dumm-fuer-das-gymnasium-ist.mp3",
+      "script": "Tim meint, dass Niki zu dumm für das Gymnasium ist.",
+      "translationVi": "Tim cho rằng Niki quá kém để học ở trường Gymnasium."
+    },
+    {
+      "filename": "a21-tag16-40-tim-denkt-dass-niki-leicht-eine-vier-in-erdkunde-schaffen-kann.mp3",
+      "script": "Tim denkt, dass Niki leicht eine Vier in Erdkunde schaffen kann.",
+      "translationVi": "Tim nghĩ Niki dễ dàng đạt điểm bốn môn địa lý."
+    },
+    {
+      "filename": "a21-tag16-43-eva-und-dimi-freuen-sich-weil-niki-das-schuljahr-nun-doch-schafft.mp3",
+      "script": "Eva und Dimi freuen sich, weil Niki das Schuljahr nun doch schafft.",
+      "translationVi": "Eva và Dimi vui vì cuối cùng Niki vẫn hoàn thành được năm học."
+    }
+  ]
 }
