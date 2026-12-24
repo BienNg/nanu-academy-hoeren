@@ -1,3 +1,1128 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a21-tag15-01-koennen.mp3",
+      "script": "können",
+      "translationVi": "đã có thể (Präteritum)",
+      "praeteritumConjugation": [
+        {
+          "person": "ich",
+          "form": "konnte",
+          "filename": "a21-tag15-01-ich-konnte.mp3"
+        },
+        {
+          "person": "du",
+          "form": "konntest",
+          "filename": "a21-tag15-01-du-konntest.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "konnte",
+          "filename": "a21-tag15-01-er-konnte.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "konnten",
+          "filename": "a21-tag15-01-wir-konnten.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "konntet",
+          "filename": "a21-tag15-01-ihr-konntet.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "konnten",
+          "filename": "a21-tag15-01-sie-konnten.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag15-02-wollen.mp3",
+      "script": "wollen",
+      "translationVi": "đã muốn (Präteritum)",
+      "praeteritumConjugation": [
+        {
+          "person": "ich",
+          "form": "wollte",
+          "filename": "a21-tag15-02-ich-wollte.mp3"
+        },
+        {
+          "person": "du",
+          "form": "wolltest",
+          "filename": "a21-tag15-02-du-wolltest.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "wollte",
+          "filename": "a21-tag15-02-er-wollte.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "wollten",
+          "filename": "a21-tag15-02-wir-wollten.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "wolltet",
+          "filename": "a21-tag15-02-ihr-wolltet.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "wollten",
+          "filename": "a21-tag15-02-sie-wollten.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag15-03-duerfen.mp3",
+      "script": "dürfen",
+      "translationVi": "đã được phép (Präteritum)",
+      "praeteritumConjugation": [
+        {
+          "person": "ich",
+          "form": "durfte",
+          "filename": "a21-tag15-03-ich-durfte.mp3"
+        },
+        {
+          "person": "du",
+          "form": "durftest",
+          "filename": "a21-tag15-03-du-durftest.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "durfte",
+          "filename": "a21-tag15-03-er-durfte.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "durften",
+          "filename": "a21-tag15-03-wir-durften.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "durftet",
+          "filename": "a21-tag15-03-ihr-durftet.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "durften",
+          "filename": "a21-tag15-03-sie-durften.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag15-04-sollen.mp3",
+      "script": "sollen",
+      "translationVi": "đã nên; được yêu cầu (Präteritum)",
+      "praeteritumConjugation": [
+        {
+          "person": "ich",
+          "form": "sollte",
+          "filename": "a21-tag15-04-ich-sollte.mp3"
+        },
+        {
+          "person": "du",
+          "form": "solltest",
+          "filename": "a21-tag15-04-du-solltest.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "sollte",
+          "filename": "a21-tag15-04-er-sollte.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "sollten",
+          "filename": "a21-tag15-04-wir-sollten.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "solltet",
+          "filename": "a21-tag15-04-ihr-solltet.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "sollten",
+          "filename": "a21-tag15-04-sie-sollten.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag15-05-muessen.mp3",
+      "script": "müssen",
+      "translationVi": "đã phải (Präteritum)",
+      "praeteritumConjugation": [
+        {
+          "person": "ich",
+          "form": "musste",
+          "filename": "a21-tag15-05-ich-musste.mp3"
+        },
+        {
+          "person": "du",
+          "form": "musstest",
+          "filename": "a21-tag15-05-du-musstest.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "musste",
+          "filename": "a21-tag15-05-er-musste.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "mussten",
+          "filename": "a21-tag15-05-wir-mussten.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "musstet",
+          "filename": "a21-tag15-05-ihr-musstet.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "mussten",
+          "filename": "a21-tag15-05-sie-mussten.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag15-06-moegen.mp3",
+      "script": "mögen",
+      "translationVi": "đã thích (Präteritum)",
+      "praeteritumConjugation": [
+        {
+          "person": "ich",
+          "form": "mochte",
+          "filename": "a21-tag15-06-ich-mochte.mp3"
+        },
+        {
+          "person": "du",
+          "form": "mochtest",
+          "filename": "a21-tag15-06-du-mochtest.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "mochte",
+          "filename": "a21-tag15-06-er-mochte.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "mochten",
+          "filename": "a21-tag15-06-wir-mochten.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "mochtet",
+          "filename": "a21-tag15-06-ihr-mochtet.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "mochten",
+          "filename": "a21-tag15-06-sie-mochten.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag15-07-ich-konnte-gestern-nicht-zum-treffen-gehen-weil-ich-viel-arbeit-hatte.mp3",
+      "script": "Ich konnte gestern nicht zum Treffen gehen, weil ich viel Arbeit hatte.",
+      "translationVi": "Hôm qua tôi không thể đến buổi gặp vì có nhiều việc."
+    },
+    {
+      "filename": "a21-tag15-08-er-durfte-gestern-nicht-fernsehen-weil-er-seine-hausaufgaben-machen-musste.mp3",
+      "script": "Er durfte gestern nicht fernsehen, weil er seine Hausaufgaben machen musste.",
+      "translationVi": "Hôm qua anh ấy không được xem tivi vì phải làm bài tập về nhà."
+    },
+    {
+      "filename": "a21-tag15-09-einhalten.mp3",
+      "script": "einhalten",
+      "translationVi": "tuân thủ; đáp ứng đúng hạn",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "halte ein",
+          "filename": "a21-tag15-09-ich-halte-ein.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hältst ein",
+          "filename": "a21-tag15-09-du-haeltst-ein.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hält ein",
+          "filename": "a21-tag15-09-er-haelt-ein.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "halten ein",
+          "filename": "a21-tag15-09-wir-halten-ein.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "haltet ein",
+          "filename": "a21-tag15-09-ihr-haltet-ein.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "halten ein",
+          "filename": "a21-tag15-09-sie-halten-ein.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag15-10-wir-mussten-gestern-spaet-arbeiten-damit-wir-die-deadline-einhalten-konnten.mp3",
+      "script": "Wir mussten gestern spät arbeiten, damit wir die Deadline einhalten konnten.",
+      "translationVi": "Hôm qua chúng tôi phải làm việc muộn để kịp thời hạn."
+    },
+    {
+      "filename": "a21-tag15-11-geben.mp3",
+      "script": "geben",
+      "translationVi": "đã cho; đã có (Präteritum)",
+      "praeteritumConjugation": [
+        {
+          "person": "ich",
+          "form": "gab",
+          "filename": "a21-tag15-11-ich-gab.mp3"
+        },
+        {
+          "person": "du",
+          "form": "gabst",
+          "filename": "a21-tag15-11-du-gabst.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "gab",
+          "filename": "a21-tag15-11-er-gab.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "gaben",
+          "filename": "a21-tag15-11-wir-gaben.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "gabt",
+          "filename": "a21-tag15-11-ihr-gabt.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "gaben",
+          "filename": "a21-tag15-11-sie-gaben.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag15-12-wir-wollten-gestern-ins-kino-gehen-aber-es-gab-keine-tickets-mehr.mp3",
+      "script": "Wir wollten gestern ins Kino gehen, aber es gab keine Tickets mehr.",
+      "translationVi": "Hôm qua chúng tôi muốn đi xem phim, nhưng đã hết vé."
+    },
+    {
+      "filename": "a21-tag15-13-geplaudert.mp3",
+      "script": "geplaudert",
+      "translationVi": "đã trò chuyện (Partizip II của plaudern – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe geplaudert",
+          "filename": "a21-tag15-13-ich-habe-geplaudert.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast geplaudert",
+          "filename": "a21-tag15-13-du-hast-geplaudert.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat geplaudert",
+          "filename": "a21-tag15-13-er-hat-geplaudert.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben geplaudert",
+          "filename": "a21-tag15-13-wir-haben-geplaudert.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt geplaudert",
+          "filename": "a21-tag15-13-ihr-habt-geplaudert.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben geplaudert",
+          "filename": "a21-tag15-13-sie-haben-geplaudert.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag15-14-gestern-abend-sollten-wir-frueh-ins-bett-gehen-aber-wir-haben-bis-spaet-in-die-nacht-geplaudert.mp3",
+      "script": "Gestern Abend sollten wir früh ins Bett gehen, aber wir haben bis spät in die Nacht geplaudert.",
+      "translationVi": "Tối qua lẽ ra chúng tôi nên đi ngủ sớm, nhưng lại trò chuyện đến khuya."
+    },
+    {
+      "filename": "a21-tag15-15-er-mochte-gestern-den-neuen-lehrer-nicht-weil-er-zu-streng-war.mp3",
+      "script": "Er mochte gestern den neuen Lehrer nicht, weil er zu streng war.",
+      "translationVi": "Hôm qua anh ấy không thích giáo viên mới vì thầy quá nghiêm khắc."
+    },
+    {
+      "filename": "a21-tag15-16-er-mochte-nicht-den-neuen-lehrer-gestern-weil-er-zu-streng-war.mp3",
+      "script": "Er mochte nicht den neuen Lehrer gestern, weil er zu streng war.",
+      "translationVi": "Hôm qua anh ấy không thích giáo viên mới vì thầy quá nghiêm khắc."
+    },
+    {
+      "filename": "a21-tag15-17-und-wie-war-deine-woche.mp3",
+      "script": "Und? Wie war deine Woche?",
+      "translationVi": "Thế nào? Tuần của bạn thế nào?"
+    },
+    {
+      "filename": "a21-tag15-18-ach-ich-hatte-viel-zu-tun.mp3",
+      "script": "Ach, ich hatte viel zu tun.",
+      "translationVi": "Ôi, tôi có nhiều việc phải làm."
+    },
+    {
+      "filename": "a21-tag15-19-von-montag-bis-freitag-musste-ich-arbeiten.mp3",
+      "script": "Von Montag bis Freitag musste ich arbeiten.",
+      "translationVi": "Từ thứ Hai đến thứ Sáu tôi phải làm việc."
+    },
+    {
+      "filename": "a21-tag15-20-nach-der-arbeit-durfte-ich-noch-die-wohnung-aufraeumen-und-kochen.mp3",
+      "script": "Nach der Arbeit durfte ich noch die Wohnung aufräumen und kochen.",
+      "translationVi": "Sau giờ làm tôi còn “được phép” dọn nhà và nấu ăn."
+    },
+    {
+      "filename": "a21-tag15-21-ich-konnte-mich-fast-gar-nicht-ausruhen.mp3",
+      "script": "Ich konnte mich fast gar nicht ausruhen.",
+      "translationVi": "Tôi hầu như không thể nghỉ ngơi chút nào."
+    },
+    {
+      "filename": "a21-tag15-22-durftest-du-nicht-mal-eine-pause-machen.mp3",
+      "script": "Durftest du nicht mal eine Pause machen?",
+      "translationVi": "Bạn thậm chí không được nghỉ một chút sao?"
+    },
+    {
+      "filename": "a21-tag15-23-nein-das-konnte-ich-nicht.mp3",
+      "script": "Nein, das konnte ich nicht.",
+      "translationVi": "Không, tôi không thể."
+    },
+    {
+      "filename": "a21-tag15-24-wir-hatten-naemlich-besuch-aus-berlin.mp3",
+      "script": "Wir hatten nämlich Besuch aus Berlin.",
+      "translationVi": "Vì chúng tôi có khách từ Berlin đến thăm."
+    },
+    {
+      "filename": "a21-tag15-25-wolltest-du-deine-freunde-denn-nicht-treffen.mp3",
+      "script": "Wolltest du deine Freunde denn nicht treffen?",
+      "translationVi": "Thế bạn không muốn gặp bạn bè sao?"
+    },
+    {
+      "filename": "a21-tag15-26-doch-schon.mp3",
+      "script": "Doch, schon.",
+      "translationVi": "Có chứ."
+    },
+    {
+      "filename": "a21-tag15-27-aber-die-ganze-woche-musste-ich-arbeiten-und-abends-sollte-ich-ihnen-die-stadt-zeigen.mp3",
+      "script": "Aber die ganze Woche musste ich arbeiten und abends sollte ich ihnen die Stadt zeigen.",
+      "translationVi": "Nhưng cả tuần tôi phải đi làm và buổi tối còn phải dẫn họ đi tham quan thành phố."
+    },
+    {
+      "filename": "a21-tag15-28-das-war-ein-bisschen-zu-viel-fuer-mich.mp3",
+      "script": "Das war ein bisschen zu viel für mich!",
+      "translationVi": "Như vậy hơi quá sức đối với tôi!"
+    },
+    {
+      "filename": "a21-tag15-29-sie-konnte-gestern-nicht-kommen-weil-sie-krank-war.mp3",
+      "script": "Sie konnte gestern nicht kommen, weil sie krank war.",
+      "translationVi": "Hôm qua cô ấy không thể đến vì bị ốm."
+    },
+    {
+      "filename": "a21-tag15-30-er-musste-gestern-lange-arbeiten-und-hatte-keine-zeit-fuer-sie.mp3",
+      "script": "Er musste gestern lange arbeiten und hatte keine Zeit für sie.",
+      "translationVi": "Hôm qua anh ấy phải làm việc lâu và không có thời gian dành cho cô ấy."
+    },
+    {
+      "filename": "a21-tag15-31-ihr-wolltet-gestern-ins-kino-gehen-aber-es-gab-keine-guten-filme.mp3",
+      "script": "Ihr wolltet gestern ins Kino gehen, aber es gab keine guten Filme.",
+      "translationVi": "Hôm qua các bạn muốn đi xem phim, nhưng không có phim hay."
+    },
+    {
+      "filename": "a21-tag15-32-wir-durften-nach-zweiundzwanzig-uhr-nicht-mehr-ausgehen-deshalb-haben-wir-zu-hause-spiele-gespielt.mp3",
+      "script": "Wir durften nach zweiundzwanzig Uhr nicht mehr ausgehen, deshalb haben wir zu Hause Spiele gespielt.",
+      "translationVi": "Sau mười giờ tối chúng tôi không được ra ngoài nữa, vì vậy chúng tôi đã chơi trò chơi ở nhà."
+    },
+    {
+      "filename": "a21-tag15-33-ich-wollte-heute-frueh-aufstehen-aber-ich-habe-verschlafen.mp3",
+      "script": "Ich wollte heute früh aufstehen, aber ich habe verschlafen.",
+      "translationVi": "Sáng nay tôi muốn dậy sớm, nhưng đã ngủ quên."
+    },
+    {
+      "filename": "a21-tag15-34-der-kurs.mp3",
+      "script": "der Kurs",
+      "translationVi": "khóa học"
+    },
+    {
+      "filename": "a21-tag15-35-das-fruehjahr.mp3",
+      "script": "das Frühjahr",
+      "translationVi": "mùa xuân; đầu năm"
+    },
+    {
+      "filename": "a21-tag15-36-der-anfaenger.mp3",
+      "script": "der Anfänger",
+      "translationVi": "người mới bắt đầu (nam)"
+    },
+    {
+      "filename": "a21-tag15-37-die-anfaengerin.mp3",
+      "script": "die Anfängerin",
+      "translationVi": "người mới bắt đầu (nữ)"
+    },
+    {
+      "filename": "a21-tag15-38-gesessen.mp3",
+      "script": "gesessen",
+      "translationVi": "đã ngồi (Partizip II của sitzen – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe gesessen",
+          "filename": "a21-tag15-38-ich-habe-gesessen.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast gesessen",
+          "filename": "a21-tag15-38-du-hast-gesessen.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat gesessen",
+          "filename": "a21-tag15-38-er-hat-gesessen.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben gesessen",
+          "filename": "a21-tag15-38-wir-haben-gesessen.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt gesessen",
+          "filename": "a21-tag15-38-ihr-habt-gesessen.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben gesessen",
+          "filename": "a21-tag15-38-sie-haben-gesessen.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag15-39-sie-haben-noch-nie-auf-einem-fahrrad-gesessen-und-sie-wollen-gern-radfahren-lernen.mp3",
+      "script": "Sie haben noch nie auf einem Fahrrad gesessen und Sie wollen gern Radfahren lernen?",
+      "translationVi": "Bạn chưa từng ngồi trên xe đạp và muốn học đi xe đạp?"
+    },
+    {
+      "filename": "a21-tag15-40-dann-sind-sie-bei-uns-genau-richtig.mp3",
+      "script": "Dann sind Sie bei uns genau richtig!",
+      "translationVi": "Vậy thì bạn đã tìm đúng chỗ!"
+    },
+    {
+      "filename": "a21-tag15-41-die-theorie.mp3",
+      "script": "die Theorie",
+      "translationVi": "lý thuyết"
+    },
+    {
+      "filename": "a21-tag15-42-die-bedeutung.mp3",
+      "script": "die Bedeutung",
+      "translationVi": "ý nghĩa"
+    },
+    {
+      "filename": "a21-tag15-43-der-fachbegriff.mp3",
+      "script": "der Fachbegriff",
+      "translationVi": "thuật ngữ chuyên ngành"
+    },
+    {
+      "filename": "a21-tag15-44-der-umgang.mp3",
+      "script": "der Umgang",
+      "translationVi": "cách ứng xử; cách sử dụng"
+    },
+    {
+      "filename": "a21-tag15-45-der-umgang-mit.mp3",
+      "script": "der Umgang mit",
+      "translationVi": "cách ứng xử với; cách sử dụng"
+    },
+    {
+      "filename": "a21-tag15-46-das-lehrmaterial.mp3",
+      "script": "das Lehrmaterial",
+      "translationVi": "tài liệu giảng dạy"
+    },
+    {
+      "filename": "a21-tag15-47-sie-moechten-den-fuehrerschein-machen-verstehen-aber-die-fragen-fuer-die-theoriepruefung-nicht-richtig.mp3",
+      "script": "Sie möchten den Führerschein machen, verstehen aber die Fragen für die Theorieprüfung nicht richtig?",
+      "translationVi": "Bạn muốn thi lấy bằng lái xe nhưng chưa hiểu rõ các câu hỏi thi lý thuyết?"
+    },
+    {
+      "filename": "a21-tag15-48-in-diesem-kurs-lernen-sie-die-sprachliche-und-inhaltliche-bedeutung-der-fachbegriffe.mp3",
+      "script": "In diesem Kurs lernen Sie die sprachliche und inhaltliche Bedeutung der Fachbegriffe.",
+      "translationVi": "Trong khóa học này, bạn sẽ học ý nghĩa ngôn ngữ và nội dung của các thuật ngữ chuyên ngành."
+    },
+    {
+      "filename": "a21-tag15-49-ausserdem-helfen-wir-ihnen-beim-umgang-mit-den-lehrmaterialien.mp3",
+      "script": "Außerdem helfen wir Ihnen beim Umgang mit den Lehrmaterialien.",
+      "translationVi": "Ngoài ra, chúng tôi giúp bạn biết cách sử dụng tài liệu học tập."
+    },
+    {
+      "filename": "a21-tag15-50-einfuehren.mp3",
+      "script": "einführen",
+      "translationVi": "giới thiệu; dẫn nhập"
+    },
+    {
+      "filename": "a21-tag15-51-die-einfuehrung.mp3",
+      "script": "die Einführung",
+      "translationVi": "sự giới thiệu; phần nhập môn"
+    },
+    {
+      "filename": "a21-tag15-52-speichern.mp3",
+      "script": "speichern",
+      "translationVi": "lưu (dữ liệu)",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "speichere",
+          "filename": "a21-tag15-52-ich-speichere.mp3"
+        },
+        {
+          "person": "du",
+          "form": "speicherst",
+          "filename": "a21-tag15-52-du-speicherst.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "speichert",
+          "filename": "a21-tag15-52-er-speichert.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "speichern",
+          "filename": "a21-tag15-52-wir-speichern.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "speichert",
+          "filename": "a21-tag15-52-ihr-speichert.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "speichern",
+          "filename": "a21-tag15-52-sie-speichern.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag15-53-drucken.mp3",
+      "script": "drucken",
+      "translationVi": "in"
+    },
+    {
+      "filename": "a21-tag15-54-das-digitalfoto.mp3",
+      "script": "das Digitalfoto",
+      "translationVi": "ảnh kỹ thuật số"
+    },
+    {
+      "filename": "a21-tag15-55-lernen-sie-den-sicheren-umgang-mit-word-schreiben-speichern-drucken-aber-auch-die-arbeit-mit-digitalfotos-und-vieles-mehr.mp3",
+      "script": "Lernen Sie den sicheren Umgang mit Word: schreiben, speichern, drucken, aber auch die Arbeit mit Digitalfotos und vieles mehr.",
+      "translationVi": "Hãy học cách sử dụng Word thành thạo: soạn văn bản, lưu, in, xử lý ảnh kỹ thuật số và nhiều nội dung khác."
+    },
+    {
+      "filename": "a21-tag15-56-der-fortgeschrittene.mp3",
+      "script": "der Fortgeschrittene",
+      "translationVi": "người học ở trình độ nâng cao"
+    },
+    {
+      "filename": "a21-tag15-57-die-suchmaschine.mp3",
+      "script": "die Suchmaschine",
+      "translationVi": "công cụ tìm kiếm"
+    },
+    {
+      "filename": "a21-tag15-58-sie-haben-schon-erfahrung-mit-dem-internet.mp3",
+      "script": "Sie haben schon Erfahrung mit dem Internet?",
+      "translationVi": "Bạn đã có kinh nghiệm sử dụng Internet?"
+    },
+    {
+      "filename": "a21-tag15-59-hier-lernen-sie-mehr-ueber-den-umgang-mit-suchmaschinen-und-web-katalogen.mp3",
+      "script": "Hier lernen Sie mehr über den Umgang mit Suchmaschinen und Web-Katalogen.",
+      "translationVi": "Ở đây bạn sẽ học thêm về cách sử dụng công cụ tìm kiếm và danh mục web."
+    },
+    {
+      "filename": "a21-tag15-60-vorbereiten.mp3",
+      "script": "vorbereiten",
+      "translationVi": "chuẩn bị"
+    },
+    {
+      "filename": "a21-tag15-61-die-vorbereitung.mp3",
+      "script": "die Vorbereitung",
+      "translationVi": "sự chuẩn bị"
+    },
+    {
+      "filename": "a21-tag15-62-die-migrantin.mp3",
+      "script": "die Migrantin",
+      "translationVi": "người nhập cư (nữ)"
+    },
+    {
+      "filename": "a21-tag15-63-der-migrant.mp3",
+      "script": "der Migrant",
+      "translationVi": "người nhập cư (nam)"
+    },
+    {
+      "filename": "a21-tag15-64-der-lehrgang.mp3",
+      "script": "der Lehrgang",
+      "translationVi": "khóa đào tạo"
+    },
+    {
+      "filename": "a21-tag15-65-einjaehrig.mp3",
+      "script": "einjährig",
+      "translationVi": "kéo dài một năm"
+    },
+    {
+      "filename": "a21-tag15-66-aus-allen-laendern.mp3",
+      "script": "aus allen Ländern",
+      "translationVi": "từ tất cả các quốc gia"
+    },
+    {
+      "filename": "a21-tag15-67-das-land.mp3",
+      "script": "das Land",
+      "translationVi": "đất nước"
+    },
+    {
+      "filename": "a21-tag15-68-die-kompetenz.mp3",
+      "script": "die Kompetenz",
+      "translationVi": "năng lực"
+    },
+    {
+      "filename": "a21-tag15-69-erwerben.mp3",
+      "script": "erwerben",
+      "translationVi": "đạt được; tiếp thu",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "erwerbe",
+          "filename": "a21-tag15-69-ich-erwerbe.mp3"
+        },
+        {
+          "person": "du",
+          "form": "erwirbst",
+          "filename": "a21-tag15-69-du-erwirbst.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "erwirbt",
+          "filename": "a21-tag15-69-er-erwirbt.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "erwerben",
+          "filename": "a21-tag15-69-wir-erwerben.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "erwerbt",
+          "filename": "a21-tag15-69-ihr-erwerbt.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "erwerben",
+          "filename": "a21-tag15-69-sie-erwerben.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag15-71-der-vortrag.mp3",
+      "script": "der Vortrag",
+      "translationVi": "bài thuyết trình"
+    },
+    {
+      "filename": "a21-tag15-72-die-bewerbung.mp3",
+      "script": "die Bewerbung",
+      "translationVi": "đơn ứng tuyển; việc ứng tuyển"
+    },
+    {
+      "filename": "a21-tag15-73-das-bewerbungsschreiben.mp3",
+      "script": "das Bewerbungsschreiben",
+      "translationVi": "thư xin việc"
+    },
+    {
+      "filename": "a21-tag15-74-vortragen.mp3",
+      "script": "vortragen",
+      "translationVi": "trình bày; thuyết trình",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "trage vor",
+          "filename": "a21-tag15-74-ich-trage-vor.mp3"
+        },
+        {
+          "person": "du",
+          "form": "trägst vor",
+          "filename": "a21-tag15-74-du-traegst-vor.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "trägt vor",
+          "filename": "a21-tag15-74-er-traegt-vor.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "tragen vor",
+          "filename": "a21-tag15-74-wir-tragen-vor.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "tragt vor",
+          "filename": "a21-tag15-74-ihr-tragt-vor.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "tragen vor",
+          "filename": "a21-tag15-74-sie-tragen-vor.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag15-75-praesentieren.mp3",
+      "script": "präsentieren",
+      "translationVi": "trình bày; thuyết trình"
+    },
+    {
+      "filename": "a21-tag15-76-das-vorstellungsgespraech.mp3",
+      "script": "das Vorstellungsgespräch",
+      "translationVi": "buổi phỏng vấn xin việc"
+    },
+    {
+      "filename": "a21-tag15-77-das-bewerbungsgespraech.mp3",
+      "script": "das Bewerbungsgespräch",
+      "translationVi": "buổi phỏng vấn xin việc"
+    },
+    {
+      "filename": "a21-tag15-78-der-experte.mp3",
+      "script": "der Experte",
+      "translationVi": "chuyên gia (nam)"
+    },
+    {
+      "filename": "a21-tag15-79-die-expertin.mp3",
+      "script": "die Expertin",
+      "translationVi": "chuyên gia (nữ)"
+    },
+    {
+      "filename": "a21-tag15-80-der-tipp.mp3",
+      "script": "der Tipp",
+      "translationVi": "mẹo; lời khuyên"
+    },
+    {
+      "filename": "a21-tag15-81-der-trick.mp3",
+      "script": "der Trick",
+      "translationVi": "mánh; mẹo"
+    },
+    {
+      "filename": "a21-tag15-82-wie-bewirbt-man-sich-richtig.mp3",
+      "script": "Wie bewirbt man sich richtig?",
+      "translationVi": "Làm thế nào để ứng tuyển đúng cách?"
+    },
+    {
+      "filename": "a21-tag15-83-wie-formuliert-man-das-bewerbungsschreiben.mp3",
+      "script": "Wie formuliert man das Bewerbungsschreiben?",
+      "translationVi": "Làm thế nào để viết thư xin việc?"
+    },
+    {
+      "filename": "a21-tag15-84-wie-praesentiert-man-sich-beim-vorstellungsgespraech.mp3",
+      "script": "Wie präsentiert man sich beim Vorstellungsgespräch?",
+      "translationVi": "Làm thế nào để thể hiện bản thân trong buổi phỏng vấn xin việc?"
+    },
+    {
+      "filename": "a21-tag15-85-unsere-expertin-zeigt-ihnen-die-besten-tipps-und-tricks.mp3",
+      "script": "Unsere Expertin zeigt Ihnen die besten Tipps und Tricks.",
+      "translationVi": "Chuyên gia của chúng tôi sẽ chỉ cho bạn những lời khuyên và mẹo hữu ích nhất."
+    },
+    {
+      "filename": "a21-tag15-86-fit-in-englisch.mp3",
+      "script": "fit in Englisch",
+      "translationVi": "giỏi tiếng Anh"
+    },
+    {
+      "filename": "a21-tag15-87-die-zweitsprache.mp3",
+      "script": "die Zweitsprache",
+      "translationVi": "ngôn ngữ thứ hai"
+    },
+    {
+      "filename": "a21-tag15-88-die-einbuergerung.mp3",
+      "script": "die Einbürgerung",
+      "translationVi": "sự nhập quốc tịch"
+    },
+    {
+      "filename": "a21-tag15-89-erfahren.mp3",
+      "script": "erfahren",
+      "translationVi": "biết được; trải nghiệm",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "erfahre",
+          "filename": "a21-tag15-89-ich-erfahre.mp3"
+        },
+        {
+          "person": "du",
+          "form": "erfährst",
+          "filename": "a21-tag15-89-du-erfaehrst.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "erfährt",
+          "filename": "a21-tag15-89-er-erfaehrt.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "erfahren",
+          "filename": "a21-tag15-89-wir-erfahren.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "erfahrt",
+          "filename": "a21-tag15-89-ihr-erfahrt.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "erfahren",
+          "filename": "a21-tag15-89-sie-erfahren.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag15-90-der-ablauf.mp3",
+      "script": "der Ablauf",
+      "translationVi": "quy trình; diễn biến"
+    },
+    {
+      "filename": "a21-tag15-91-in-diesem-kurs-lernen-sie-die-testfragen-zu-verstehen-und-erfahren-auch-etwas-ueber-den-ablauf-der-pruefung.mp3",
+      "script": "In diesem Kurs lernen Sie, die Testfragen zu verstehen und erfahren auch etwas über den Ablauf der Prüfung.",
+      "translationVi": "Trong khóa học này, bạn sẽ học cách hiểu các câu hỏi và tìm hiểu thêm về quy trình thi."
+    },
+    {
+      "filename": "a21-tag15-92-die-qualifikation.mp3",
+      "script": "die Qualifikation",
+      "translationVi": "trình độ chuyên môn; năng lực chuyên môn"
+    },
+    {
+      "filename": "a21-tag15-93-halbjaehrig.mp3",
+      "script": "halbjährig",
+      "translationVi": "kéo dài nửa năm"
+    },
+    {
+      "filename": "a21-tag15-94-das-zertifikat.mp3",
+      "script": "das Zertifikat",
+      "translationVi": "chứng chỉ"
+    },
+    {
+      "filename": "a21-tag15-95-der-abschluss.mp3",
+      "script": "der Abschluss",
+      "translationVi": "bằng tốt nghiệp; sự hoàn thành"
+    },
+    {
+      "filename": "a21-tag15-96-der-bereich.mp3",
+      "script": "der Bereich",
+      "translationVi": "lĩnh vực"
+    },
+    {
+      "filename": "a21-tag15-97-die-pflege.mp3",
+      "script": "die Pflege",
+      "translationVi": "chăm sóc; điều dưỡng"
+    },
+    {
+      "filename": "a21-tag15-98-die-foerderung.mp3",
+      "script": "die Förderung",
+      "translationVi": "sự hỗ trợ; tài trợ"
+    },
+    {
+      "filename": "a21-tag15-99-die-bundesagentur-fuer-arbeit.mp3",
+      "script": "die Bundesagentur für Arbeit",
+      "translationVi": "Cơ quan Việc làm Liên bang Đức"
+    },
+    {
+      "filename": "a21-tag15-100-die-beratung.mp3",
+      "script": "die Beratung",
+      "translationVi": "sự tư vấn"
+    },
+    {
+      "filename": "a21-tag15-101-beraten.mp3",
+      "script": "beraten",
+      "translationVi": "tư vấn",
+      "conjugation": [
+        {
+          "person": "ich",
+          "form": "berate",
+          "filename": "a21-tag15-101-ich-berate.mp3"
+        },
+        {
+          "person": "du",
+          "form": "berätst",
+          "filename": "a21-tag15-101-du-beraetst.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "berät",
+          "filename": "a21-tag15-101-er-beraet.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "beraten",
+          "filename": "a21-tag15-101-wir-beraten.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "beratet",
+          "filename": "a21-tag15-101-ihr-beratet.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "beraten",
+          "filename": "a21-tag15-101-sie-beraten.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag15-102-der-erste-hilfe-kurs.mp3",
+      "script": "der Erste-Hilfe-Kurs",
+      "translationVi": "khóa học sơ cứu"
+    },
+    {
+      "filename": "a21-tag15-103-sich-verletzen.mp3",
+      "script": "sich verletzen",
+      "translationVi": "bị thương"
+    },
+    {
+      "filename": "a21-tag15-104-gefallen.mp3",
+      "script": "gefallen",
+      "translationVi": "đã ngã (Partizip II của fallen – đi với sein)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "bin gefallen",
+          "filename": "a21-tag15-104-ich-bin-gefallen.mp3"
+        },
+        {
+          "person": "du",
+          "form": "bist gefallen",
+          "filename": "a21-tag15-104-du-bist-gefallen.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "ist gefallen",
+          "filename": "a21-tag15-104-er-ist-gefallen.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "sind gefallen",
+          "filename": "a21-tag15-104-wir-sind-gefallen.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "seid gefallen",
+          "filename": "a21-tag15-104-ihr-seid-gefallen.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "sind gefallen",
+          "filename": "a21-tag15-104-sie-sind-gefallen.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag15-105-jemand-ist-vom-fahrrad-gefallen.mp3",
+      "script": "Jemand ist vom Fahrrad gefallen.",
+      "translationVi": "Có người bị ngã xe đạp."
+    },
+    {
+      "filename": "a21-tag15-106-verletzt.mp3",
+      "script": "verletzt",
+      "translationVi": "đã bị thương (Partizip II của verletzen – phản thân, đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe mich verletzt",
+          "filename": "a21-tag15-106-ich-habe-mich-verletzt.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast dich verletzt",
+          "filename": "a21-tag15-106-du-hast-dich-verletzt.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat sich verletzt",
+          "filename": "a21-tag15-106-er-hat-sich-verletzt.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben uns verletzt",
+          "filename": "a21-tag15-106-wir-haben-uns-verletzt.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt euch verletzt",
+          "filename": "a21-tag15-106-ihr-habt-euch-verletzt.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben sich verletzt",
+          "filename": "a21-tag15-106-sie-haben-sich-verletzt.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag15-107-hast-du-dich-verletzt.mp3",
+      "script": "Hast du dich verletzt?",
+      "translationVi": "Bạn có bị thương không?"
+    },
+    {
+      "filename": "a21-tag15-108-blutest-du.mp3",
+      "script": "Blutest du?",
+      "translationVi": "Bạn có bị chảy máu không?"
+    },
+    {
+      "filename": "a21-tag15-109-der-griff.mp3",
+      "script": "der Griff",
+      "translationVi": "tay cầm; tay nắm"
+    },
+    {
+      "filename": "a21-tag15-110-der-handgriff.mp3",
+      "script": "der Handgriff",
+      "translationVi": "thao tác bằng tay"
+    },
+    {
+      "filename": "a21-tag15-111-die-notsituation.mp3",
+      "script": "die Notsituation",
+      "translationVi": "tình huống khẩn cấp"
+    },
+    {
+      "filename": "a21-tag15-112-die-not.mp3",
+      "script": "die Not",
+      "translationVi": "tình cảnh nguy cấp"
+    },
+    {
+      "filename": "a21-tag15-113-ihr-kind-hat-sich-verletzt.mp3",
+      "script": "Ihr Kind hat sich verletzt.",
+      "translationVi": "Con của bạn bị thương."
+    },
+    {
+      "filename": "a21-tag15-114-es-blutet-stark.mp3",
+      "script": "Es blutet stark.",
+      "translationVi": "Bé đang chảy nhiều máu."
+    },
+    {
+      "filename": "a21-tag15-115-der-notarzt-ist-noch-nicht-da.mp3",
+      "script": "Der Notarzt ist noch nicht da!",
+      "translationVi": "Bác sĩ cấp cứu vẫn chưa đến!"
+    },
+    {
+      "filename": "a21-tag15-116-was-tun.mp3",
+      "script": "Was tun?",
+      "translationVi": "Phải làm gì?"
+    },
+    {
+      "filename": "a21-tag15-117-wir-zeigen-ihnen-die-richtigen-handgriffe-in-notsituationen.mp3",
+      "script": "Wir zeigen Ihnen die richtigen Handgriffe in Notsituationen.",
+      "translationVi": "Chúng tôi chỉ cho bạn các thao tác đúng trong tình huống khẩn cấp."
+    }
+  ]
 }
