@@ -1,3 +1,216 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "filename": "a21-tag18-01-das-kannst-du-laut-sagen.mp3",
+      "script": "Das kannst du laut sagen.",
+      "translationVi": "Đúng là như vậy!"
+    },
+    {
+      "filename": "a21-tag18-02-warum-feiern-tim-und-seine-freunde-ein-fest.mp3",
+      "script": "Warum feiern Tim und seine Freunde ein Fest?",
+      "translationVi": "Tại sao Tim và bạn bè tổ chức tiệc?"
+    },
+    {
+      "filename": "a21-tag18-03-wer-ist-der-unbekannte-mann.mp3",
+      "script": "Wer ist der unbekannte Mann?",
+      "translationVi": "Người đàn ông lạ mặt là ai?"
+    },
+    {
+      "filename": "a21-tag18-04-ein-freund-von.mp3",
+      "script": "ein Freund von",
+      "translationVi": "một người bạn của"
+    },
+    {
+      "filename": "a21-tag18-05-ausziehen.mp3",
+      "script": "ausziehen",
+      "translationVi": "chuyển ra"
+    },
+    {
+      "filename": "a21-tag18-06-ins-hotel-ziehen.mp3",
+      "script": "ins Hotel ziehen",
+      "translationVi": "chuyển vào khách sạn"
+    },
+    {
+      "filename": "a21-tag18-07-der-hof.mp3",
+      "script": "der Hof",
+      "translationVi": "sân"
+    },
+    {
+      "filename": "a21-tag18-08-das-fest.mp3",
+      "script": "das Fest",
+      "translationVi": "buổi tiệc; lễ hội"
+    },
+    {
+      "filename": "a21-tag18-09-basteln.mp3",
+      "script": "basteln",
+      "translationVi": "làm đồ thủ công"
+    },
+    {
+      "filename": "a21-tag18-10-zu-besuch-kommen.mp3",
+      "script": "zu Besuch kommen",
+      "translationVi": "đến thăm"
+    },
+    {
+      "filename": "a21-tag18-11-der-knoblauch.mp3",
+      "script": "der Knoblauch",
+      "translationVi": "tỏi"
+    },
+    {
+      "filename": "a21-tag18-13-drinnen.mp3",
+      "script": "drinnen",
+      "translationVi": "bên trong"
+    },
+    {
+      "filename": "a21-tag18-14-draussen.mp3",
+      "script": "draußen",
+      "translationVi": "bên ngoài"
+    },
+    {
+      "filename": "a21-tag18-15-das-tzatziki.mp3",
+      "script": "das Tzatziki",
+      "translationVi": "sốt sữa chua Hy Lạp"
+    },
+    {
+      "filename": "a21-tag18-16-sich-entscheiden.mp3",
+      "script": "sich entscheiden",
+      "translationVi": "quyết định"
+    },
+    {
+      "filename": "a21-tag18-17-was-ist-tims-problem.mp3",
+      "script": "Was ist Tims Problem?",
+      "translationVi": "Tim gặp vấn đề gì?"
+    },
+    {
+      "filename": "a21-tag18-20-was-bereiten-die-freunde-fuer-das-fest-vor.mp3",
+      "script": "Was bereiten die Freunde für das Fest vor?",
+      "translationVi": "Các bạn chuẩn bị gì cho bữa tiệc?"
+    },
+    {
+      "filename": "a21-tag18-21-frau-sicinski-kauft-stuehle-und-einen-tisch.mp3",
+      "script": "Frau Sicinski kauft Stühle und einen Tisch.",
+      "translationVi": "Bà Sicinski mua ghế và một cái bàn."
+    },
+    {
+      "filename": "a21-tag18-22-tim-kocht-das-essen-und-eva-organisiert-die-getraenke.mp3",
+      "script": "Tim kocht das Essen und Eva organisiert die Getränke.",
+      "translationVi": "Tim nấu ăn và Eva lo đồ uống."
+    },
+    {
+      "filename": "a21-tag18-23-paul-backt-einen-kuchen-betty-bastelt-eine-karte-eva-und-dimi-organisieren-das-essen-und.mp3",
+      "script": "Paul backt einen Kuchen, Betty bastelt eine Karte, Eva und Dimi organisieren das Essen und die Getränke.",
+      "translationVi": "Paul nướng bánh, Betty làm thiệp, Eva và Dimi lo thức ăn và đồ uống."
+    },
+    {
+      "filename": "a21-tag18-24-was-feiern-die-freunde-auch.mp3",
+      "script": "Was feiern die Freunde auch?",
+      "translationVi": "Các bạn còn ăn mừng điều gì nữa?"
+    },
+    {
+      "filename": "a21-tag18-25-nikis-noten-sind-jetzt-besser.mp3",
+      "script": "Nikis Noten sind jetzt besser.",
+      "translationVi": "Điểm số của Niki bây giờ đã tốt hơn."
+    },
+    {
+      "filename": "a21-tag18-26-lara-kommt-zu-besuch.mp3",
+      "script": "Lara kommt zu Besuch.",
+      "translationVi": "Lara đến thăm."
+    },
+    {
+      "filename": "a21-tag18-27-wer-hat-das-tzatziki-gemacht-und-wie-schmeckt-es.mp3",
+      "script": "Wer hat das Tzatziki gemacht und wie schmeckt es?",
+      "translationVi": "Ai đã làm sốt Tzatziki và nó có vị thế nào?"
+    },
+    {
+      "filename": "a21-tag18-28-das-tzatziki-schmeckt-nicht-weil-zu-viel-knoblauch-drin-ist.mp3",
+      "script": "Das Tzatziki schmeckt nicht, weil zu viel Knoblauch drin ist.",
+      "translationVi": "Sốt Tzatziki không ngon vì có quá nhiều tỏi."
+    },
+    {
+      "filename": "a21-tag18-29-das-tzatziki-schmeckt-lecker.mp3",
+      "script": "Das Tzatziki schmeckt lecker.",
+      "translationVi": "Sốt Tzatziki rất ngon."
+    },
+    {
+      "filename": "a21-tag18-30-wie-entscheidet-sich-tim.mp3",
+      "script": "Wie entscheidet sich Tim?",
+      "translationVi": "Tim quyết định thế nào?"
+    },
+    {
+      "filename": "a21-tag18-31-er-zieht-um.mp3",
+      "script": "Er zieht um.",
+      "translationVi": "Anh ấy chuyển nhà."
+    },
+    {
+      "filename": "a21-tag18-32-er-bleibt-in-der-duesterstrasse.mp3",
+      "script": "Er bleibt in der Düsterstraße.",
+      "translationVi": "Anh ấy ở lại đường Düsterstraße."
+    },
+    {
+      "filename": "a21-tag18-33-verdient.mp3",
+      "script": "verdient",
+      "translationVi": "đã kiếm được (Partizip II của verdienen – đi với haben)",
+      "perfectConjugation": [
+        {
+          "person": "ich",
+          "form": "habe verdient",
+          "filename": "a21-tag18-33-ich-habe-verdient.mp3"
+        },
+        {
+          "person": "du",
+          "form": "hast verdient",
+          "filename": "a21-tag18-33-du-hast-verdient.mp3"
+        },
+        {
+          "person": "er/sie/es",
+          "form": "hat verdient",
+          "filename": "a21-tag18-33-er-hat-verdient.mp3"
+        },
+        {
+          "person": "wir",
+          "form": "haben verdient",
+          "filename": "a21-tag18-33-wir-haben-verdient.mp3"
+        },
+        {
+          "person": "ihr",
+          "form": "habt verdient",
+          "filename": "a21-tag18-33-ihr-habt-verdient.mp3"
+        },
+        {
+          "person": "sie/Sie",
+          "form": "haben verdient",
+          "filename": "a21-tag18-33-sie-haben-verdient.mp3"
+        }
+      ]
+    },
+    {
+      "filename": "a21-tag18-34-hallo-hanna-hast-du-heute-viel-geld-verdient.mp3",
+      "script": "Hallo Hanna, hast du heute viel Geld verdient?",
+      "translationVi": "Chào Hanna, hôm nay bạn kiếm được nhiều tiền không?"
+    },
+    {
+      "filename": "a21-tag18-35-hallo-hanna-wie-war-dein-arbeitstag-heute.mp3",
+      "script": "Hallo Hanna, wie war dein Arbeitstag heute?",
+      "translationVi": "Chào Hanna, ngày làm việc hôm nay của bạn thế nào?"
+    },
+    {
+      "filename": "a21-tag18-36-hallo-hanna-bist-du-heute-frueh-oder-spaet-aufgestanden.mp3",
+      "script": "Hallo Hanna, bist du heute früh oder spät aufgestanden?",
+      "translationVi": "Chào Hanna, hôm nay bạn dậy sớm hay muộn?"
+    },
+    {
+      "filename": "a21-tag18-37-hallo-hanna-hast-du-heute-etwas-leckeres-gegessen.mp3",
+      "script": "Hallo Hanna, hast du heute etwas Leckeres gegessen?",
+      "translationVi": "Chào Hanna, hôm nay bạn đã ăn món gì ngon chưa?"
+    },
+    {
+      "filename": "a21-tag18-38-hallo-hanna-wie-viele-stunden-hast-du-heute-gearbeitet.mp3",
+      "script": "Hallo Hanna, wie viele Stunden hast du heute gearbeitet?",
+      "translationVi": "Chào Hanna, hôm nay bạn đã làm việc bao nhiêu tiếng?"
+    },
+    {
+      "filename": "a21-tag18-39-hallo-hanna-bist-du-heute-muede-oder-fit.mp3",
+      "script": "Hallo Hanna, bist du heute müde oder fit?",
+      "translationVi": "Chào Hanna, hôm nay bạn mệt hay khỏe khoắn?"
+    }
+  ]
 }
