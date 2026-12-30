@@ -26,7 +26,7 @@ export default async function LearnPracticePage({
   if (!level) {
     notFound();
   }
-  await requireLevelAccess(session.user, levelSlug);
+  await requireLevelAccess(session.user, levelSlug, chapterSlug);
 
   const chapters = getLevelChapters(levelSlug);
   const chapter = chapters.find((entry) => entry.slug === chapterSlug);

@@ -18,6 +18,7 @@ import {
   setAdminUserLevelAccess,
   setAdminUserLivingAccess,
 } from "@/app/admin/actions";
+import { AdminTrials } from "@/components/admin/AdminTrials";
 import { ClassCell } from "@/components/admin/AdminUsersDashboard";
 import { AdminPageHeader, MaterialIcon, StaffBadge, TeacherBadge } from "@/components/admin/AdminShell";
 import { StudentDetail } from "@/components/admin/StudentDrawer";
@@ -54,7 +55,7 @@ import {
   type AdminWaitingClassMember,
 } from "@/lib/admin-overview";
 import { ADMIN_COLORS } from "@/lib/admin-tokens";
-import type { PendingAccountRole, PendingLevelGrant } from "@/lib/progress-store";
+import type { AdminTrialRow, PendingAccountRole, PendingLevelGrant } from "@/lib/progress-store";
 
 const INTERVIEW_LABEL = "Phỏng vấn";
 
@@ -516,6 +517,7 @@ export function AdminAccess({
   storeConfigured,
   pending,
   pendingReady,
+  trials,
   canAssignStaff,
 }: {
   rows: AdminUserRow[];
@@ -525,6 +527,8 @@ export function AdminAccess({
   storeConfigured: boolean;
   pending: PendingLevelGrant[];
   pendingReady: boolean;
+  /** Null when the trial columns could not be read. */
+  trials: AdminTrialRow[] | null;
   canAssignStaff: boolean;
 }) {
   const router = useRouter();
@@ -1021,6 +1025,8 @@ export function AdminAccess({
           color={ADMIN_COLORS.cobalt}
         />
       </section>
+
+      <AdminTrials rows={trials} disabled={!storeConfigured} />
 
       <TablePanel
         icon="mark_email_unread"

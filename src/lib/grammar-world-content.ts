@@ -11,7 +11,8 @@ import {
 } from "@/lib/levels";
 import { practiceNodeLayout } from "@/lib/practice-node";
 import { cefrLearnKey } from "@/lib/progress";
-import { getUserDashboardFlags, getUserLevelAccess } from "@/lib/progress-store";
+import { getUserDashboardFlags, getUserLevelAccess, getViewerTrial } from "@/lib/progress-store";
+import { trialOpens } from "@/lib/trial";
 
 /**
  * Everything the mountain and the portal need. The map is large, so only a page
@@ -48,7 +49,11 @@ export function getWorldAreas(): WorldArea[] {
  * The Lektion that opens a topic, and the parts of its first practice node.
  * Null when `opensWith` names no Lektion.
  */
-function gateFor(opensWith: string, levelAccess: ReadonlySet<string> | null, unlockAll: boolean): WorldGate | null {
+function gateFor(
+  opensWith: string,
+  canOpen: (levelSlug: string, chapterSlug: string) => boolean,
+  unlockAll: boolean,
+): WorldGate | null {
   const [levelSlug, chapterSlug] = opensWith.split("/");
   if (!levelSlug || !chapterSlug) return null;
   const level = getCefrLevel(levelSlug);
@@ -65,11 +70,12 @@ function gateFor(opensWith: string, levelAccess: ReadonlySet<string> | null, unl
   } catch {
     practiceParts = [];
   }
+  const access = canOpen(levelSlug, chapterSlug);
   return {
     progressKey,
     practiceParts,
-    access: levelAccess === null || levelAccess.has(levelSlug),
-    unlocked: unlockAll && (levelAccess === null || levelAccess.has(levelSlug)),
+    access,
+    unlocked: unlockAll && access,
     lessonHref: `/learn/${levelSlug}?lektion=${encodeURIComponent(chapterSlug)}`,
     lessonLabel: `${level.level} · ${chapter.label}`,
   };
@@ -79,16 +85,19 @@ function gateFor(opensWith: string, levelAccess: ReadonlySet<string> | null, unl
  * The world for one learner. Admins see every stage open and may play any
  * stop, even one whose audio is not recorded yet. A teacher sees the stages
  * of courses they were granted open, as on the Lektion path, and still climbs
- * them in order.
+ * them in order. A trial learner gets the topics its Lektionen open.
  */
 export async function loadGrammarWorld(user: { id?: string | null; email?: string | null }): Promise<GrammarWorldData> {
   const admin = isAdminUser(user);
   const levelAccess = admin || !user.id ? null : new Set(await getUserLevelAccess(user.id));
+  const trial = admin || !user.id ? null : await getViewerTrial(user.id);
+  const canOpen = (levelSlug: string, chapterSlug: string) =>
+    levelAccess === null || levelAccess.has(levelSlug) || trialOpens(trial, levelSlug, chapterSlug);
   const unlockAll = admin || (user.id ? (await getUserDashboardFlags(user.id)).teacher : false);
   const areas = getWorldAreas();
   const gates: Record<string, WorldGate> = {};
   for (const topic of areas.flatMap((area) => area.topics)) {
-    const gate = gateFor(topic.opensWith, levelAccess, unlockAll);
+    const gate = gateFor(topic.opensWith, canOpen, unlockAll);
     if (gate) gates[topic.id] = gate;
   }
   return { areas, tables: getGrammarTenses(), gates, freePlay: admin };

@@ -16,6 +16,7 @@ import { getCefrLevels } from "@/lib/levels";
 import { getLivingWorkplaces } from "@/lib/living";
 import {
   isProgressStoreConfigured,
+  listAdminTrials,
   listPendingLevelGrants,
   touchUserProfile,
 } from "@/lib/progress-store";
@@ -48,7 +49,9 @@ export default async function AdminAccessPage() {
   }
 
   const items = storeConfigured ? await listCachedUserProgress("account") : [];
-  const pending = storeConfigured ? await listPendingLevelGrants() : [];
+  const [pending, trials] = storeConfigured
+    ? await Promise.all([listPendingLevelGrants(), listAdminTrials()])
+    : [[], []];
   const rows = items.map((item) =>
     toAdminUserRow(withSessionIdentity(item, session.user)),
   );
@@ -62,6 +65,7 @@ export default async function AdminAccessPage() {
       storeConfigured={storeConfigured}
       pending={pending ?? []}
       pendingReady={pending !== null}
+      trials={trials}
       canAssignStaff={isAdminUser(session.user)}
     />
   );

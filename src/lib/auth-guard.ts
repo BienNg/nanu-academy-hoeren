@@ -10,8 +10,10 @@ import {
   getUserInterviewAccess,
   getUserLevelAccess,
   getUserLivingAccess,
+  getViewerTrial,
   resolveAccountAccess,
 } from "@/lib/progress-store";
+import { TRIAL_LEVEL_SLUG, trialOpens } from "@/lib/trial";
 
 /** Allow only same-origin relative paths after Google sign-in. */
 export function safeCallbackUrl(value: string | string[] | undefined): string {
@@ -60,20 +62,23 @@ export async function requireUser() {
 
 /**
  * Admins can open every CEFR level. Everyone else needs an explicit grant,
- * and a missing grant sends them back to Home.
+ * and a missing grant sends them back to Home. A running trial opens the A1.1
+ * map and its first Lektionen, so a page inside a Lektion must pass its slug.
  */
 export async function requireLevelAccess(
   user: { id?: string | null; email?: string | null },
   levelSlug: string,
+  chapterSlug?: string,
 ): Promise<void> {
   if (isAdminUser(user)) return;
   if (!user.id) {
     redirect("/");
   }
   const granted = await getUserLevelAccess(user.id);
-  if (!granted.includes(levelSlug)) {
-    redirect("/");
-  }
+  if (granted.includes(levelSlug)) return;
+  const trial = await getViewerTrial(user.id);
+  if (trialOpens(trial, levelSlug, chapterSlug)) return;
+  redirect(trialOpens(trial, levelSlug) ? `/learn/${TRIAL_LEVEL_SLUG}` : "/");
 }
 
 /**

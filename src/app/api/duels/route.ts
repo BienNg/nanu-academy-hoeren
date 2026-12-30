@@ -10,6 +10,7 @@ import {
 import { isAdminUser } from "@/lib/admins";
 import {
   getUserClassName,
+  getViewerTrial,
   isProgressStoreConfigured,
   resolveAccountAccess,
 } from "@/lib/progress-store";
@@ -39,14 +40,16 @@ export async function GET(request: Request) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
   if (new URL(request.url).searchParams.get("badge") === "1") {
-    const [challenges, className, claims] = await Promise.all([
+    const [challenges, className, claims, trial] = await Promise.all([
       listUnstartedChallenges(gate.user.id),
       getUserClassName(gate.user.id),
       countUnclaimedResults(gate.user.id),
+      getViewerTrial(gate.user.id),
     ]);
     // Duels need classmates. Open challenges still show the tab so they can be played.
+    // A trial learner sees it too: the page tells them what the course adds.
     const available =
-      isAdminUser(gate.user) || Boolean(className) || challenges.length > 0 || claims > 0;
+      isAdminUser(gate.user) || Boolean(className) || trial !== null || challenges.length > 0 || claims > 0;
     return NextResponse.json({
       count: challenges.length + claims,
       challenges,

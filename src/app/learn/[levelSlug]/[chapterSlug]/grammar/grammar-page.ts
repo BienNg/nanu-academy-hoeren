@@ -30,7 +30,7 @@ export async function loadGrammarPage({ params, searchParams }: GrammarPageProps
 
   const level = getCefrLevel(levelSlug);
   if (!level) notFound();
-  await requireLevelAccess(session.user, levelSlug);
+  await requireLevelAccess(session.user, levelSlug, chapterSlug);
   const chapter = getLevelChapters(levelSlug).find((entry) => entry.slug === chapterSlug);
   if (!chapter) notFound();
 

@@ -64,6 +64,7 @@ import {
 } from "@/lib/progress";
 import {
   INTERVIEW_ACCESS_SLUG,
+  changeTrial,
   clearUserSignInHistory,
   deleteListeningRunsForLessons,
   deletePendingLevelGrant,
@@ -79,6 +80,7 @@ import {
   getUserDashboardFlags,
   getUserLevelAccess,
   getUserStaff,
+  grantTrial,
   hasInterviewAccess,
   isProgressStoreConfigured,
   listStudentJumpRuns,
@@ -86,6 +88,7 @@ import {
   listStudentUiClicks,
   livingAccessFrom,
   normalizeGrantEmail,
+  removePendingTrial,
   setCloudProgress,
   setUserClass,
   setUserLevelAccess,
@@ -825,6 +828,38 @@ export async function removeAdminPendingAccess(
 
   revalidateAdmin();
   return { ok: true };
+}
+
+type TrialResult = { ok: true } | { ok: false; error: string };
+
+/** Give an email the free trial. See `grantTrial` for who can get one. */
+export async function grantAdminTrial(email: string): Promise<TrialResult> {
+  if (!(await requireDashboardAdmin())) return { ok: false, error: "Unauthorized" };
+  if (typeof email !== "string") return { ok: false, error: "Enter a valid email address." };
+  if (isAdminUser({ email: email.trim().toLowerCase() })) {
+    return { ok: false, error: "Admins already have access to every course." };
+  }
+  const result = await grantTrial(email);
+  if (result.ok) revalidateAdmin();
+  return result;
+}
+
+export async function changeAdminTrial(userId: string, change: "extend" | "end"): Promise<TrialResult> {
+  if (!(await requireDashboardAdmin())) return { ok: false, error: "Unauthorized" };
+  if (typeof userId !== "string" || !userId || (change !== "extend" && change !== "end")) {
+    return { ok: false, error: "Missing user id" };
+  }
+  const result = await changeTrial(userId, change);
+  if (result.ok) revalidateAdmin();
+  return result;
+}
+
+export async function removeAdminPendingTrial(email: string): Promise<TrialResult> {
+  if (!(await requireDashboardAdmin())) return { ok: false, error: "Unauthorized" };
+  if (typeof email !== "string") return { ok: false, error: "Enter a valid email address." };
+  const result = await removePendingTrial(email);
+  if (result.ok) revalidateAdmin();
+  return result;
 }
 
 export async function setAdminUserClass(

@@ -34,7 +34,7 @@ export default async function LearnLevelPage({ params }: LearnLevelPageProps) {
   async function loadLessonDictionary(chapterSlug: string): Promise<SessionClip[]> {
     "use server";
     const current = await requireUser();
-    await requireLevelAccess(current.user, levelSlug);
+    await requireLevelAccess(current.user, levelSlug, chapterSlug);
     const known = getLevelChapters(levelSlug).some((entry) => entry.slug === chapterSlug);
     if (!known) return [];
     try {
@@ -73,6 +73,7 @@ export default async function LearnLevelPage({ params }: LearnLevelPageProps) {
       onboarding={onboarding}
       grammarWorld={grammarWorld}
       sessionRating={sessionRating}
+      trial={courses.trial}
     />
   );
 }

@@ -8,9 +8,10 @@ import {
   validTimeZone,
   type StoredProgress,
 } from "@/lib/progress";
-import { getSupabaseAdmin } from "@/lib/progress-store";
+import { getSupabaseAdmin, listEndingTrials } from "@/lib/progress-store";
 import {
   emptyReminderState,
+  judgeReminder,
   planStreakReminder,
   REMINDER_ZONE,
   returnReminderCopy,
@@ -18,6 +19,7 @@ import {
   streakReminderCopy,
   type ReminderState,
 } from "@/lib/push-reminder";
+import { trialReminderCopy } from "@/lib/trial";
 
 const SUBSCRIPTIONS = "push_subscriptions";
 const REMINDERS = "push_reminders";
@@ -254,6 +256,8 @@ export async function sendDueStreakReminders(now = new Date()): Promise<Reminder
   const progress = await progressFor(supabase, userIds);
   if (progress === "failed") return empty;
 
+  const endingTrials = await listEndingTrials(now);
+
   const byUser = new Map<string, StoredPushSubscription[]>();
   for (const subscription of subscriptions) {
     const list = byUser.get(subscription.userId) ?? [];
@@ -274,15 +278,29 @@ export async function sendDueStreakReminders(now = new Date()): Promise<Reminder
     const today = localCalendarDay(now, zone);
     const yesterday = shiftIsoDate(today, -1);
     const dates = new Set(collectPracticeDates(stamped));
-    const planned = planStreakReminder({
+    const practicedOn = (day: string) => dates.has(day);
+    const trialEndsAt = endingTrials.get(userId);
+    const trialPayload = trialEndsAt ? trialReminderCopy(trialEndsAt, now) : null;
+    const streakPlan = planStreakReminder({
       state,
       today,
       streakDays: activeStreakDays(stamped, now),
       practicedToday: dates.has(today),
       practicedYesterday: dates.has(yesterday),
       hasEarlierPractice: [...dates].some((day) => day < yesterday),
-      practicedOn: (day) => dates.has(day),
+      practicedOn,
     });
+    // A trial message replaces that evening's streak reminder. It goes out even
+    // after practice or during a reminder pause, because it is about access.
+    const planned =
+      trialPayload && state.lastSentOn !== today
+        ? {
+            send: true,
+            kind: null,
+            next: { ...judgeReminder(state, today, practicedOn), lastSentOn: today },
+            changed: true,
+          }
+        : streakPlan;
     if (!planned.send) {
       if (planned.changed) await saveReminder(supabase, userId, planned.next);
       result.skipped += 1;
@@ -290,7 +308,9 @@ export async function sendDueStreakReminders(now = new Date()): Promise<Reminder
     }
 
     const payload =
-      planned.kind === "return" ? returnReminderCopy() : streakReminderCopy(activeStreakDays(stamped, now));
+      planned.kind === null && trialPayload
+        ? trialPayload
+        : planned.kind === "return" ? returnReminderCopy() : streakReminderCopy(activeStreakDays(stamped, now));
     let delivered = false;
     for (const device of devices) {
       const outcome = await deliver(device, payload);

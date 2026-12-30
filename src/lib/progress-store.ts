@@ -52,6 +52,14 @@ import {
   type StoredProgress,
 } from "@/lib/progress";
 import {
+  extendedTrialEnd,
+  trialDaysLeft,
+  trialEndAfter,
+  trialState,
+  type TrialState,
+  type TrialView,
+} from "@/lib/trial";
+import {
   uiClickCutoffIso,
   uiClickGroupCounts,
   uiClickGroupFromRow,
@@ -1207,6 +1215,8 @@ export async function recordUserSignIn(
   const roleFields = pending?.role
     ? pendingRolePatch(pending.role, pending.className, pending.teacherClasses)
     : {};
+  // The 14 days start when they open the app, not here. See getViewerTrial.
+  const trialFields = pending?.trial ? { trial_granted_at: stampedAt, trial_ends_at: null } : {};
   let imageSaved = !requestedImage;
   let wroteAccount = false;
 
@@ -1218,6 +1228,7 @@ export async function recordUserSignIn(
       ...(nextLevelAccess ? { level_access: nextLevelAccess } : {}),
       ...(nextClass ? { class_name: nextClass } : {}),
       ...roleFields,
+      ...trialFields,
     };
     if (Object.keys(patch).length > 0) {
       let updateError = (
@@ -1266,6 +1277,7 @@ export async function recordUserSignIn(
       level_access: nextLevelAccess ?? [],
       ...(nextClass ? { class_name: nextClass } : {}),
       ...roleFields,
+      ...trialFields,
       ...(signIns ? { sign_ins: signIns } : {}),
       ...(signInLog ? { sign_in_log: signInLog } : {}),
       ...identity,
@@ -1307,6 +1319,7 @@ export async function recordUserSignIn(
             slugs: pending.slugs,
             role: pending.role,
             teacherClasses: pending.teacherClasses,
+            trial: pending.trial,
           }
         : null,
     );
@@ -1357,6 +1370,7 @@ type NewUserSlackAccess = {
   slugs: readonly string[];
   role: PendingAccountRole | null;
   teacherClasses: readonly string[];
+  trial?: boolean;
 };
 
 function slackLevelName(slug: string): string {
@@ -1390,6 +1404,7 @@ export function newUserSlackText(
   }
   const role =
     access.role === "staff" ? "staff" : access.role === "teacher" ? "teacher" : null;
+  if (access.trial) lines.push("Free trial: yes");
   lines.push(role ? `Pre-unlocked: yes (${role})` : "Pre-unlocked: yes");
   lines.push(`Class: ${slackClassLabel(access)}`);
   const levels = access.slugs.map(slackLevelName);
@@ -1586,7 +1601,7 @@ export async function deleteUserAccount(userId: string): Promise<void> {
   // still works before the level_access migration is applied.
   const { error: accessError } = await supabase
     .from(TABLE)
-    .update({ level_access: [] })
+    .update({ level_access: [], trial_granted_at: null, trial_ends_at: null })
     .eq("user_id", userId);
   if (accessError) {
     console.error("Supabase deleteUserAccount level_access", accessError.message);
@@ -1632,37 +1647,316 @@ export async function deleteUserAccount(userId: string): Promise<void> {
   }
 }
 
+type UserAccessRow = {
+  levelAccess: string[];
+  className: string | null;
+  trialGrantedAt: string | null;
+  trialEndsAt: string | null;
+};
+
+/**
+ * One small read per request for the level grants, the class and the trial
+ * dates, so the session rating and trial checks on Home cost no extra query.
+ */
+const getUserAccessRow = cache(async (userId: string): Promise<UserAccessRow> => {
+  const none: UserAccessRow = { levelAccess: [], className: null, trialGrantedAt: null, trialEndsAt: null };
+  const supabase = getSupabaseAdmin();
+  if (!supabase) return none;
+
+  const { data, error } = await supabase
+    .from(TABLE)
+    .select("level_access, class_name, trial_granted_at, trial_ends_at")
+    .eq("user_id", userId)
+    .maybeSingle();
+
+  if (error) console.error("Supabase getUserAccessRow", error.message);
+  if (error || !data) return none;
+  const row = data as {
+    level_access?: unknown;
+    class_name?: unknown;
+    trial_granted_at?: unknown;
+    trial_ends_at?: unknown;
+  };
+  return {
+    levelAccess: readLevelAccess(row.level_access),
+    className: readClassName(row.class_name),
+    trialGrantedAt: readTimestamp(row.trial_granted_at),
+    trialEndsAt: readTimestamp(row.trial_ends_at),
+  };
+});
+
+function readTimestamp(value: unknown): string | null {
+  return typeof value === "string" && Number.isFinite(Date.parse(value)) ? value : null;
+}
+
 /**
  * CEFR slugs granted to this learner. Missing rows and a missing column both
  * mean no access, so a new sign-up stays locked until an admin grants a level.
+ * A free trial is not in this list. See `getViewerTrial`.
  */
-/**
- * One small read per request for both the level grants and the class, so the
- * session rating check on Home costs no extra query.
- */
-const getUserAccessRow = cache(
-  async (userId: string): Promise<{ levelAccess: string[]; className: string | null }> => {
-    const supabase = getSupabaseAdmin();
-    if (!supabase) return { levelAccess: [], className: null };
-
-    const { data, error } = await supabase
-      .from(TABLE)
-      .select("level_access, class_name")
-      .eq("user_id", userId)
-      .maybeSingle();
-
-    if (error || !data) return { levelAccess: [], className: null };
-    const row = data as { level_access?: unknown; class_name?: unknown };
-    return {
-      levelAccess: readLevelAccess(row.level_access),
-      className: readClassName(row.class_name),
-    };
-  },
-);
-
 export const getUserLevelAccess = cache(
   async (userId: string): Promise<string[]> => (await getUserAccessRow(userId)).levelAccess,
 );
+
+/**
+ * The signed-in learner's trial, or null. The first call after the grant
+ * starts the 14 days, so only call this for the person making the request,
+ * never for a student an admin is looking at.
+ */
+export const getViewerTrial = cache(async (userId: string): Promise<TrialView | null> => {
+  const row = await getUserAccessRow(userId);
+  const now = new Date();
+  const state = trialState(
+    { grantedAt: row.trialGrantedAt, endsAt: row.trialEndsAt, levels: withoutReservedAccess(row.levelAccess) },
+    now,
+  );
+  if (state === "none") return null;
+  const endsAt = row.trialEndsAt ?? (await startTrial(userId, now));
+  return {
+    userId,
+    status: state === "ended" ? "ended" : "active",
+    endsAt,
+    daysLeft: trialDaysLeft(endsAt, now),
+  };
+});
+
+/** Stamps the end date once. Two tabs opening together agree on the same day. */
+async function startTrial(userId: string, now: Date): Promise<string> {
+  const endsAt = trialEndAfter(now).toISOString();
+  const supabase = getSupabaseAdmin();
+  if (!supabase) return endsAt;
+  const { error } = await supabase
+    .from(TABLE)
+    .update({ trial_ends_at: endsAt })
+    .eq("user_id", userId)
+    .is("trial_ends_at", null);
+  // Not stamped: the trial stays open and the next page tries again.
+  if (error) console.error("Supabase startTrial", error.message);
+  return endsAt;
+}
+
+export type AdminTrialRow = {
+  /** Null while the email has not signed in. */
+  userId: string | null;
+  email: string | null;
+  name: string | null;
+  /** "none" is a trial learner who now has a paid level. */
+  state: TrialState;
+  grantedAt: string | null;
+  endsAt: string | null;
+  daysLeft: number | null;
+  lastSeenAt: string | null;
+  lessonsDone: number;
+};
+
+/** Every trial, newest first. `null` means the trial columns could not be read. */
+export async function listAdminTrials(now = new Date()): Promise<AdminTrialRow[] | null> {
+  const supabase = getSupabaseAdmin();
+  if (!supabase) return [];
+  // Only three completion stamps are read out of the progress document.
+  const [accounts, pending] = await Promise.all([
+    supabase
+      .from(TABLE)
+      .select(
+        "user_id, email, name, level_access, last_login_at, trial_granted_at, trial_ends_at, l1:data->learn->lektion-1->>completedAt, l2:data->learn->lektion-2->>completedAt, l3:data->learn->lektion-3->>completedAt",
+      )
+      .not("trial_granted_at", "is", null)
+      .is("deleted_at", null)
+      .order("trial_granted_at", { ascending: false })
+      .limit(300),
+    supabase
+      .from(PENDING_ACCESS_TABLE)
+      .select("email, updated_at")
+      .eq("trial", true)
+      .order("updated_at", { ascending: false })
+      .limit(300),
+  ]);
+  if (accounts.error || pending.error) {
+    console.error("Supabase listAdminTrials", accounts.error?.message ?? pending.error?.message);
+    return null;
+  }
+  const waiting = (pending.data ?? []).map((value): AdminTrialRow => {
+    const row = value as { email?: unknown; updated_at?: unknown };
+    return {
+      userId: null,
+      email: typeof row.email === "string" ? row.email : null,
+      name: null,
+      state: "waiting",
+      grantedAt: readTimestamp(row.updated_at),
+      endsAt: null,
+      daysLeft: null,
+      lastSeenAt: null,
+      lessonsDone: 0,
+    };
+  });
+  const started = (accounts.data ?? []).map((value): AdminTrialRow => {
+    const row = value as unknown as Record<string, unknown>;
+    const grantedAt = readTimestamp(row.trial_granted_at);
+    const endsAt = readTimestamp(row.trial_ends_at);
+    return {
+      userId: String(row.user_id),
+      email: typeof row.email === "string" ? row.email : null,
+      name: typeof row.name === "string" ? row.name : null,
+      state: trialState(
+        { grantedAt, endsAt, levels: withoutReservedAccess(readLevelAccess(row.level_access)) },
+        now,
+      ),
+      grantedAt,
+      endsAt,
+      daysLeft: endsAt ? trialDaysLeft(endsAt, now) : null,
+      lastSeenAt: readTimestamp(row.last_login_at),
+      lessonsDone: [row.l1, row.l2, row.l3].filter(Boolean).length,
+    };
+  });
+  return [...waiting, ...started];
+}
+
+type TrialWrite = { ok: true } | { ok: false; error: string };
+
+/**
+ * Give this email a trial. An account without a level gets it right away,
+ * once. An email that has never signed in waits in pending_level_access.
+ */
+export async function grantTrial(email: string, now = new Date()): Promise<TrialWrite> {
+  const supabase = getSupabaseAdmin();
+  const normalized = normalizeGrantEmail(email);
+  if (!supabase) return { ok: false, error: "Cloud progress store is not configured" };
+  if (!normalized) return { ok: false, error: "Enter a valid email address." };
+
+  const userId = await findActiveUserIdByEmail(normalized);
+  if (userId) {
+    const { data, error } = await supabase
+      .from(TABLE)
+      .select("level_access, staff, teacher, trial_granted_at")
+      .eq("user_id", userId)
+      .maybeSingle();
+    if (error || !data) return { ok: false, error: "Could not read this account. Try again." };
+    if (data.staff || data.teacher) return { ok: false, error: "Staff and teachers do not need a trial." };
+    if (withoutReservedAccess(readLevelAccess(data.level_access)).length > 0) {
+      return { ok: false, error: "This person already has a course." };
+    }
+    if (data.trial_granted_at) {
+      return { ok: false, error: "This account already had a trial. Use Extend in the list instead." };
+    }
+    const { error: writeError } = await supabase
+      .from(TABLE)
+      .update({ trial_granted_at: now.toISOString(), trial_ends_at: null })
+      .eq("user_id", userId)
+      .is("trial_granted_at", null);
+    return writeError ? { ok: false, error: writeError.message } : { ok: true };
+  }
+
+  const { data: waiting, error: readError } = await supabase
+    .from(PENDING_ACCESS_TABLE)
+    .select("level_access, role, trial")
+    .eq("email", normalized)
+    .maybeSingle();
+  if (readError) return { ok: false, error: readError.message };
+  if (waiting?.trial) return { ok: false, error: "This email already has a trial waiting." };
+  if (waiting && (waiting.role || withoutReservedAccess(readLevelAccess(waiting.level_access)).length > 0)) {
+    return { ok: false, error: "This email is already pre-unlocked with a course or a role." };
+  }
+  // Only these columns, so a class already waiting for this email is kept.
+  const { error } = await supabase
+    .from(PENDING_ACCESS_TABLE)
+    .upsert({ email: normalized, trial: true, updated_at: now.toISOString() }, { onConflict: "email" });
+  return error ? { ok: false, error: error.message } : { ok: true };
+}
+
+/** Add 7 days, or end the trial now. */
+export async function changeTrial(
+  userId: string,
+  change: "extend" | "end",
+  now = new Date(),
+): Promise<TrialWrite> {
+  const supabase = getSupabaseAdmin();
+  if (!supabase) return { ok: false, error: "Cloud progress store is not configured" };
+  const { data, error } = await supabase
+    .from(TABLE)
+    .select("trial_granted_at, trial_ends_at")
+    .eq("user_id", userId)
+    .maybeSingle();
+  if (error) return { ok: false, error: error.message };
+  if (!data?.trial_granted_at) return { ok: false, error: "This account has no trial." };
+  const current = readTimestamp(data.trial_ends_at);
+  if (change === "extend" && !current) {
+    return { ok: false, error: "This trial has not started yet. They still get the full 14 days." };
+  }
+  const next = change === "end" ? now : extendedTrialEnd(current, now);
+  const { error: writeError } = await supabase
+    .from(TABLE)
+    .update({ trial_ends_at: next.toISOString() })
+    .eq("user_id", userId);
+  return writeError ? { ok: false, error: writeError.message } : { ok: true };
+}
+
+/** Take back a trial from an email that has not signed in. Other pre-unlocks on it stay. */
+export async function removePendingTrial(email: string): Promise<TrialWrite> {
+  const supabase = getSupabaseAdmin();
+  const normalized = normalizeGrantEmail(email);
+  if (!supabase || !normalized) return { ok: false, error: "Enter a valid email address." };
+  const { error } = await supabase
+    .from(PENDING_ACCESS_TABLE)
+    .update({ trial: false })
+    .eq("email", normalized);
+  if (error) return { ok: false, error: error.message };
+  const { error: deleteError } = await supabase
+    .from(PENDING_ACCESS_TABLE)
+    .delete()
+    .eq("email", normalized)
+    .eq("level_access", "{}")
+    .is("class_name", null)
+    .is("role", null);
+  return deleteError ? { ok: false, error: deleteError.message } : { ok: true };
+}
+
+/** Trials ending in the next few days, by user id. One small read for the daily push run. */
+export async function listEndingTrials(now: Date): Promise<Map<string, string>> {
+  const ending = new Map<string, string>();
+  const supabase = getSupabaseAdmin();
+  if (!supabase) return ending;
+  const { data, error } = await supabase
+    .from(TABLE)
+    .select("user_id, level_access, trial_ends_at")
+    .gt("trial_ends_at", now.toISOString())
+    .lt("trial_ends_at", new Date(now.getTime() + 4 * 24 * 60 * 60 * 1000).toISOString());
+  if (error) {
+    console.error("Supabase listEndingTrials", error.message);
+    return ending;
+  }
+  for (const row of data ?? []) {
+    const endsAt = readTimestamp(row.trial_ends_at);
+    if (!endsAt || withoutReservedAccess(readLevelAccess(row.level_access)).length > 0) continue;
+    ending.set(String(row.user_id), endsAt);
+  }
+  return ending;
+}
+
+/** Share of right answers across these Lektionen's practice parts, or null before the first one. */
+export async function readPracticeAccuracy(
+  userId: string,
+  lessonKeys: readonly string[],
+): Promise<number | null> {
+  const supabase = getSupabaseAdmin();
+  if (!supabase) return null;
+  const { data, error } = await supabase
+    .from(RUNS_TABLE)
+    .select("accuracy, answered_count")
+    .eq("user_id", userId)
+    .in("lesson_key", [...lessonKeys])
+    .limit(300);
+  if (error) {
+    console.error("Supabase readPracticeAccuracy", error.message);
+    return null;
+  }
+  let answered = 0;
+  let right = 0;
+  for (const row of data ?? []) {
+    answered += Number(row.answered_count);
+    right += Number(row.accuracy) * Number(row.answered_count);
+  }
+  return answered > 0 ? Math.round(right / answered) : null;
+}
 
 /** Pre-assigned dashboard role. Empty means the account signs in as a learner. */
 export type PendingAccountRole = "staff" | "teacher";
@@ -1882,13 +2176,14 @@ async function readPendingGrantForSignIn(
   className: string | null;
   role: PendingAccountRole | null;
   teacherClasses: string[];
+  trial: boolean;
 } | null> {
   const normalized = normalizeGrantEmail(email);
   if (!normalized) return null;
 
   let { data, error } = await supabase
     .from(PENDING_ACCESS_TABLE)
-    .select("level_access, class_name, role, teacher_classes")
+    .select("level_access, class_name, role, teacher_classes, trial")
     .eq("email", normalized)
     .maybeSingle();
 
@@ -1932,13 +2227,15 @@ async function readPendingGrantForSignIn(
     class_name?: unknown;
     role?: unknown;
     teacher_classes?: unknown;
+    trial?: unknown;
   };
   const slugs = readLevelAccess(row.level_access);
   const className = readClassName(row.class_name);
   const role = readPendingAccountRole(row.role);
   const teacherClasses = role === "teacher" ? readTeacherClasses(row.teacher_classes) : [];
-  if (slugs.length === 0 && !className && !role) return null;
-  return { slugs, className, role, teacherClasses };
+  const trial = row.trial === true;
+  if (slugs.length === 0 && !className && !role && !trial) return null;
+  return { slugs, className, role, teacherClasses, trial };
 }
 
 /** Role already stored for this email, or null when there is no pre-unlock row. */

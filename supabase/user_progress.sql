@@ -45,7 +45,13 @@ create table if not exists public.user_progress (
   onboarding_completed_at timestamptz,
   -- Set when an admin resets the tour. The learner then sees it again even
   -- with XP, until they finish it and onboarding_completed_at is set again.
-  onboarding_reset_at timestamptz
+  onboarding_reset_at timestamptz,
+  -- Free trial: A1.1 Lektion 1 to 3 for 14 days. Granted by an admin. The end
+  -- is stamped the first time the learner opens the app after the grant, and
+  -- checked on every read, so nothing has to switch the trial off. Both are
+  -- ignored once level_access holds a CEFR level.
+  trial_granted_at timestamptz,
+  trial_ends_at timestamptz
 );
 
 alter table public.user_progress
@@ -65,7 +71,9 @@ alter table public.user_progress
   add column if not exists teacher boolean not null default false,
   add column if not exists teacher_classes text[] not null default '{}',
   add column if not exists onboarding_completed_at timestamptz,
-  add column if not exists onboarding_reset_at timestamptz;
+  add column if not exists onboarding_reset_at timestamptz,
+  add column if not exists trial_granted_at timestamptz,
+  add column if not exists trial_ends_at timestamptz;
 
 create index if not exists user_progress_email_idx
   on public.user_progress (email);

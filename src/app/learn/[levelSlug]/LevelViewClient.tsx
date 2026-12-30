@@ -12,6 +12,8 @@ import type { GrammarWorldData } from "@/lib/grammar-world-content";
 import { CHUNKY_PRESS_SPRING } from "@/components/chunkyButton";
 import { CourseMenu, type CourseMenuItem } from "@/components/CourseMenu";
 import { OnboardingTour } from "@/components/onboarding/OnboardingTour";
+import { TrialOverlay, TrialSignUpCard, TrialStatusCard, type TrialResults } from "@/components/TrialScreens";
+import { readTrialScores } from "@/app/account/actions";
 import type { PendingRating } from "@/lib/session-rating-store";
 import { TodayXpChip } from "@/components/TodayXpChip";
 import { ClassmateFinishLine } from "@/components/LeaderboardParts";
@@ -24,7 +26,7 @@ import {
 } from "@/components/session/Pingu";
 import { StudyClipList } from "@/components/session/StudyClipList";
 import { AnimatePresence, motion, useScroll, useTransform, useReducedMotion } from "framer-motion";
-import { useCallback, useId, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { Fragment, useCallback, useId, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import {
   projectStudentDetail,
   type AdminCatalogCourse,
@@ -72,6 +74,14 @@ import {
   type OnboardingTarget,
 } from "@/lib/onboarding";
 import { setOnboardingActive } from "@/lib/onboarding-gate";
+import {
+  TRIAL_CHAPTER_SLUGS,
+  isTrialChapter,
+  trialScreenFor,
+  trialSeenKey,
+  type TrialScreen,
+  type TrialView,
+} from "@/lib/trial";
 
 /** Set once the tour is finished, so a client-side move to another map does not rerun it. */
 // Loaded only for a learner with a class session to rate, and never on the server.
@@ -1489,6 +1499,8 @@ function StartNodeBubble({
 
 const COURSE_ACCESS_LOCK =
   "Chờ giáo viên cấp quyền vào khóa học này.";
+const TRIAL_LESSON_LOCK = "Bài này có trong khóa học đầy đủ. Nhắn cho NaNu để mở khóa.";
+const TRIAL_ENDED_LOCK = "Thời gian học thử đã kết thúc. Nhắn cho NaNu để học tiếp.";
 
 function LockedNodeBubble({
   title,
@@ -2004,6 +2016,7 @@ export default function LevelViewClient({
   onboarding = false,
   grammarWorld = null,
   sessionRating = null,
+  trial = null,
 }: {
   level: Level;
   chapters: Chapter[];
@@ -2023,6 +2036,8 @@ export default function LevelViewClient({
   grammarWorld?: GrammarWorldData | null;
   /** A class session the learner can rate now. Only CEFR level maps pass it. */
   sessionRating?: PendingRating | null;
+  /** The learner's free trial, running or over. A1.1 map and locked Home only. */
+  trial?: TrialView | null;
 }) {
   const { data: session } = useSession();
   const userId = session?.user?.id ?? null;
@@ -2072,6 +2087,60 @@ export default function LevelViewClient({
     recordOnboarding,
   } = useProgress();
   const onboardingWanted = onboarding && !onboardingFinishedThisSession;
+  /** Lektionen after the trial ones stay locked, whatever was finished before. */
+  const isTrialLocked = (chapter: Chapter) =>
+    trial?.status === "active" && !isTrialChapter(level.slug, chapter.slug);
+  const trialChapters = trial
+    ? chapters.filter((chapter) => isTrialChapter(level.slug, chapter.slug))
+    : [];
+  const trialLessonsDone = trialChapters.filter((chapter) =>
+    learnChapterCompleted(progressKeyOf(chapter)),
+  ).length;
+  const trialWords = trialChapters.reduce(
+    (sum, chapter) =>
+      sum +
+      dictionaryPlayableIds(progress, progressKeyOf(chapter), chapter.practiceClips ?? [], progressReady).size,
+    0,
+  );
+  // Picked once per visit, when progress is known. The tour and the quest intro wait for it.
+  const [trialScreen, setTrialScreen] = useState<TrialScreen | "checking" | null>(
+    trial ? "checking" : null,
+  );
+  const [trialScores, setTrialScores] = useState<Omit<TrialResults, "words">>({ xp: null, accuracy: null });
+
+  useEffect(() => {
+    if (!trial || !progressReady || trialScreen !== "checking") return;
+    const frame = window.requestAnimationFrame(() => {
+      const seen = new Set<TrialScreen>();
+      try {
+        for (const screen of ["welcome", "congrats", "ended"] as const) {
+          if (window.localStorage.getItem(trialSeenKey(trial, screen))) seen.add(screen);
+        }
+      } catch {
+        // Storage can be blocked. The screen may show again on the next visit.
+      }
+      const next = trialScreenFor({ status: trial.status, lessonsDone: trialLessonsDone, seen });
+      setTrialScreen(next);
+      if (next !== "congrats" && next !== "ended") return;
+      void readTrialScores()
+        .then(setTrialScores)
+        .catch(() => {
+          // The two tiles keep their dash.
+        });
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [progressReady, trial, trialLessonsDone, trialScreen]);
+
+  const closeTrialScreen = () => {
+    if (trial && trialScreen && trialScreen !== "checking") {
+      try {
+        window.localStorage.setItem(trialSeenKey(trial, trialScreen), "1");
+      } catch {
+        // See above.
+      }
+    }
+    setTrialScreen(null);
+  };
 
   useEffect(() => {
     if (accessLocked || (path.theme ?? "level") !== "level") return;
@@ -2120,17 +2189,18 @@ export default function LevelViewClient({
   const [tourPhase, setTourPhase] = useState<"checking" | "running" | "over">("checking");
   const tourMarks = onboardingWanted && tourPhase !== "over" && !accessLocked;
 
-  // Hold the daily quest intro back until the tour is over.
+  // Hold the daily quest intro back until the trial screen and the tour are over.
+  const introsHeld = trialScreen !== null || (onboardingWanted && tourPhase !== "over");
   useEffect(() => {
-    if (!onboardingWanted) return;
+    if (!introsHeld) return;
     setOnboardingActive(true);
     return () => setOnboardingActive(false);
-  }, [onboardingWanted]);
+  }, [introsHeld]);
 
   // Once progress is known (the jump node needs it), start the tour only if
   // every step has its target. Otherwise log why and try again next visit.
   useEffect(() => {
-    if (!onboardingWanted || !progressReady || tourPhase !== "checking") return;
+    if (!onboardingWanted || !progressReady || tourPhase !== "checking" || trialScreen !== null) return;
     const frame = window.requestAnimationFrame(() => {
       const reasons = accessLocked
         ? [ONBOARDING_SKIP_REASON.noCourse]
@@ -2152,7 +2222,7 @@ export default function LevelViewClient({
       setOnboardingActive(false);
     });
     return () => window.cancelAnimationFrame(frame);
-  }, [accessLocked, onboardingWanted, progressReady, recordOnboarding, tourPhase]);
+  }, [accessLocked, onboardingWanted, progressReady, recordOnboarding, tourPhase, trialScreen]);
 
   const finishOnboarding = useCallback(() => {
     onboardingFinishedThisSession = true;
@@ -2239,6 +2309,7 @@ export default function LevelViewClient({
     ? chapters.findIndex(
         (chapter, index) =>
           chapter.hasAudio !== false &&
+          !isTrialLocked(chapter) &&
           !learnChapterCompleted(progressKeyOf(chapter)) &&
           (unlockPath || !firstIncompletePrevious(index)),
       )
@@ -2256,7 +2327,7 @@ export default function LevelViewClient({
 
   const resumeChapterSlug =
     chapters.find((chapter, index) => {
-      if (chapter.hasAudio === false) return false;
+      if (chapter.hasAudio === false || isTrialLocked(chapter)) return false;
       if (learnChapterCompleted(progressKeyOf(chapter))) return false;
       if (firstIncompletePrevious(index)) return false;
       const clipCount = chapter.clipCount ?? 0;
@@ -2269,7 +2340,7 @@ export default function LevelViewClient({
 
   const currentChapterSlug =
     chapters.find((chapter, index) => {
-      if (chapter.hasAudio === false) return false;
+      if (chapter.hasAudio === false || isTrialLocked(chapter)) return false;
       if (learnChapterCompleted(progressKeyOf(chapter))) return false;
       if (firstIncompletePrevious(index)) return false;
       return true;
@@ -2288,7 +2359,7 @@ export default function LevelViewClient({
               isAvailable &&
               !isCompleted &&
               Boolean(gateChapter);
-            const isOpen = !accessLocked && isAvailable && !isLocked;
+            const isOpen = !accessLocked && isAvailable && !isLocked && !isTrialLocked(chapter);
             const lesson = lessonById.get(`${level.slug}-${chapter.slug}`);
             const hasList =
               isOpen &&
@@ -2311,7 +2382,7 @@ export default function LevelViewClient({
     const gateChapter = firstIncompletePrevious(index);
     const isLocked =
       !accessLocked && !unlockPath && isAvailable && !isCompleted && Boolean(gateChapter);
-    const isOpen = !accessLocked && isAvailable && !isLocked;
+    const isOpen = !accessLocked && isAvailable && !isLocked && !isTrialLocked(chapter);
     const lesson = lessonById.get(`${level.slug}-${chapter.slug}`);
     const copy = lessonBannerCopy(level.level, chapter, lesson);
     return {
@@ -2551,6 +2622,7 @@ export default function LevelViewClient({
         className="relative z-10 mx-auto flex w-full max-w-md flex-col gap-4 px-4 pt-[calc(3.5rem+env(safe-area-inset-top,0px)+1rem)] pb-[calc(7.5rem+env(safe-area-inset-bottom,0px))] sm:px-6"
         style={{ fontFamily: "var(--font-plus-jakarta-sans), 'Plus Jakarta Sans', sans-serif" }}
       >
+        {trial ? <TrialStatusCard trial={trial} lessonsDone={trialLessonsDone} /> : null}
         {path.showBlitzrunde === false ? null : <BlitzrundeBanner initial={liveRound} />}
         {sessionRating && !accessLocked ? (
           <SessionRatingPrompt
@@ -2646,7 +2718,7 @@ export default function LevelViewClient({
               progressReady && !accessLocked && (path.theme ?? "level") === "level"
                 ? jumpTarget(
                     chapters.map((chapter) => ({
-                      playable: chapter.hasAudio !== false,
+                      playable: chapter.hasAudio !== false && !isTrialLocked(chapter),
                       done:
                         chapter.hasAudio !== false &&
                         learnChapterCompleted(progressKeyOf(chapter)),
@@ -2669,7 +2741,7 @@ export default function LevelViewClient({
               isAvailable &&
               !isCompleted &&
               Boolean(gateChapter);
-            const isOpen = !accessLocked && isAvailable && !isLocked;
+            const isOpen = !accessLocked && isAvailable && !isLocked && !isTrialLocked(chapter);
             const tourLesson = index === tourLessonIndex;
             const tourClaimed = new Set<OnboardingTarget>();
             const lessonDetail = lessonById.get(`${level.slug}-${chapter.slug}`);
@@ -2768,8 +2840,13 @@ export default function LevelViewClient({
             const mascot = bay == null ? null : { index: bay.index, side: bay.side };
 
             return (
+              <Fragment key={chapter.id}>
+              {trial?.status === "active" && index === TRIAL_CHAPTER_SLUGS.length ? (
+                <motion.li variants={itemVariants} className="py-4">
+                  <TrialSignUpCard lessonsDone={trialLessonsDone} />
+                </motion.li>
+              ) : null}
               <motion.li
-                key={chapter.id}
                 id={`lesson-${chapter.slug}`}
                 data-tour-lesson={tourLesson ? "" : undefined}
                 variants={itemVariants}
@@ -2808,6 +2885,7 @@ export default function LevelViewClient({
                       const bubbleId = `${chapter.slug}:${node.key}`;
                       const locked =
                         accessLocked ||
+                        isTrialLocked(chapter) ||
                         trailNodeLocked(nodes, nodeIndex, isOpen, unlockPath);
                       const showGuide =
                         !continueGuideClaimed &&
@@ -2867,7 +2945,15 @@ export default function LevelViewClient({
                                 : null
                             }
                             locked={locked}
-                            lockedMessage={accessLocked ? COURSE_ACCESS_LOCK : undefined}
+                            lockedMessage={
+                              accessLocked
+                                ? trial
+                                  ? TRIAL_ENDED_LOCK
+                                  : COURSE_ACCESS_LOCK
+                                : isTrialLocked(chapter)
+                                  ? TRIAL_LESSON_LOCK
+                                  : undefined
+                            }
                             guideLabel={guideLabel}
                             bubbleOpen={lockedBubbleId === bubbleId}
                             onLockedPress={() => toggleLockedBubble(bubbleId)}
@@ -2880,6 +2966,7 @@ export default function LevelViewClient({
                   </ul>
                 ) : null}
               </motion.li>
+              </Fragment>
             );
             });
           })()}
@@ -2905,6 +2992,18 @@ export default function LevelViewClient({
       />
     ) : null}
     </motion.div>
+    <AnimatePresence>
+      {trial && trialScreen && trialScreen !== "checking" ? (
+        <TrialOverlay
+          key={trialScreen}
+          screen={trialScreen}
+          trial={trial}
+          lessonsDone={trialLessonsDone}
+          results={{ ...trialScores, words: trialWords }}
+          onClose={closeTrialScreen}
+        />
+      ) : null}
+    </AnimatePresence>
     {tourPhase === "running" && tourMarks ? (
       <OnboardingTour onFinish={finishOnboarding} />
     ) : null}

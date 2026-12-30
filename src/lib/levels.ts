@@ -9,6 +9,7 @@ import { isAdminUser } from "@/lib/admins";
 import { cefrLearnKey, type ContinueLevelCatalogEntry } from "@/lib/progress";
 import {
   getUserLevelAccess,
+  getViewerTrial,
   hasInterviewAccess,
   livingAccessFrom,
   withoutReservedAccess,
@@ -35,6 +36,7 @@ import {
 } from "@/lib/conjugation";
 import { grammarNodeLayout, type GrammarNodeLayout } from "@/lib/grammar-node";
 import { isSentenceOrderEligible } from "@/lib/sentence-order";
+import { TRIAL_LEVEL_SLUG, trialOpens, type TrialView } from "@/lib/trial";
 import { parseYouTubeUrl } from "@/lib/youtube";
 
 export type LevelChapterMeta = {
@@ -433,7 +435,7 @@ function livingCourses(granted: readonly string[] | null): LearnerCourse[] {
 
 /**
  * CEFR levels, then interview jobs and Leben-in-Deutschland workplaces when
- * those grants are on. Admins see every course.
+ * those grants are on. Admins see every course. A running trial opens A1.1.
  */
 export async function loadLearnerCourseMenu(user: {
   id?: string | null;
@@ -443,11 +445,13 @@ export async function loadLearnerCourseMenu(user: {
   interviews: LearnerCourse[];
   living: LearnerCourse[];
   unlockedLevelSlugs: string[];
+  trial: TrialView | null;
 }> {
   const stored =
     isAdminUser(user) || !user.id ? null : await getUserLevelAccess(user.id);
+  const trial = stored && user.id ? await getViewerTrial(user.id) : null;
   const unlockedLevelSlugs = stored
-    ? withoutReservedAccess(stored)
+    ? [...withoutReservedAccess(stored), ...(trialOpens(trial, TRIAL_LEVEL_SLUG) ? [TRIAL_LEVEL_SLUG] : [])]
     : getCefrLevels().map((level) => level.slug);
   const interviewAccess = stored ? hasInterviewAccess(stored) : true;
   const unlocked = new Set(unlockedLevelSlugs);
@@ -466,7 +470,7 @@ export async function loadLearnerCourseMenu(user: {
       }))
     : [];
   const living = livingCourses(stored ? livingAccessFrom(stored) : null);
-  return { levels, interviews, living, unlockedLevelSlugs };
+  return { levels, interviews, living, unlockedLevelSlugs, trial };
 }
 
 /** Every CEFR level and interview job, none of them openable. */

@@ -24,7 +24,7 @@ export default async function LessonJumpPage({ params }: LessonJumpPageProps) {
   if (!level) {
     notFound();
   }
-  await requireLevelAccess(session.user, levelSlug);
+  await requireLevelAccess(session.user, levelSlug, chapterSlug);
 
   const chapters = getLevelChapters(levelSlug);
   const chapterIndex = chapters.findIndex((entry) => entry.slug === chapterSlug);
@@ -39,6 +39,8 @@ export default async function LessonJumpPage({ params }: LessonJumpPageProps) {
   if (!playable.has(chapterSlug) || !target || !playable.has(target.slug)) {
     redirect(course.pathHref);
   }
+  // The test opens the next Lektion, so a trial cannot jump past its last one.
+  await requireLevelAccess(session.user, levelSlug, target.slug);
 
   const videoKeys = getChapterVideos(levelSlug, chapterSlug).flatMap((video) =>
     video.videoId ? [lessonVideoProgressKey(levelSlug, chapterSlug, video.videoId)] : [],

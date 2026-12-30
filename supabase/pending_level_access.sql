@@ -7,6 +7,7 @@
 -- role is "staff" or "teacher". Empty means a learner. A teacher uses
 -- teacher_classes (one or more). class_name stays the single class for a
 -- learner or staff pre-unlock.
+-- trial is a free trial waiting for the first sign-in. See user_progress.sql.
 
 create table if not exists public.pending_level_access (
   email text primary key,
@@ -19,7 +20,8 @@ create table if not exists public.pending_level_access (
 alter table public.pending_level_access
   add column if not exists class_name text,
   add column if not exists role text,
-  add column if not exists teacher_classes text[] not null default '{}';
+  add column if not exists teacher_classes text[] not null default '{}',
+  add column if not exists trial boolean not null default false;
 
 alter table public.pending_level_access enable row level security;
 

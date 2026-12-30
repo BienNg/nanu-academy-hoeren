@@ -7,7 +7,13 @@ import {
   ADMIN_LISTENING_RUNS_TAG,
   ADMIN_USER_PROGRESS_TAG,
 } from "@/lib/admin-list-cache";
-import { deleteUserAccount, isProgressStoreConfigured } from "@/lib/progress-store";
+import {
+  deleteUserAccount,
+  isProgressStoreConfigured,
+  readPracticeAccuracy,
+} from "@/lib/progress-store";
+import { TRIAL_CHAPTER_SLUGS, TRIAL_LEVEL_SLUG } from "@/lib/trial";
+import { readTotalXp } from "@/lib/xp-store";
 
 export async function deleteOwnAccount(): Promise<
   { ok: true } | { ok: false; error: string }
@@ -30,4 +36,18 @@ export async function deleteOwnAccount(): Promise<
   updateTag(ADMIN_DUELS_TAG);
   updateTag(ADMIN_LISTENING_RUNS_TAG);
   return { ok: true };
+}
+
+/** XP and accuracy for the trial results screen. Read only when that screen opens. */
+export async function readTrialScores(): Promise<{ xp: number | null; accuracy: number | null }> {
+  const userId = (await auth())?.user?.id;
+  if (!userId) return { xp: null, accuracy: null };
+  const [xp, accuracy] = await Promise.all([
+    readTotalXp(userId),
+    readPracticeAccuracy(
+      userId,
+      TRIAL_CHAPTER_SLUGS.map((slug) => `${TRIAL_LEVEL_SLUG}/${slug}`),
+    ),
+  ]);
+  return { xp, accuracy };
 }

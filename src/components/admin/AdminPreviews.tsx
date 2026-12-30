@@ -26,6 +26,7 @@ import { AudioPlayerCard } from "@/components/session/AudioPlayerCard";
 import { TableFillCard } from "@/components/session/grammar/TableFillCard";
 import { ClassQuestBoardView } from "@/components/ClassQuestParts";
 import { OnboardingTour } from "@/components/onboarding/OnboardingTour";
+import { TrialOverlay, TrialSignUpCard, TrialStatusCard, TrialTeaser } from "@/components/TrialScreens";
 import { EarnedToast } from "@/components/QuestsScreen";
 import { ClassmateFinishStepView, ClassRankClimbStepView, PartCompleteScreen, RankClimbStepView } from "@/components/session/PartCompleteScreen";
 import { StreakScreen } from "@/components/StreakCelebration";
@@ -463,6 +464,46 @@ const EXTRA_ITEMS: readonly CatalogItem[] = [
     icon: "route",
     title: "First-run tour",
     detail: "The six steps over a sample map. Nothing is stored. The last step starts it again.",
+  },
+  {
+    id: "trial-welcome",
+    category: "onboarding",
+    group: "Free trial",
+    icon: "waving_hand",
+    title: "Trial welcome",
+    detail: "The first screen of a trial. The tour follows.",
+  },
+  {
+    id: "trial-congrats",
+    category: "onboarding",
+    group: "Free trial",
+    icon: "celebration",
+    title: "Three lessons done",
+    detail: "Their results, what the course adds, then Messenger and Zalo.",
+  },
+  {
+    id: "trial-ended",
+    category: "onboarding",
+    group: "Free trial",
+    icon: "hourglass_bottom",
+    title: "Trial ended",
+    detail: "Shown once after the last day. The map stays visible and locked.",
+  },
+  {
+    id: "trial-cards",
+    category: "onboarding",
+    group: "Free trial",
+    icon: "view_agenda",
+    title: "Cards on the map",
+    detail: "Days left, the last day, the end, and the card after Lektion 3.",
+  },
+  {
+    id: "trial-duel",
+    category: "onboarding",
+    group: "Free trial",
+    icon: "swords",
+    title: "Duel tab during a trial",
+    detail: "Also used for the ranking tab, with its own text.",
   },
   {
     id: "card-choice",
@@ -1010,6 +1051,7 @@ function OpenPreview({ id, onClose }: { id: string; onClose: () => void }) {
   if (id.startsWith("blitz-")) return <BlitzResultsPreview id={id} onClose={onClose} />;
   if (id === "quest-claims") return <QuestClaimsPreview onClose={onClose} />;
   if (id === "onboarding-tour") return <OnboardingPreview onClose={onClose} />;
+  if (id.startsWith("trial-")) return <TrialPreview id={id} onClose={onClose} />;
   if (id === "session-quit") {
     return (
       <PreviewChrome onClose={onClose}>
@@ -1233,6 +1275,47 @@ function SamplePathNode({
         </span>
       </div>
     </li>
+  );
+}
+
+const SAMPLE_TRIAL_END = "2027-01-11T16:59:59.000Z";
+
+function TrialPreview({ id, onClose }: { id: string; onClose: () => void }) {
+  if (id === "trial-duel") {
+    return (
+      <PreviewChrome onClose={onClose}>
+        <div className="h-full overflow-y-auto">
+          <TrialTeaser feature="duel" />
+        </div>
+      </PreviewChrome>
+    );
+  }
+  if (id === "trial-cards") {
+    return (
+      <PreviewChrome onClose={onClose}>
+        <div className="h-full overflow-y-auto px-4 pt-16 pb-8">
+          <div className="mx-auto flex w-full max-w-md flex-col gap-6">
+            <TrialStatusCard trial={{ status: "active", endsAt: SAMPLE_TRIAL_END, daysLeft: 9 }} lessonsDone={1} />
+            <TrialStatusCard trial={{ status: "active", endsAt: SAMPLE_TRIAL_END, daysLeft: 0 }} lessonsDone={2} />
+            <TrialStatusCard trial={{ status: "ended", endsAt: SAMPLE_TRIAL_END, daysLeft: 0 }} lessonsDone={2} />
+            <TrialSignUpCard lessonsDone={1} />
+          </div>
+        </div>
+      </PreviewChrome>
+    );
+  }
+  const screen = id === "trial-congrats" ? "congrats" : id === "trial-ended" ? "ended" : "welcome";
+  return (
+    <>
+      <CloseButton onClose={onClose} />
+      <TrialOverlay
+        screen={screen}
+        trial={{ endsAt: SAMPLE_TRIAL_END, daysLeft: screen === "ended" ? 0 : 14 }}
+        lessonsDone={screen === "ended" ? 2 : 3}
+        results={{ words: 84, xp: 640, accuracy: 91 }}
+        onClose={onClose}
+      />
+    </>
   );
 }
 

@@ -63,6 +63,7 @@ export default async function Home() {
       loadLessonDictionary={emptyDictionary}
       liveRound={liveRound}
       onboarding={onboarding}
+      trial={menu.trial}
     />
   );
 }
