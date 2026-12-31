@@ -1,5 +1,6 @@
 import type { AdminCatalogCourse } from "./admin-detail";
 import type { AdminUserRow } from "./admin-overview";
+import { addScheduleDays, classKey, classSessionDays, type ClassSchedule } from "./class-schedule";
 import { studyPartCount } from "./progress";
 
 /**
@@ -9,12 +10,12 @@ import { studyPartCount } from "./progress";
  * since 1970-01-01 so the maths stays integer.
  */
 
-/** The Activity page's tabs. `?tab=learning` opens this one. */
-export type ActivityTab = "engagement" | "learning";
+/** The Activity page's tabs, as `?tab=`. "continuation" is for admins and staff only. */
+export type ActivityTab = "engagement" | "learning" | "continuation";
 
 export function parseActivityTab(value: string | string[] | undefined): ActivityTab {
   const raw = Array.isArray(value) ? value[0] : value;
-  return raw === "learning" ? "learning" : "engagement";
+  return raw === "learning" || raw === "continuation" ? raw : "engagement";
 }
 
 /** Event codes in `LearningWindow.events`. */
@@ -1158,5 +1159,392 @@ export function buildLearningBoard({
       Math.max(30, windowDays),
       now,
     ),
+  };
+}
+
+/* ------------------------------------------------------------------ */
+/* Continuation tab: who keeps paying, and where students stop         */
+/* ------------------------------------------------------------------ */
+
+/** A student stopped when no part ended for this many days. */
+export const STOPPED_DAYS = 14;
+/** A finished level enters the continuation rate this many days after its end. */
+export const RENEWAL_GRACE_DAYS = 14;
+/** Average practice days a week from which a student counts as regular. */
+export const REGULAR_DAYS_PER_WEEK = 1;
+
+/** One student from `admin_continuation_source` in supabase/admin_progress_reads.sql. */
+export type ContinuationLearner = {
+  name: string | null;
+  className: string | null;
+  /** Granted access slugs, course levels and others. */
+  levels: string[];
+  /** Course lesson of the last ended part. */
+  lastLesson: string | null;
+  /** When the last part of any course ended. */
+  lastAt: string | null;
+  /** Distinct finished parts in the level of `lastLesson`. */
+  doneParts: number;
+  /** YYYYMMDD. */
+  practiceDays: number[];
+};
+
+export type ContinuationSource = {
+  learners: ContinuationLearner[];
+  /** Students who ended a part in each lesson. */
+  reached: Record<string, number>;
+};
+
+/** Course levels in order. A later level is the one a student buys next. */
+export type ContinuationLevel = {
+  slug: string;
+  label: string;
+  lessons: { key: string; label: string }[];
+  /** Study plus practice parts, 0 when unknown. */
+  parts: number;
+};
+
+export type RenewalRate = { continued: number; total: number; rate: number | null };
+
+export type RenewalGroupKey = "high" | "steady" | "low" | "none";
+
+export type StoppedLesson = {
+  key: string;
+  label: string;
+  reached: number;
+  stopped: number;
+  rate: number;
+  /** The last Lektion of its level. */
+  last: boolean;
+};
+
+export type ContinuationReport = {
+  generatedAt: string;
+  students: number;
+  renewal: {
+    overall: RenewalRate;
+    regular: RenewalRate;
+    irregular: RenewalRate;
+    groups: (RenewalRate & { key: RenewalGroupKey; label: string })[];
+    levels: (RenewalRate & { slug: string; label: string; nextLabel: string; deciding: number })[];
+    /** By the month the level ended, oldest first. */
+    months: (RenewalRate & { key: string; label: string })[];
+    /** Ended under `RENEWAL_GRACE_DAYS` ago. Not in any rate yet. */
+    deciding: { total: number; continued: number };
+    /** No end date, or ended before anyone used the app. Not in any rate. */
+    leftOut: { total: number; continued: number };
+    /** In the rates, but without a start date, so in no practice group. */
+    ungrouped: number;
+  };
+  dropOff: {
+    stopped: number;
+    active: number;
+    /** Quiet, with every part of their last level done. */
+    finishedLevel: number;
+    /** Course access, but no part and no practice day. */
+    neverStarted: number;
+    /** Stopped before part history began, or outside the course. */
+    unknownLesson: number;
+    levels: { slug: string; label: string; stopped: number; lessons: StoppedLesson[] }[];
+  };
+};
+
+export type StoppedStudent = {
+  lessonKey: string;
+  name: string;
+  className: string | null;
+  /** Vietnam day of the last ended part. */
+  lastDay: string;
+};
+
+const RENEWAL_GROUPS: { key: RenewalGroupKey; label: string }[] = [
+  { key: "high", label: "3 or more days a week" },
+  { key: "steady", label: "1 to 3 days a week" },
+  { key: "low", label: "Under 1 day a week" },
+  { key: "none", label: "Never practiced" },
+];
+
+function textOrNull(value: unknown): string | null {
+  return typeof value === "string" && value.trim() ? value.trim() : null;
+}
+
+/** Reads the function's JSON. Null when it is not the expected document. */
+export function readContinuationSource(data: unknown): ContinuationSource | null {
+  if (!data || typeof data !== "object") return null;
+  const raw = data as { learners?: unknown; reached?: unknown };
+  if (!Array.isArray(raw.learners) || !raw.reached || typeof raw.reached !== "object") return null;
+  const learners: ContinuationLearner[] = [];
+  for (const row of raw.learners) {
+    if (!Array.isArray(row)) return null;
+    const [name, className, levels, lastLesson, lastAt, doneParts, practiceDays] = row as unknown[];
+    learners.push({
+      name: textOrNull(name),
+      className: textOrNull(className),
+      levels: Array.isArray(levels) ? levels.filter((slug): slug is string => typeof slug === "string") : [],
+      lastLesson: textOrNull(lastLesson),
+      lastAt: textOrNull(lastAt),
+      doneParts: typeof doneParts === "number" ? doneParts : 0,
+      practiceDays: Array.isArray(practiceDays)
+        ? practiceDays.filter((day): day is number => typeof day === "number")
+        : [],
+    });
+  }
+  const reached: Record<string, number> = {};
+  for (const [key, count] of Object.entries(raw.reached)) {
+    if (typeof count === "number") reached[key] = count;
+  }
+  return { learners, reached };
+}
+
+/** "2026-10-01" as 20261001, the form practice days arrive in. */
+function compactDay(day: string): number {
+  return Number(day.replaceAll("-", ""));
+}
+
+function expandDay(day: number): string {
+  const text = String(day);
+  return `${text.slice(0, 4)}-${text.slice(4, 6)}-${text.slice(6)}`;
+}
+
+function daysBetween(from: string, to: string): number {
+  return Math.round((Date.parse(`${to}T00:00:00Z`) - Date.parse(`${from}T00:00:00Z`)) / DAY_MS);
+}
+
+type Tally = { continued: number; total: number };
+
+function emptyTally(): Tally {
+  return { continued: 0, total: 0 };
+}
+
+function addTo(tally: Tally, continued: boolean): void {
+  tally.total += 1;
+  if (continued) tally.continued += 1;
+}
+
+function renewalRate({ continued, total }: Tally): RenewalRate {
+  return { continued, total, rate: rate(continued, total) };
+}
+
+const MONTH_LABEL = new Intl.DateTimeFormat("en-GB", { month: "short", year: "numeric", timeZone: "UTC" });
+
+/**
+ * The Continuation tab, plus the students behind the drop-off counts.
+ *
+ * Renewal counts one row per student and course level they hold. The level's
+ * dates come from the student's class: its end date, else the last class day
+ * its schedule works out to. A student who moved class no longer points at the
+ * old one, so the start of their next level there stands in for the end.
+ */
+export function buildContinuationReport({
+  source,
+  schedules,
+  levels,
+  now = Date.now(),
+}: {
+  source: ContinuationSource;
+  schedules: readonly ClassSchedule[];
+  levels: readonly ContinuationLevel[];
+  now?: number;
+}): { report: ContinuationReport; stopped: StoppedStudent[] } {
+  const todayNumber = vietnamDayNumber(now);
+  const today = dayNumberIso(todayNumber);
+  const levelIndex = new Map(levels.map((level, index) => [level.slug, index]));
+  const levelOrder = levels.map((level) => ({ slug: level.slug, lektionen: level.lessons.length }));
+
+  const classes = new Map(
+    schedules.map((schedule) => {
+      const dates = new Map<string, { start: string; end: string | null }>();
+      for (const entry of schedule.levels) {
+        const end =
+          entry.endsOn ??
+          classSessionDays(schedule, levelOrder, entry.startedOn, addScheduleDays(entry.startedOn, 730))
+            .filter((session) => session.level === entry.level)
+            .at(-1)?.day ??
+          null;
+        dates.set(entry.level, { start: entry.startedOn, end });
+      }
+      return [schedule.classKey, dates] as const;
+    }),
+  );
+  // Before this day nobody could practice, so earlier course weeks do not count.
+  let appStart = Number.POSITIVE_INFINITY;
+  for (const learner of source.learners) {
+    for (const day of learner.practiceDays) appStart = Math.min(appStart, day);
+  }
+
+  const levelDates = (learner: ContinuationLearner, index: number): { start: string | null; end: string | null } => {
+    const dates = classes.get(classKey(learner.className));
+    const own = dates?.get(levels[index].slug);
+    if (own) return own;
+    for (let next = index + 1; dates && next < levels.length; next += 1) {
+      const later = dates.get(levels[next].slug);
+      if (later) return { start: null, end: addScheduleDays(later.start, -1) };
+    }
+    return { start: null, end: null };
+  };
+
+  const practiceGroup = (learner: ContinuationLearner, start: string, end: string): RenewalGroupKey => {
+    const from = Math.max(compactDay(start), appStart);
+    const to = compactDay(end);
+    const days = learner.practiceDays.filter((day) => day >= from && day <= to).length;
+    if (days === 0) return "none";
+    const perWeek = days / Math.max(1, (daysBetween(expandDay(from), end) + 1) / 7);
+    return perWeek >= 3 ? "high" : perWeek >= REGULAR_DAYS_PER_WEEK ? "steady" : "low";
+  };
+
+  const overall = emptyTally();
+  const deciding = emptyTally();
+  const leftOut = emptyTally();
+  const groups = new Map(RENEWAL_GROUPS.map(({ key }) => [key, emptyTally()]));
+  const byLevel = levels.map(() => ({ ...emptyTally(), deciding: 0 }));
+  const months = new Map<string, Tally>();
+  let ungrouped = 0;
+
+  const dropOff = { stopped: 0, active: 0, finishedLevel: 0, neverStarted: 0, unknownLesson: 0 };
+  const stoppedByLesson = new Map<string, number>();
+  const stopped: StoppedStudent[] = [];
+  const knownLessons = new Set(levels.flatMap((level) => level.lessons.map((lesson) => lesson.key)));
+
+  for (const learner of source.learners) {
+    const held = learner.levels.flatMap((slug) => levelIndex.get(slug) ?? []);
+    const highest = Math.max(-1, ...held);
+    for (const index of new Set(held)) {
+      // Nothing to buy after the last level.
+      if (index >= levels.length - 1) continue;
+      const continued = highest > index;
+      const { start, end } = levelDates(learner, index);
+      if (!end || compactDay(end) < appStart) {
+        addTo(leftOut, continued);
+        continue;
+      }
+      // Still running, or not begun.
+      if (end >= today) continue;
+      if (addScheduleDays(end, RENEWAL_GRACE_DAYS) > today) {
+        addTo(deciding, continued);
+        byLevel[index].deciding += 1;
+        continue;
+      }
+      addTo(overall, continued);
+      addTo(byLevel[index], continued);
+      const month = months.get(end.slice(0, 7)) ?? emptyTally();
+      addTo(month, continued);
+      months.set(end.slice(0, 7), month);
+      const group = start ? groups.get(practiceGroup(learner, start, end)) : null;
+      if (group) addTo(group, continued);
+      else ungrouped += 1;
+    }
+
+    const lastMs = learner.lastAt ? Date.parse(learner.lastAt) : Number.NaN;
+    if (Number.isNaN(lastMs)) {
+      // Practice days reach further back than part history.
+      const lastDay = Math.max(0, ...learner.practiceDays);
+      if (lastDay === 0) dropOff.neverStarted += 1;
+      else if (lastDay > compactDay(dayNumberIso(todayNumber - STOPPED_DAYS))) dropOff.active += 1;
+      else dropOff.unknownLesson += 1;
+      continue;
+    }
+    const lastDay = vietnamDayNumber(lastMs);
+    if (todayNumber - lastDay < STOPPED_DAYS) {
+      dropOff.active += 1;
+      continue;
+    }
+    const lessonKey = learner.lastLesson;
+    if (!lessonKey || !knownLessons.has(lessonKey)) {
+      dropOff.unknownLesson += 1;
+      continue;
+    }
+    const parts = levels[levelIndex.get(lessonKey.split("/")[0]) ?? -1]?.parts ?? 0;
+    if (parts > 0 && learner.doneParts >= parts) {
+      dropOff.finishedLevel += 1;
+      continue;
+    }
+    dropOff.stopped += 1;
+    stoppedByLesson.set(lessonKey, (stoppedByLesson.get(lessonKey) ?? 0) + 1);
+    stopped.push({
+      lessonKey,
+      name: learner.name ?? "No name",
+      className: learner.className,
+      lastDay: dayNumberIso(lastDay),
+    });
+  }
+  stopped.sort((a, b) => b.lastDay.localeCompare(a.lastDay) || a.name.localeCompare(b.name));
+
+  const sumGroups = (keys: readonly RenewalGroupKey[]): RenewalRate => {
+    const sum = emptyTally();
+    for (const key of keys) {
+      sum.continued += groups.get(key)?.continued ?? 0;
+      sum.total += groups.get(key)?.total ?? 0;
+    }
+    return renewalRate(sum);
+  };
+
+  return {
+    report: {
+      generatedAt: new Date(now).toISOString(),
+      students: source.learners.length,
+      renewal: {
+        overall: renewalRate(overall),
+        regular: sumGroups(["high", "steady"]),
+        irregular: sumGroups(["low", "none"]),
+        groups: RENEWAL_GROUPS.map(({ key, label }) => ({
+          key,
+          label,
+          ...renewalRate(groups.get(key) ?? emptyTally()),
+        })),
+        levels: levels.slice(0, -1).flatMap((level, index) =>
+          byLevel[index].total + byLevel[index].deciding > 0
+            ? [
+                {
+                  slug: level.slug,
+                  label: level.label,
+                  nextLabel: levels[index + 1].label,
+                  deciding: byLevel[index].deciding,
+                  ...renewalRate(byLevel[index]),
+                },
+              ]
+            : [],
+        ),
+        months: [...months.entries()]
+          .sort(([a], [b]) => a.localeCompare(b))
+          .map(([key, tally]) => ({
+            key,
+            label: MONTH_LABEL.format(new Date(`${key}-01T00:00:00Z`)),
+            ...renewalRate(tally),
+          })),
+        deciding,
+        leftOut,
+        ungrouped,
+      },
+      dropOff: {
+        ...dropOff,
+        levels: levels.flatMap((level) => {
+          const lessons = level.lessons.flatMap((lesson, index): StoppedLesson[] => {
+            const count = stoppedByLesson.get(lesson.key) ?? 0;
+            const reached = Math.max(count, source.reached[lesson.key] ?? 0);
+            if (reached === 0) return [];
+            return [
+              {
+                key: lesson.key,
+                label: lesson.label,
+                reached,
+                stopped: count,
+                rate: count / reached,
+                last: index === level.lessons.length - 1,
+              },
+            ];
+          });
+          if (lessons.length === 0) return [];
+          return [
+            {
+              slug: level.slug,
+              label: level.label,
+              stopped: lessons.reduce((sum, lesson) => sum + lesson.stopped, 0),
+              lessons,
+            },
+          ];
+        }),
+      },
+    },
+    stopped,
   };
 }

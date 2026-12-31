@@ -3,7 +3,7 @@ import { connection } from "next/server";
 import { AdminActivity } from "@/components/admin/AdminActivity";
 import { parseActivityTab } from "@/lib/admin-learning";
 import { buildAdminCourseCatalog } from "@/lib/admin-catalog";
-import { loadActivityWindow, loadLearningWindow } from "@/app/admin/range-data";
+import { loadActivityWindow, loadContinuationWindow, loadLearningWindow } from "@/app/admin/range-data";
 import {
   OVERVIEW_ADMIN_RANGE,
   parseAdminRange,
@@ -33,7 +33,31 @@ export default async function AdminActivityPage({
   const session = access.session;
   const params = await searchParams;
   const range = parseAdminRange(params.range, OVERVIEW_ADMIN_RANGE);
-  const tab = parseActivityTab(params.tab);
+  const requested = parseActivityTab(params.tab);
+  const tab = requested === "continuation" && access.role === "teacher" ? "engagement" : requested;
+
+  // This tab has its own daily summary, so none of the student lists are read.
+  if (tab === "continuation") {
+    return (
+      <AdminActivity
+        key="continuation"
+        rows={[]}
+        catalog={[]}
+        range={range}
+        storeConfigured={isProgressStoreConfigured()}
+        parts={{
+          studyPartsByUser: {},
+          practicePartsByUser: {},
+          studyPartBuckets: {},
+          practicePartBuckets: {},
+          devicePartsByUser: {},
+        }}
+        tab={tab}
+        learning={null}
+        continuation={await loadContinuationWindow()}
+      />
+    );
+  }
 
   const tracks: AdminTrackColumn[] = getAvailableBerufe().map((beruf) => ({
     slug: beruf.slug,
@@ -63,6 +87,7 @@ export default async function AdminActivityPage({
 
   return (
     <AdminActivity
+      key="lists"
       rows={rows}
       catalog={catalog}
       range={range}
@@ -70,6 +95,7 @@ export default async function AdminActivityPage({
       parts={parts}
       tab={tab}
       learning={learning}
+      continuation={null}
     />
   );
 }

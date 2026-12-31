@@ -1,7 +1,12 @@
 "use server";
 
 import { updateTag } from "next/cache";
-import { ADMIN_USER_PROGRESS_TAG, listCachedUserProgress } from "@/lib/admin-list-cache";
+import {
+  ADMIN_CONTINUATION_TAG,
+  ADMIN_USER_PROGRESS_TAG,
+  listCachedUserProgress,
+  readCachedContinuation,
+} from "@/lib/admin-list-cache";
 import {
   adminActivityGrain,
   adminRangeVietnamDayKeys,
@@ -20,7 +25,12 @@ import {
   type AdminRange,
 } from "@/lib/admin-overview";
 import type { AdminQuestClaimRow } from "@/lib/admin-quests";
-import { encodeLearningWindow, type LearningWindow } from "@/lib/admin-learning";
+import {
+  encodeLearningWindow,
+  type ContinuationReport,
+  type LearningWindow,
+  type StoppedStudent,
+} from "@/lib/admin-learning";
 import { requireAdmin, requireDashboard } from "@/lib/auth-guard";
 import {
   countAdminPracticeParts,
@@ -226,6 +236,34 @@ export async function loadLearningWindow(): Promise<LearningWindow> {
   if (!study.ready && !practice.ready) return empty;
 
   return encodeLearningWindow(study.events, practice.events);
+}
+
+export type ContinuationWindow =
+  | { status: "ready"; report: ContinuationReport }
+  | { status: "setup" | "error" };
+
+/**
+ * Renewals and drop-off totals for the Continuation tab. Cached for the day.
+ * Admins and staff only: it shows who bought the next level.
+ */
+export async function loadContinuationWindow(): Promise<ContinuationWindow> {
+  await requireAdmin();
+  const result = await readCachedContinuation();
+  return result.status === "ready" ? { status: "ready", report: result.report } : { status: result.status };
+}
+
+export async function refreshContinuationWindow(): Promise<ContinuationWindow> {
+  await requireAdmin();
+  updateTag(ADMIN_CONTINUATION_TAG);
+  return loadContinuationWindow();
+}
+
+/** The students who stopped at one Lektion, from the same cached result. Null when it cannot be read. */
+export async function loadStoppedStudents(lessonKey: string): Promise<StoppedStudent[] | null> {
+  await requireAdmin();
+  const result = await readCachedContinuation();
+  if (result.status !== "ready") return null;
+  return result.stopped.filter((student) => student.lessonKey === lessonKey);
 }
 
 /** Listening XP, duel XP, and quest claims for the XP tab. */

@@ -3,12 +3,17 @@ import test from "node:test";
 import {
   LEARNING_PRACTICE_FAILED,
   LEARNING_STUDY_FINISHED,
+  buildContinuationReport,
   buildLearningBoard,
+  readContinuationSource,
+  type ContinuationLearner,
+  type ContinuationLevel,
   type LearningCourseMap,
   type LearningKind,
   type LearningLearner,
   type LearningWindow,
 } from "./admin-learning";
+import type { ClassSchedule } from "./class-schedule";
 
 const NOW = Date.parse("2026-10-10T12:00:00+07:00");
 
@@ -182,4 +187,167 @@ test("retention counts a part on the exact day after signup, once that day is ov
   assert.equal(retention.d7.rate, 1);
   assert.equal(retention.d30.eligible, 0);
   assert.equal(retention.d30.rate, null);
+});
+
+const LEVELS: ContinuationLevel[] = ["a1-1", "a1-2", "a2-1"].map((slug) => ({
+  slug,
+  label: slug.toUpperCase(),
+  lessons: [1, 2].map((number) => ({ key: `${slug}/lektion-${number}`, label: `Lektion ${number}` })),
+  parts: 10,
+}));
+
+function classOf(name: string, levels: ClassSchedule["levels"], weekdays: number[] = []): ClassSchedule {
+  return {
+    classKey: name.toLowerCase(),
+    className: name,
+    format: null,
+    weekdays,
+    levels,
+    skippedDates: [],
+    updatedAt: null,
+  };
+}
+
+function student(name: string, options: Partial<ContinuationLearner> = {}): ContinuationLearner {
+  return {
+    name,
+    className: null,
+    levels: ["a1-1"],
+    lastLesson: null,
+    lastAt: null,
+    doneParts: 0,
+    practiceDays: [],
+    ...options,
+  };
+}
+
+function continuationOf(
+  learners: ContinuationLearner[],
+  schedules: ClassSchedule[] = [],
+  reached: Record<string, number> = {},
+) {
+  return buildContinuationReport({ source: { learners, reached }, schedules, levels: LEVELS, now: NOW });
+}
+
+test("a level enters the continuation rate 14 days after it ends", () => {
+  const { report } = continuationOf(
+    [
+      student("bought", { className: "Old", levels: ["a1-1", "a1-2"], practiceDays: [20260901] }),
+      student("left", { className: "old " }),
+      student("on the day", { className: "Edge" }),
+      student("deciding", { className: "Fresh" }),
+      student("running", { className: "Now" }),
+      student("no class"),
+    ],
+    [
+      classOf("Old", [{ level: "a1-1", startedOn: "2026-08-01", endsOn: "2026-09-20" }]),
+      classOf("Edge", [{ level: "a1-1", startedOn: "2026-08-01", endsOn: "2026-09-26" }]),
+      classOf("Fresh", [{ level: "a1-1", startedOn: "2026-08-01", endsOn: "2026-09-27" }]),
+      classOf("Now", [{ level: "a1-1", startedOn: "2026-09-01", endsOn: "2026-10-10" }]),
+    ],
+  );
+  assert.deepEqual(report.renewal.overall, { continued: 1, total: 3, rate: 1 / 3 });
+  assert.deepEqual(report.renewal.deciding, { continued: 0, total: 1 });
+  // "bought" also holds A1.2, which has no dates; "no class" has none at all.
+  assert.deepEqual(report.renewal.leftOut, { continued: 0, total: 2 });
+  assert.deepEqual(
+    report.renewal.months.map((month) => [month.key, month.total]),
+    [["2026-09", 3]],
+  );
+});
+
+test("the last level is never counted, and a missing end date comes from the class days", () => {
+  const { report } = continuationOf(
+    [
+      student("top", { className: "Top", levels: ["a2-1"] }),
+      // Two Lektionen on Mondays: 7 and 14 September.
+      student("counted", { className: "Mondays", practiceDays: [20260907] }),
+    ],
+    [
+      classOf("Top", [{ level: "a2-1", startedOn: "2026-08-01", endsOn: "2026-09-10" }]),
+      classOf("Mondays", [{ level: "a1-1", startedOn: "2026-09-07" }], [1]),
+    ],
+  );
+  assert.equal(report.renewal.overall.total, 1);
+  assert.equal(report.renewal.months[0].key, "2026-09");
+  assert.equal(report.renewal.leftOut.total, 0);
+});
+
+test("a student who moved class uses the start of the next level as the end", () => {
+  const { report } = continuationOf(
+    [student("moved", { className: "New", levels: ["a1-1", "a1-2"], practiceDays: [20260901] })],
+    [classOf("New", [{ level: "a1-2", startedOn: "2026-09-15", endsOn: "2026-12-01" }])],
+  );
+  assert.deepEqual(report.renewal.overall, { continued: 1, total: 1, rate: 1 });
+  assert.equal(report.renewal.ungrouped, 1);
+});
+
+test("practice groups average over the level, from the day the app was first used", () => {
+  const { report } = continuationOf(
+    [
+      // The app starts on 1 September: two weeks count, not fifteen.
+      student("high", {
+        className: "K",
+        levels: ["a1-1", "a1-2"],
+        practiceDays: [20260901, 20260902, 20260903, 20260904, 20260905, 20260906],
+      }),
+      student("steady", { className: "K", practiceDays: [20260901, 20260908] }),
+      student("low", { className: "K", practiceDays: [20260914, 20260920] }),
+      student("none", { className: "K", practiceDays: [20260920] }),
+    ],
+    [classOf("K", [{ level: "a1-1", startedOn: "2026-06-01", endsOn: "2026-09-14" }])],
+  );
+  assert.deepEqual(
+    report.renewal.groups.map((group) => [group.key, group.continued, group.total]),
+    [
+      ["high", 1, 1],
+      ["steady", 0, 1],
+      ["low", 0, 1],
+      ["none", 0, 1],
+    ],
+  );
+  assert.equal(report.renewal.regular.rate, 0.5);
+  assert.equal(report.renewal.irregular.rate, 0);
+});
+
+test("students who stopped are counted at their last Lektion", () => {
+  const { report, stopped } = continuationOf(
+    [
+      student("gone", {
+        className: "K",
+        lastLesson: "a1-1/lektion-1",
+        lastAt: "2026-09-26T09:00:00+07:00",
+        doneParts: 3,
+      }),
+      student("active", { lastLesson: "a1-1/lektion-1", lastAt: "2026-09-27T09:00:00+07:00" }),
+      student("done", { lastLesson: "a1-1/lektion-2", lastAt: "2026-09-01T09:00:00+07:00", doneParts: 10 }),
+      student("never"),
+      student("early", { practiceDays: [20260912] }),
+    ],
+    [],
+    { "a1-1/lektion-1": 4, "a1-1/lektion-2": 1 },
+  );
+  const { levels, ...totals } = report.dropOff;
+  assert.deepEqual(totals, { stopped: 1, active: 1, finishedLevel: 1, neverStarted: 1, unknownLesson: 1 });
+  assert.deepEqual(
+    levels[0].lessons.map((lesson) => [lesson.key, lesson.stopped, lesson.reached, lesson.last]),
+    [
+      ["a1-1/lektion-1", 1, 4, false],
+      ["a1-1/lektion-2", 0, 1, true],
+    ],
+  );
+  assert.deepEqual(stopped, [
+    { lessonKey: "a1-1/lektion-1", name: "gone", className: "K", lastDay: "2026-09-26" },
+  ]);
+});
+
+test("the database document is read, and anything else is refused", () => {
+  const source = readContinuationSource({
+    learners: [["An", null, ["a1-1"], "a1-1/lektion-1", "2026-09-26T02:00:00+00:00", 3, [20260926]]],
+    reached: { "a1-1/lektion-1": 1 },
+  });
+  assert.equal(source?.learners[0].name, "An");
+  assert.equal(source?.learners[0].doneParts, 3);
+  assert.equal(readContinuationSource(null), null);
+  assert.equal(readContinuationSource({ learners: {} }), null);
 });

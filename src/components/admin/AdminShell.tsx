@@ -535,6 +535,18 @@ function RangeOption({
   );
 }
 
+/** Activity's Continuation tab covers all time, so the date tab is hidden there. */
+function RangeSlot({ className }: { className: string }) {
+  const pathname = usePathname();
+  const searchParams = useSearchParams();
+  if (pathname === "/admin/activity" && searchParams.get("tab") === "continuation") return null;
+  return (
+    <div className={className}>
+      <RangePill />
+    </div>
+  );
+}
+
 /** Updates the date tab in place. The lists already on the page stay put. */
 function RangePill() {
   const pathname = usePathname();
@@ -583,6 +595,10 @@ function RangePill() {
   );
 }
 
+/** Phones show the date tab as its own strip under the bar. */
+const RANGE_STRIP =
+  "flex w-full justify-center border-t border-admin-hairline/80 px-space-16 py-space-8 sm:hidden";
+
 function RangePillFallback() {
   return <div className="h-8 w-[17rem] rounded-admin-control bg-admin-subtle" />;
 }
@@ -607,11 +623,15 @@ function AdminTopBar({ onOpenSidebar }: { onOpenSidebar: () => void }) {
         <div className="min-w-0 flex-1" />
 
         {showRange ? (
-          <div className="hidden sm:block">
-            <Suspense fallback={<RangePillFallback />}>
-              <RangePill />
-            </Suspense>
-          </div>
+          <Suspense
+            fallback={
+              <div className="hidden sm:block">
+                <RangePillFallback />
+              </div>
+            }
+          >
+            <RangeSlot className="hidden sm:block" />
+          </Suspense>
         ) : null}
 
         <Link
@@ -625,11 +645,15 @@ function AdminTopBar({ onOpenSidebar }: { onOpenSidebar: () => void }) {
       </div>
 
       {showRange ? (
-        <div className="flex w-full justify-center border-t border-admin-hairline/80 px-space-16 py-space-8 sm:hidden">
-          <Suspense fallback={<RangePillFallback />}>
-            <RangePill />
-          </Suspense>
-        </div>
+        <Suspense
+          fallback={
+            <div className={RANGE_STRIP}>
+              <RangePillFallback />
+            </div>
+          }
+        >
+          <RangeSlot className={RANGE_STRIP} />
+        </Suspense>
       ) : null}
     </header>
   );

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
+import { useRouter } from "next/navigation";
 import { AnimatePresence, MotionConfig, motion, useReducedMotion } from "framer-motion";
 import {
   Area,
@@ -21,12 +22,16 @@ import {
 } from "recharts";
 import {
   loadActivityWindow,
+  loadContinuationWindow,
   loadLearningWindow,
+  refreshContinuationWindow,
   type ActivityWindow,
+  type ContinuationWindow,
 } from "@/app/admin/range-data";
+import { AdminContinuation } from "@/components/admin/AdminContinuation";
 import { AdminLearning } from "@/components/admin/AdminLearning";
 import { AdminRetention } from "@/components/admin/AdminRetention";
-import { AdminPageHeader, MaterialIcon, useAdminWindow } from "@/components/admin/AdminShell";
+import { AdminPageHeader, MaterialIcon, useAdminRole, useAdminWindow } from "@/components/admin/AdminShell";
 import { StudentDetail } from "@/components/admin/StudentDrawer";
 import type { AdminCatalogCourse } from "@/lib/admin-detail";
 import {
@@ -1325,6 +1330,7 @@ function LeadersTable({
 const ACTIVITY_TABS: readonly { key: ActivityTab; label: string; icon: string }[] = [
   { key: "engagement", label: "Engagement", icon: "timeline" },
   { key: "learning", label: "Learning & pace", icon: "speed" },
+  { key: "continuation", label: "Continuation", icon: "moving" },
 ];
 
 /** Keeps `?tab=` in the address bar without a navigation, like the date tab. */
@@ -1342,9 +1348,10 @@ function ActivityTabs({
   value: ActivityTab;
   onSelect: (tab: ActivityTab) => void;
 }) {
+  const role = useAdminRole();
   return (
     <div role="tablist" aria-label="Activity views" className="flex gap-space-4 overflow-x-auto border-b border-admin-hairline">
-      {ACTIVITY_TABS.map((tab) => {
+      {ACTIVITY_TABS.filter((tab) => tab.key !== "continuation" || role !== "teacher").map((tab) => {
         const on = tab.key === value;
         return (
           <button
@@ -1390,6 +1397,7 @@ export function AdminActivity({
   parts: serverParts,
   tab: serverTab,
   learning: serverLearning,
+  continuation: serverContinuation,
 }: {
   rows: readonly AdminUserRow[];
   catalog: readonly AdminCatalogCourse[];
@@ -1400,7 +1408,10 @@ export function AdminActivity({
   tab: ActivityTab;
   /** Part history for the learning tab, when the page opened on it. */
   learning: LearningWindow | null;
+  /** Set when the page opened on the continuation tab. The student lists are then empty. */
+  continuation: ContinuationWindow | null;
 }) {
+  const router = useRouter();
   const [tab, setTab] = useState<ActivityTab>(serverTab);
   const [learning, setLearning] = useState<LearningWindow | null>(serverLearning);
   const [learningFailed, setLearningFailed] = useState(false);
@@ -1420,7 +1431,37 @@ export function AdminActivity({
       cancelled = true;
     };
   }, [tab, learning, learningFailed, learningAttempt]);
+  const [continuation, setContinuation] = useState<ContinuationWindow | null>(serverContinuation);
+  useEffect(() => {
+    if (tab !== "continuation" || continuation) return;
+    let cancelled = false;
+    void loadContinuationWindow()
+      .catch((): ContinuationWindow => ({ status: "error" }))
+      .then((value) => {
+        if (!cancelled) setContinuation(value);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [tab, continuation]);
+  const refreshContinuation = () => {
+    if (refreshing) return;
+    setRefreshing(true);
+    void refreshContinuationWindow()
+      .catch((): ContinuationWindow => ({ status: "error" }))
+      .then(setContinuation)
+      .finally(() => setRefreshing(false));
+  };
   const selectTab = (next: ActivityTab) => {
+    // Opened on continuation: the other tabs need lists the page did not read.
+    if (serverContinuation && next !== "continuation") {
+      const params = new URLSearchParams(globalThis.location.search);
+      if (next === "engagement") params.delete("tab");
+      else params.set("tab", next);
+      const query = params.toString();
+      router.push(query ? `/admin/activity?${query}` : "/admin/activity");
+      return;
+    }
     setTab(next);
     writeTabParam(next);
   };
@@ -1534,7 +1575,9 @@ export function AdminActivity({
         kicker="Engagement"
         title="Activity"
         subtitle={
-          tab === "learning"
+          tab === "continuation"
+            ? "Which students go on to pay for the next level, and at which Lektion the others stop."
+            : tab === "learning"
             ? `Whether students${classScope} get to a first part, come back, keep moving, and keep up with the live course.`
             : hourly
               ? `Who opened the app today${classScope}, by Vietnam hour, and who came back.`
@@ -1542,10 +1585,10 @@ export function AdminActivity({
         }
         trailing={
           <>
-            {tab === "learning" && learning ? (
+            {(tab === "learning" && learning) || (tab === "continuation" && continuation) ? (
               <button
                 type="button"
-                onClick={refreshLearning}
+                onClick={tab === "learning" ? refreshLearning : refreshContinuation}
                 disabled={refreshing}
                 className="inline-flex h-8 items-center gap-space-4 rounded-admin-control border border-admin-hairline bg-admin-card px-space-12 text-admin-label-md font-semibold text-admin-ink-muted transition-colors hover:border-admin-border hover:text-admin-ink disabled:opacity-60"
               >
@@ -1560,7 +1603,7 @@ export function AdminActivity({
 
       <ActivityTabs value={tab} onSelect={selectTab} />
 
-      {classOptions.length > 0 || unassignedCount > 0 ? (
+      {tab !== "continuation" && (classOptions.length > 0 || unassignedCount > 0) ? (
         <ScopeChips
           label="Class scope"
           ariaLabel="Class"
@@ -1590,7 +1633,9 @@ export function AdminActivity({
           exit={{ opacity: 0, y: -4 }}
           transition={{ duration: 0.22, ease: [0.16, 1, 0.3, 1] }}
         >
-          {tab === "learning" ? (
+          {tab === "continuation" ? (
+            <AdminContinuation window={continuation} onRetry={() => setContinuation(null)} />
+          ) : tab === "learning" ? (
             <AdminLearning
               rows={filteredRows}
               allRows={rows}

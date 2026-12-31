@@ -15,6 +15,7 @@ import {
   type StoredListeningRun,
   type StudentRunsPage,
 } from "@/lib/listening-runs";
+import { ADMIN_EMAILS } from "@/lib/admins";
 import {
   googleProfileImage,
   isGrammarWorldSchemaMissing,
@@ -3436,6 +3437,32 @@ export async function listAdminPracticePartEvents(
     if (page.length < LIST_PAGE_SIZE) return { ready: true, events };
     from += LIST_PAGE_SIZE;
   }
+}
+
+export type AdminContinuationRead =
+  | { status: "ready"; data: unknown }
+  /** `admin_continuation_source` is not in the database yet. */
+  | { status: "setup" }
+  | { status: "error" };
+
+/**
+ * One JSON document with a short row per student, for the Continuation tab.
+ * Postgres reduces the part history, so no part rows are sent. About 0.4 KB
+ * per student. Call it through the daily cache in admin-list-cache.ts.
+ */
+export async function readAdminContinuationSource(
+  levelSlugs: readonly string[],
+): Promise<AdminContinuationRead> {
+  const supabase = getSupabaseAdmin();
+  if (!supabase) return { status: "error" };
+  const { data, error } = await supabase.rpc("admin_continuation_source", {
+    p_levels: [...levelSlugs],
+    p_admin_emails: ADMIN_EMAILS.map((email) => email.trim().toLowerCase()),
+  });
+  if (!error) return { status: "ready", data };
+  if (schemaObjectMissing(error.message, "admin_continuation_source")) return { status: "setup" };
+  console.error("Supabase admin_continuation_source", error.message);
+  return { status: "error" };
 }
 
 /** Every practice part in the window, with when it was finished. */
